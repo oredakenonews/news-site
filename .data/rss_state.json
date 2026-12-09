@@ -1,281 +1,5 @@
 {
   "done": {
-    "11330d83849c31e57a58173d05be221162f017dcd5dee83f48490c4b12e62a1c": {
-      "link": "https://www.bbc.com/japanese/articles/crn8w8jwgxq5o?at_medium=RSS&at_campaign=rss",
-      "title": "米民主党下院トップ、ヘグセス国防長官の弾劾に「断固賛成」と",
-      "saved": "2026-11-09-mi-min-zhu-dang-xia-yuan-totuhu-hekusesuguo-fang-chang-guan-nodan-he-ni-duan-gu-.md",
-      "ts": 1794237647
-    },
-    "130cffca7b5ca3836f3506074f5fdf92969f5fa5a40cdb7b17683df981ea4d58": {
-      "link": "https://www.bbc.com/japanese/articles/cmzxlx61ny1qo?at_medium=RSS&at_campaign=rss",
-      "title": "ポーランド南部で銃乱射、6人死亡　容疑者宅からは家族3人の遺体発見",
-      "saved": "2026-11-09-horantonan-bu-techong-luan-she-6ren-si-wang-rong-yi-zhe-zhai-karahajia-zu-3ren-n.md",
-      "ts": 1794237647
-    },
-    "56bb9d2a42c344c4e7f1079a77e9fb3076d3b1daf088f843fe4c577a26f5a042": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/09/news087.html",
-      "title": "シャープ河村社長「引き合いが来る」　親会社・鴻海の調達力で狙う「国内AIサーバー」の商機",
-      "saved": "2026-11-09-siyahuhe-cun-she-chang-yin-kihe-ikalai-ru-qin-hui-she-hong-hai-nodiao-da-li-teju.md",
-      "ts": 1794237647
-    },
-    "a55d0e17cb1ed383544f7e9a68278ae3c3320290a6238ba100fd4948a2c07743": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/09/news085.html",
-      "title": "ニトリ、最大3762万件の情報流出か　「ニトリネット」注文データなど不正アクセスの可能性",
-      "saved": "2026-11-09-nitori-zui-da-3762mo-jian-noqing-bao-liu-chu-ka-nitorinetuto-zhu-wen-tetanatobu-.md",
-      "ts": 1794237647
-    },
-    "2ba4bf6e993e9036c8e73051068b8aa9cdabecef28d820491a2d8e163574a4f4": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/09/news084.html",
-      "title": "ソフトバンク宮川社長「正直もう疲れ切っている」　サイバー攻撃が月7億件、決算発表会で明かした危機感とは",
-      "saved": "2026-11-09-sohutohankugong-chuan-she-chang-zheng-zhi-moupi-reqie-tuteiru-saihagong-ji-kayue.md",
-      "ts": 1794237647
-    },
-    "e68177cbd98720002e70139b3aa547aaefb386728b253ea01391057875a3b127": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/09/2000003039/",
-      "title": "ニトリに不正アクセス、最大3762万件の個人情報流出の可能性　法人会員も対象に",
-      "saved": "2026-11-09-nitorinibu-zheng-akusesu-zui-da-3762mo-jian-noge-ren-qing-bao-liu-chu-noke-neng-.md",
-      "ts": 1794237647
-    },
-    "7ba2a5b2e63e63c20c65866c198e3cb5c35d59628ad4499f1555134d9cea4e5f": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBleU1sT2tlMzAzQVNOVzl2NUpleGlfbTlCWGJjUzE4czQ4MHN2Q2R2UkxCa3Q2ZTBJWVVwczJrQkJTLXQwY1dSWXRfWm9MM3lxSjNBbw?oc=5",
-      "title": "「城に閉じ込められた娘」、米国人姉妹が振り返る旅の思い出 スコットランド(1/3) - CNN",
-      "saved": "2026-11-09-cheng-nibi-siip-meraretaniang-mi-guo-ren-zi-mei-kazhen-rifan-rulu-nosi-ichu-suko.md",
-      "ts": 1794237647
-    },
-    "1c28a771139a5d060731478ec8d714a605f9057df0565ebc1f25fc2dd0668058": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/09/2000003038/",
-      "title": "無印良品、ネットストア再開延期　リスト型攻撃を確認、新たに約27万件漏えいか",
-      "saved": "2026-11-09-wu-yin-liang-pin-netutosutoazai-kai-yan-qi-risutoxing-gong-ji-woque-ren-xin-tani.md",
-      "ts": 1794237647
-    },
-    "9abcb8b7fe98142c6ed63d870c9586ab7b539310bb54dd5c9e611d0653cb9477": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wWml0dVZ3RDVQeTRGVmV4elU0YUd4Mzk4QmZIVWZlT3JUOUtvSXhfMTJFblgxWnZ4Q2RyOVRPSjdoV05XNURVb2xVN042SkFPQU9lOA?oc=5",
-      "title": "「その気になれば殺人も」 ミステリーの女王アガサ・クリスティーが駆使した危険な科学 ＜上＞ - CNN",
-      "saved": "2026-11-09-sonoqi-ninarehasha-ren-mo-misuterinonu-wang-akasakurisuteikaqu-shi-sitawei-xian-.md",
-      "ts": 1794237647
-    },
-    "b266b235ff039a5f1d4fa6719571083146ac4deecec063206f53d9a405152819": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/09/news078.html",
-      "title": "古河電工「上期過去最高益」　市場からは「AI逆風」に懸念の声も、会見で森平CEOが見せた“自信”",
-      "saved": "2026-11-09-gu-he-dian-gong-shang-qi-guo-qu-zui-gao-yi-shi-chang-karaha-aini-feng-nixuan-nia.md",
-      "ts": 1794237647
-    },
-    "7232c6d702fc2124d50a3e8d16a88e789cd68098e0eae76d6c28a92f198002d5": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/09/2000003031/",
-      "title": "秋葉原「スマートごみ箱」22台新設　ごみを自動で約5分の1に圧縮、たまり具合は遠隔で把握",
-      "saved": "2026-11-09-qiu-xie-yuan-sumatokomixiang-22tai-xin-she-komiwozi-dong-teyue-5fen-no1niya-suo-.md",
-      "ts": 1794237647
-    },
-    "00c1c769035d5171c2b202731f4266f320136c278397f812b1e5eb12b51c25aa": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OQWp4cXZuSkFGRm9NNzFOeHJJSXJsU0IwU1JtTHU3LVUxWTkxSlQyS3c0cDExUmdsOEw5OHo4a19wYjBzMW1mMzVpYnVQdXFBN0JV?oc=5",
-      "title": "ローマ教皇がアルゼンチン入り 大統領らに「民主主義の擁護」呼びかけ - CNN",
-      "saved": "2026-11-09-romajiao-huang-kaarusentinru-ri-da-tong-ling-rani-min-zhu-zhu-yi-noyong-hu-hu-hi.md",
-      "ts": 1794237647
-    },
-    "ece3c658d5149b1fc2271abed8626f8b897af0bc73153964709d610e49396592": {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xdzEtU0I5VU1JUU9LZF9MU2YxUHVkSXV5RUlQclNPVWhWNkRYNmlqazZHOUVoQklOc0ExUkJ4MFZLd3FCUWRmOThXVm5nZFE?oc=5",
-      "title": "移民取り締まりは「厳しすぎた」、トランプ氏認める - CNN",
-      "saved": "2026-11-09-yi-min-qu-ridi-mariha-yan-sisukita-toranhushi-ren-meru-cnn.md",
-      "ts": 1794237647
-    },
-    "12a3cfc2e577e920538ddb709f6bb55f4543492884a479e8bdef2e796e21eecd": {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtbV8xeWVvRFNjOENqRDN6NUxiMHNOOXk0ZWNhMHRjY3VaVXRvdVVKakFaQ18xVmZYQ0RjZUgyaUpYc1d6WVRHQUtEZ0VXTTg?oc=5",
-      "title": "政敵「憎み続ける」とトランプ氏 - CNN",
-      "saved": "2026-11-09-zheng-di-zeng-misok-keru-totoranhushi-cnn.md",
-      "ts": 1794237647
-    },
-    "1b0c0c1f647e79d9c2b4263a4b1848e37326e5f8ac00b897a3e46704629202c3": {
-      "link": "https://www.bbc.com/japanese/articles/crx2d2nz2793o?at_medium=RSS&at_campaign=rss",
-      "title": "イラン、1月の反政府抗議めぐり3人の死刑執行　「武装騒乱」に関与と",
-      "saved": "2026-11-09-iran-1yue-nofan-zheng-fu-kang-yi-mekuri3ren-nosi-xing-zhi-xing-wu-zhuang-sao-lua.md",
-      "ts": 1794237647
-    },
-    "6859963043a527b55cb00e37288b1971215db7764c7bdee9eedc0122758323c6": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/09/2000003021/",
-      "title": "口座番号や顔写真、要配慮個人情報も……「ステップゴルフ」不正アクセス、最大21.5万件漏えいの可能性",
-      "saved": "2026-11-09-kou-zuo-fan-hao-yayan-xie-zhen-yao-pei-lu-ge-ren-qing-bao-mo-sutetuhukoruhu-bu-z.md",
-      "ts": 1794237647
-    },
-    "dfbed05cbf79809207899aa84895f5b13e2b4d150f7e1ef9e2556d42619eabc5": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45eEVyYjdlbWFNSTBGRXVFTF9iMDVyc1djQWNvM1FOXzJ5NUlob3J5RmlINzZQYkI1M2dGN3A1MGJTaGhiZC1JMmEwVUVnakxn?oc=5",
-      "title": "トランプ氏、移民取り締まりを後悔 報道番組「60ミニッツ」で語った主なポイント - CNN",
-      "saved": "2026-11-09-toranhushi-yi-min-qu-ridi-mariwohou-hui-bao-dao-fan-zu-60minitutu-teyu-tutazhu-n.md",
-      "ts": 1794237647
-    },
-    "ef5bd9e992976c131e949767407102711bf0bc3cedc81804df6039d0947500cc": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/09/2000003015/",
-      "title": "モニターにも値上げの波？　アイオーデータは10月に実施、EIZOも12月以降に　メーカー各社に聞いた",
-      "saved": "2026-11-09-monitanimozhi-shang-kenobo-aiotetaha10yue-nishi-shi-eizomo12yue-yi-jiang-ni-meka.md",
-      "ts": 1794237647
-    },
-    "30cb51a58d0c5edd102481904af00aeefc49f2ef9c34219f0def234275c461e0": {
-      "link": "https://www.bbc.com/japanese/articles/cred3d1y4eljo?at_medium=RSS&at_campaign=rss",
-      "title": "イエメンのフーシ派、サウジ首都の超高層ビル「アラムコタワー」を攻撃",
-      "saved": "2026-11-09-iemennohusipai-sausishou-du-nochao-gao-ceng-hiru-aramukotawa-wogong-ji.md",
-      "ts": 1794237647
-    },
-    "4ce0740bf5f5f84ca8d6dac14e8721a5241ca50512d6281ab9b2498518dbbeee": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/09/2000003016/",
-      "title": "自社の認証情報で生成AI不正利用される　ネット印刷・キングプリンターズへの不正アクセス、個人情報漏えいなし",
-      "saved": "2026-11-09-zi-she-noren-zheng-qing-bao-tesheng-cheng-aibu-zheng-li-yong-sareru-netutoyin-sh.md",
-      "ts": 1794237647
-    },
-    "ba64a4f209d3c2a567eb54384263762b6572749f101b07ea0c5b183087d9a196": {
-      "link": "https://www.bbc.com/japanese/articles/cv4g1ng03e36o?at_medium=RSS&at_campaign=rss",
-      "title": "米半導体エヌビディア、フアンCEOと中国スパイ疑惑の女性との関係について調査開始",
-      "saved": "2026-11-09-mi-ban-dao-ti-enuhiteia-huanceotozhong-guo-suhaiyi-huo-nonu-xing-tonoguan-xi-nit.md",
-      "ts": 1794237647
-    },
-    "15945dd4c4256c3526ea377fe611a2302b7e51b0d9da5b3e624a6788d29f2270": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/09/news054.html",
-      "title": "KDDIはなぜ自動運転タクシーに注力するのか　堺市のデータセンターを活用、2028年に商用化目指す",
-      "saved": "2026-11-09-kddihanasezi-dong-yun-zhuan-takusinizhu-li-surunoka-jie-shi-notetasentawohuo-yon.md",
-      "ts": 1794237647
-    },
-    "0053c50c390233c21ab4cf6d41a82633745a4db4b81ca77afdfb25ce6e7956e8": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200281000.html",
-      "title": "【プロ野球結果】中日 首位阪神に勝利 今シーズン初の5連勝",
-      "saved": "2026-08-09-huroye-qiu-jie-guo-zhong-ri-shou-wei-ban-shen-nisheng-li-jin-sisunchu-no5lian-sh-4.md",
-      "ts": 1794237647
-    },
-    "c56e4130f366d9d6b6b898b2a6aa8f9d89c37f9309e103c5f550e34eb6c9699f": {
-      "link": "http://www3.nhk.or.jp/news/html/20260809/k10015200371000.html",
-      "title": "高校野球 夏の甲子園【大会5日目の見どころ】",
-      "saved": "2026-08-09-gao-xiao-ye-qiu-xia-nojia-zi-yuan-da-hui-5ri-mu-nojian-tokoro-4.md",
-      "ts": 1794237647
-    },
-    "6cc75e3e40f35e83628ce1878f848b0d21c927ea616d43a44860364b88ea8991": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200321000.html",
-      "title": "高校野球 英明が関東第一に逆転勝ち 夏の甲子園15年ぶり勝ち星",
-      "saved": "2026-08-09-gao-xiao-ye-qiu-ying-ming-kaguan-dong-di-yi-nini-zhuan-sheng-ti-xia-nojia-zi-yua-4.md",
-      "ts": 1794237647
-    },
-    "ff847ee91c0f1ca73151e02a1af994c85cdd783dfd103cee5dc79e783ee0d0fb": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200361000.html",
-      "title": "ラグビー日本代表 3点及ばず テストマッチで豪州に競り負ける",
-      "saved": "2026-08-08-rakuhiri-ben-dai-biao-3dian-ji-hasu-tesutomatutitehao-zhou-nijing-rifu-keru-4.md",
-      "ts": 1794237647
-    },
-    "3aac721ec559c652f475458b764badd7683c6cdf9d9cdc6cff002d9a928ec6da": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200391000.html",
-      "title": "サッカーJ3 ロアッソ熊本 大地震を乗り越え開幕戦 大きな拍手",
-      "saved": "2026-08-08-satukaj3-roatusoxiong-ben-da-di-zhen-wocheng-riyue-ekai-mu-zhan-da-kinapai-shou-4.md",
-      "ts": 1794237647
-    },
-    "68548b404025c66895371e8974724db376a09e51fd3eda934f972cab0906e43d": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
-      "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
-      "saved": "2026-08-08-bei-ri-ben-todong-ri-ben-zhong-xin-9ri-moda-qi-nozhuang-tai-kafei-chang-nibu-an--4.md",
-      "ts": 1794237647
-    },
-    "fbafaedb655a5e2876afbe4c5851eb0bf4648e8b22120d122a396d3e835463d9": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html",
-      "title": "愛知県内で水難事故相次ぐ 2人死亡",
-      "saved": "2026-08-08-ai-zhi-xian-nei-teshui-nan-shi-gu-xiang-ci-ku-2ren-si-wang-4.md",
-      "ts": 1794237647
-    },
-    "c6afbc247c45e71d3ac9cfeb5a5cd4bbc5a4c65d57529887afbd4021c82f6d47": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200381000.html",
-      "title": "サッカーJ1 第1節 ヴィッセル神戸が白星スタート",
-      "saved": "2026-08-08-satukaj1-di-1jie-uituserushen-hu-kabai-xing-sutato-4.md",
-      "ts": 1794237647
-    },
-    "33e5ff1b1f4203fd119cd020d35c9f0dcbeef9016221815f7e70c25ca07d2e8b": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200251000.html",
-      "title": "高校野球 大分商 エース平田が流れ引き寄せ逆転勝ち 2回戦へ",
-      "saved": "2026-08-08-gao-xiao-ye-qiu-da-fen-shang-esuping-tian-kaliu-reyin-kiji-seni-zhuan-sheng-ti-2-4.md",
-      "ts": 1794237647
-    },
-    "9047d6e1973bec1699ce1e9b827f704eae4431e9cbeb8d717935676c98398198": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html",
-      "title": "イチローさん マリナーズOBのホームラン競争でファンわかせる",
-      "saved": "2026-08-08-itirosan-marinasuobnohomuranjing-zheng-tehuanwakaseru-4.md",
-      "ts": 1794237647
-    },
-    "a9c2bc67d28b7cd0bb9c9872699302438c782ae86618e54ffa68d2a89e89e08f": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html",
-      "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
-      "saved": "2026-08-08-xiong-ben-di-zhen-10nian-qian-nodi-zhen-tolin-rihe-uling-yu-tefa-sheng-ka-zhuan--4.md",
-      "ts": 1794237647
-    },
-    "e8bef4b2ff66b39ba7490e4b69c05a4061611b3be82bc1763dd2750ee82c98b9": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200171000.html",
-      "title": "高校野球 初出場の東日大昌平 9回のタイムリーで2回戦へ",
-      "saved": "2026-08-08-gao-xiao-ye-qiu-chu-chu-chang-nodong-ri-da-chang-ping-9hui-notaimurite2hui-zhan--4.md",
-      "ts": 1794237647
-    },
-    "f8f43851f52ef0d01f9b04059a6b9d0d85c453de8c9ae54d72c7baed702fa0ad": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200311000.html",
-      "title": "長友佑都がFC東京と再契約 40歳迎える今シーズンも現役続行",
-      "saved": "2026-08-08-chang-you-you-du-kafcdong-jing-tozai-qi-yue-40sui-ying-erujin-sisunmoxian-yi-sok-4.md",
-      "ts": 1794237647
-    },
-    "969b45debb0af17c856739326af238d5609ea3576b2c4e92862c086bbbab03f0": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html",
-      "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
-      "saved": "2026-08-08-rakuhirikuwan-huisichu-shen-xuan-shou-kasi-wang-re-zhong-zheng-yi-iteban-song-4.md",
-      "ts": 1794237647
-    },
-    "5807fb22db33f3c4f56ba696419cf603d25927f8e836ef5060f36998a6974741": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200271000.html",
-      "title": "「韓国サッカー協会が外国人審判員に性的接待」韓国メディア",
-      "saved": "2026-08-08-han-guo-satukaxie-hui-kawai-guo-ren-shen-pan-yuan-nixing-de-jie-dai-han-guo-mete-4.md",
-      "ts": 1794237647
-    },
-    "6eab9061cfa22d2de27a8e6290950f7f5784986909e2f95f6df76938143a118e": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200161000.html",
-      "title": "ドジャース 佐々木朗希 6回2失点 チームはサヨナラ負け7連敗",
-      "saved": "2026-08-08-tosiyasu-zuo-mu-lang-xi-6hui-2shi-dian-timuhasayonarafu-ke7lian-bai-4.md",
-      "ts": 1794237647
-    },
-    "8d46d6d7c444dffc4d76fdd64d351a9832f7ee2805e6fb498d15a6036b3a2ede": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015199911000.html",
-      "title": "高校野球 青森山田が遊学館に競り勝ち2回戦へ",
-      "saved": "2026-08-08-gao-xiao-ye-qiu-qing-sen-shan-tian-kayou-xue-guan-nijing-risheng-ti2hui-zhan-he-4.md",
-      "ts": 1794237647
-    },
-    "2a0efde3e2f29d80d0599603f80829f64fe240d1fcfbd962803ffd2a99d4ba55": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200191000.html",
-      "title": "パドレス 松井裕樹 リリーフで登板し2回1失点",
-      "saved": "2026-08-08-hatoresu-song-jing-yu-shu-ririhutedeng-ban-si2hui-1shi-dian-4.md",
-      "ts": 1794237647
-    },
-    "9ecfe56cf38242771410a9f46d322fda0484dab8bcadf11a08d6c077e54824c1": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200181000.html",
-      "title": "レッドソックス 吉田正尚 2安打2打点 チームの9連勝に貢献",
-      "saved": "2026-08-08-retutosotukusu-ji-tian-zheng-shang-2an-da-2da-dian-timuno9lian-sheng-nigong-xian-4.md",
-      "ts": 1794237647
-    },
-    "28bffbd0bdd39630a42bd74dbcd551facb4fa31ae1ef871df364953ec5a1ad95": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200131000.html",
-      "title": "ブルージェイズ 岡本和真はノーヒット チームは競り勝つ",
-      "saved": "2026-08-08-hurusieisu-gang-ben-he-zhen-hanohituto-timuhajing-risheng-tu-4.md",
-      "ts": 1794237647
-    },
-    "f772ef179687db3f361a95616b83d54749096e53caab44f6e1e48b7a903dab50": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200111000.html",
-      "title": "カブス 鈴木誠也 タイムリーヒット打ち2打点 5連勝に貢献",
-      "saved": "2026-08-08-kahusu-ling-mu-cheng-ye-taimurihitutoda-ti2da-dian-5lian-sheng-nigong-xian-4.md",
-      "ts": 1794237647
-    },
-    "9f647ef8f3a6b30bc4685925648caac4a090a79ab5b1e1b2abb36b2a0b8768c1": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200021000.html",
-      "title": "ホワイトソックス 村上宗隆 6試合ぶりの25号もチームは4連敗",
-      "saved": "2026-08-08-howaitosotukusu-cun-shang-zong-long-6shi-he-hurino25hao-motimuha4lian-bai-4.md",
-      "ts": 1794237647
-    },
-    "c66a1e22417ef65064f10edad2baf7305c8d1bf9750ae46eecd96bd2e4ccafeb": {
-      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015200001000.html",
-      "title": "サッカー日本代表 冨安健洋がクリスタルパレス加入 鎌田も所属",
-      "saved": "2026-08-08-satukari-ben-dai-biao-fu-an-jian-yang-kakurisutaruharesujia-ru-lian-tian-mosuo-s-4.md",
-      "ts": 1794237647
-    },
-    "fa7e8515c6cf2f11f881c6ffaad4092dde8447830a72ee9b95968cea2eba0237": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZbnJvQTJEU2JGRHozeTVpTlQ3V2pUY1RIaXRpaU9xZmVsZXVIUC1JWHctM3JwSEo3Rmk5SDNjdHVUc201ekVwZ08wc2FCeTNyQ2Jr?oc=5",
-      "title": "ＬＧＢＴＱ活動家など２人に死刑判決、「地球上の腐敗」の罪 イラン(1/2) - CNN",
-      "saved": "2022-09-07-lgbtqhuo-dong-jia-nato2ren-nisi-xing-pan-jue-di-qiu-shang-nofu-bai-nozui-iran-1-.md",
-      "ts": 1794237647
-    },
     "ba6bc84603ed70cb327629a47d64696905af3fb4ac774bd4e1cc2db9a1b3746a": {
       "link": "https://www.itmedia.co.jp/news/article/2611/10/2000003056/",
       "title": "Instagram、年齢を偽った10代もAIで検出　日本でも保護機能の適用を開始",
@@ -7691,6 +7415,384 @@
       "title": "写真特集：ローマン宇宙望遠鏡が捉えた、かつてない宇宙(2/7) - CNN.co.jp",
       "saved": "2026-12-08-xie-zhen-te-ji-romanyu-zhou-wang-yuan-jing-kazhuo-eta-katutenaiyu-zhou-2-7-cnn-c.md",
       "ts": 1796797660
+    },
+    "6ad7cc5329ca5fd103ef0e180f9a7e7d37132516cd6472147146a97d72f43e6e": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
+      "saved": "2026-12-10-google-qi-ye-xiang-ke-geminiesiento-wori-ben-han-mushi-jie-teben-ge-zhan-kai-ais.md",
+      "ts": 1796857586
+    },
+    "6b6695f8dae6e293bc10dd0f4741f95f6e6af6b3d6497a4e88f7867d1271794f": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003887/",
+      "title": "国税庁のサイトが停止中　「e-Taxホームページ」も",
+      "saved": "2026-12-10-guo-shui-ting-nosaitokating-zhi-zhong-e-taxhomuhesi-mo.md",
+      "ts": 1796857586
+    },
+    "621e52f0369b4b0793987374dbcf14259367374ef954884a1274439bbaf14fc6": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news023.html",
+      "title": "年会費「5万円超」でも20代会員「2年で3倍」に　アメックス・ダイナースの牙城を崩した「金属製クレカ」",
+      "saved": "2026-12-10-nian-hui-fei-5mo-yuan-chao-temo20dai-hui-yuan-2nian-te3bei-ni-ametukusutainasuno.md",
+      "ts": 1796857586
+    },
+    "e4dd9a7bdfb99466dbf3872d3c9674ed477bdbfd6c8f36b55e181653f6864fd9": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news020.html",
+      "title": "「50代ばかりでIT苦手」の総務が成し遂げた――味の素の研究所が「2500の機器・設備をシール管理」から脱却",
+      "saved": "2026-12-10-50dai-hakariteitku-shou-nozong-wu-kacheng-sisui-keta-wei-nosu-noyan-jiu-suo-ka-2.md",
+      "ts": 1796857586
+    },
+    "a1fba4850e4938b4c62c95a4f3379062c2c94bb855e8b4569df6395bb9c62f9a": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news007.html",
+      "title": "再雇用のシニア部下「モチベもなく、ポツンと座っている」を防ぐには？",
+      "saved": "2026-12-10-zai-gu-yong-nosiniabu-xia-motihemonaku-hotuntozuo-tuteiru-wofang-kuniha.md",
+      "ts": 1796857586
+    },
+    "1c619e5c5a7a83604545b790d17cf32ed02c057def3dc5f05173baf78a6c5389": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+      "saved": "2026-12-10-net-framework-ni-jin-ji-nocui-ruo-xing-windowsnogeng-xin-wo-openainoaitefa-jian-.md",
+      "ts": 1796857586
+    },
+    "7c8538d1524a59d70cae577fcb94f9510f6de5b20201d2b813f2f827d6acfdac": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news019.html",
+      "title": "なぜ、MIXIは「V字回復」できたのか？　「mixi」「モンスト」の次に見つけた新たな収益源とは",
+      "saved": "2026-12-10-nase-mixiha-vzi-hui-fu-tekitanoka-mixi-monsuto-noci-nijian-tuketaxin-tanashou-yi.md",
+      "ts": 1796857586
+    },
+    "e0c81ef4a3ada330872d49ff373be7baa06bfabd7e0f8f9648014f47300c9273": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news015.html",
+      "title": "「出社で1日5000円支給」は妥当か？　実は奥深い“オフィス交流”の作り方",
+      "saved": "2026-12-10-chu-she-te1ri-5000yuan-zhi-gei-hatuo-dang-ka-shi-haao-shen-i-ohuisujiao-liu-nozu.md",
+      "ts": 1796857586
+    },
+    "399f57011fa91eab17e3c378fa1a34bf76306edd83af17528964c64e3911ab01": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news025.html",
+      "title": "「郵便物は半減」「運ぶ値段が倍に」日本郵便が語る危機感　JAL・KDDIと挑む「ドローン配送」の現在地",
+      "saved": "2026-12-10-you-bian-wu-haban-jian-yun-huzhi-duan-kabei-ni-ri-ben-you-bian-kayu-ruwei-ji-gan.md",
+      "ts": 1796857586
+    },
+    "d8aaae6264bab110a3007ad1e6766235c44fbb7e5822518b9056ca96997694cc": {
+      "link": "https://www.bbc.com/japanese/articles/c3vg2zjr27z1o?at_medium=RSS&at_campaign=rss",
+      "title": "ホワイトハウスのチャン広報部長が来年1月に退任、「とても優れた人物」とトランプ氏",
+      "saved": "2026-12-09-howaitohausunotiyanguang-bao-bu-chang-kalai-nian-1yue-nitui-ren-totemoyou-retare.md",
+      "ts": 1796857586
+    },
+    "0cda24bf3b876dcdf4edf91b16ddf37b147bcddf3995236d960d0c0c103751a2": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news078.html",
+      "title": "JALとANAのシステム障害が復旧　原因は委託先ITインフラの「設定変更」",
+      "saved": "2026-12-09-jaltoananosisutemuzhang-hai-kafu-jiu-yuan-yin-hawei-tuo-xian-itinhurano-she-ding.md",
+      "ts": 1796857586
+    },
+    "d899b1b0455b51528c81fe3fd92287563b929ddaed9274fb1bc0dd15bc370e07": {
+      "link": "https://www.bbc.com/japanese/articles/cmpw4p0lnve1o?at_medium=RSS&at_campaign=rss",
+      "title": "日本の航空各社で一時システム障害、復旧後も全国の空港で混乱続く",
+      "saved": "2026-12-09-ri-ben-nohang-kong-ge-she-teyi-shi-sisutemuzhang-hai-fu-jiu-hou-moquan-guo-nokon.md",
+      "ts": 1796857586
+    },
+    "8a46febe9de57b1c6fe9d900f747d57159540e3d67331a392755fc012b03fc49": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003876/",
+      "title": "全国の空港で手荷物・搭乗ゲートに障害　ANAのシステムに不具合【復旧】",
+      "saved": "2026-12-09-quan-guo-nokong-gang-teshou-he-wu-da-cheng-ketonizhang-hai-ananosisutemunibu-ju-.md",
+      "ts": 1796857586
+    },
+    "c3587a0b865b0fef0e7512dcb917715ad7cbf3e49115da893e3af03234dbf796": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93aUoyZHlZS2FYY0ZxMnNuZEFBQmVPamY3Ym5lVHlkbmF0eDRWYncybTJTU0w3aTRneUdqOVBOY1VjT01kMjVfRUtpNjM4ZDJ4Q1dpMg?oc=5",
+      "title": "舌に黒い毛がびっしり？、珍しい症例を報告 18年米医学誌 - CNN.co.jp",
+      "saved": "2026-12-09-she-nihei-imao-kahitusiri-zhen-siizheng-li-wobao-gao-18nian-mi-yi-xue-zhi-cnn-co.md",
+      "ts": 1796857586
+    },
+    "e67c37f32653296ad28d8b93b76ac696c6a21a085e1f6f600318ad78c33bcd75": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40dFpFOVljV0JEbk5JVEl4Q09NTTNfbS1TN1RlS0tSUVU2bkxiSjFaMFgxNUhtVkY3N1FUdi1ydGZYU201UWljazY2VWN5eTRGS3JJ?oc=5",
+      "title": "ゼレンスキー氏、トランプ氏はウクライナの勝利を望まず 米ポリティコのインタビュー - CNN.co.jp",
+      "saved": "2026-12-09-serensukishi-toranhushi-haukurainanosheng-li-wowang-masu-mi-horiteikonointahiyu-.md",
+      "ts": 1796857586
+    },
+    "9a16595672f7167cd744002de281fa972471052417b0e9dabe8a1d75f01d2576": {
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CVWI4NjZEcTJnZG8zTnB2OXM4ekk2cHpINTcxa1NtQW56NlM2Z0NiT19jR0FpWFJfTDlBU0lDblpjS0cwUXFkSzM0eUZCRUk5Zmw0cHBSVVo5Mmcz?oc=5",
+      "title": "冷戦期の「ソビエト・グリーン」に酷似？ パントンが選ぶ2027年の色、ロシアで反響 - CNN.co.jp",
+      "saved": "2026-12-09-leng-zhan-qi-no-sohietokurin-niku-si-hantonkaxuan-hu2027nian-nose-rosiatefan-xia.md",
+      "ts": 1796857586
+    },
+    "e73f85901b27f4eca1b6129420fade58e0317dc9c39fc32ae40d838c3a3fd143": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003879/",
+      "title": "英国、16歳未満のSNS利用禁止へ　2027年5月から　違反企業には罰金最大37億円",
+      "saved": "2026-12-09-ying-guo-16sui-wei-man-nosnsli-yong-jin-zhi-he-2027nian-5yue-kara-wei-fan-qi-ye-.md",
+      "ts": 1796857586
+    },
+    "5d4c51dc6d2f691287afb8a5d83aab6d543f605b741da80931401ee7069ac7c1": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00NVN4Y2lXN0J1bWw5ckVQY0pabHRYUWdETFhCVlQ1anBXb0NxMnluTUY2d0tfS1lhNTBHYnlkVXozYTFxWDdUcmQteVBaeW0wUjVFMA?oc=5",
+      "title": "中国の宇宙探査機「天問2号」、小惑星からのサンプル採取に成功 映像公開 - CNN.co.jp",
+      "saved": "2026-12-09-zhong-guo-noyu-zhou-tan-cha-ji-tian-wen-2hao-xiao-huo-xing-karanosanhurucai-qu-n.md",
+      "ts": 1796857586
+    },
+    "2e8e6d3ae8d5478e576c8cfdcd3212f686028b6a0ba05b609a0ba38de3ac87f6": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
+      "title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
+      "saved": "2026-12-09-fu-shi-tong-cto-guo-chan-cpu-monaka-ha-duan-totuteno-1-tozi-xin-nvidiayaarmnimo-.md",
+      "ts": 1796857586
+    },
+    "926c477561214bc014e6e80bd0199cb1a31a18a5e053e94545a3a8c9e38cac35": {
+      "link": "https://www.bbc.com/japanese/articles/crvg2zpv87vxo?at_medium=RSS&at_campaign=rss",
+      "title": "イラン、9日を全国的な「祝日」に　インフル流行と燃料不足で",
+      "saved": "2026-12-09-iran-9ri-woquan-guo-de-na-zhu-ri-ni-inhuruliu-xing-toran-liao-bu-zu-te.md",
+      "ts": 1796857586
+    },
+    "bcedb8b8083aae9bbe17759859db1cd8187a0aaf8bccab54e3d97a7bdd3be170": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003871/",
+      "title": "不正アクセスで休館の「109シネマズ」11日に全館再開　チケットは窓口と券売機で販売、オンラインは再開未定",
+      "saved": "2026-12-09-bu-zheng-akusesutexiu-guan-no-109sinemasu-11ri-niquan-guan-zai-kai-tiketutohachu.md",
+      "ts": 1796857586
+    },
+    "27b17f02dd71bfe1274bb086aaddc76702a6f72d536a953b35677e22d0e80c73": {
+      "link": "https://www.bbc.com/japanese/articles/cqlymp58grpvo?at_medium=RSS&at_campaign=rss",
+      "title": "襲撃から他の子どもたちを守り……勇気たたえる勲章を子ども3人に　英サウスポート殺傷事件",
+      "saved": "2026-12-09-xi-ji-karata-nozi-tomotatiwoshou-ri-yong-qi-tataeruxun-zhang-wozi-tomo3ren-ni-yi.md",
+      "ts": 1796857586
+    },
+    "5a0f6000332c6a7cc6482db6996a69ef15ee23875db04a00e61aac41eb890593": {
+      "link": "https://www.bbc.com/japanese/articles/cr8943qw92xno?at_medium=RSS&at_campaign=rss",
+      "title": "フーシ派の飛翔体がサウジ首都の超高層ビルに命中、少なくとも13人負傷と当局",
+      "saved": "2026-12-09-husipai-nofei-xiang-ti-kasausishou-du-nochao-gao-ceng-hiruniming-zhong-shao-naku.md",
+      "ts": 1796857586
+    },
+    "daaf204586e6897436107d159978e710f0bc938282e82a9b066d723b950ca4ff": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlTEFDdF9yMnBwMHRMV2dwN2lpb2NkNVh2ZHprQ1BfalRQTlFLY0N1Wl9IUEt3c1BONThXUkJUOHFOc3lFb2xrQzBqaVk5V3ZUZmtVSw?oc=5",
+      "title": "融解するスイスの氷河、ミイラ化した遺体見つかる 指に刻印入りの金の指輪、謎解明の手がかりに？ - CNN.co.jp",
+      "saved": "2026-12-09-rong-jie-surusuisunobing-he-miirahua-sitayi-ti-jian-tukaru-zhi-nike-yin-ru-rinoj.md",
+      "ts": 1796857586
+    },
+    "e5b8d9a0c56a3ba3c0437c89b17c769d51d02459fb39d3929d09e1427663bf21": {
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ET3phSnZkd19XNlgzdmpjdFR3V3hKb1B3Sm1wcE9kVVctVW1lSXZhT1hWdHNJYlpfRnMxMGNGVmhvNHJEa19hUU5BMk9KdzVERU83NTF2TQ?oc=5",
+      "title": "トランプ氏側近がFRB理事らにメール送付、金利引き下げを要求 報道 - CNN.co.jp",
+      "saved": "2026-12-09-toranhushi-ce-jin-kafrbli-shi-ranimerusong-fu-jin-li-yin-kixia-kewoyao-qiu-bao-d.md",
+      "ts": 1796857586
+    },
+    "0a6223cd19dcc82d603eafa44820a4818d997e637d4134d46aa7e7563464bd66": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
+      "title": "国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害",
+      "saved": "2026-12-09-guo-min-min-zhu-dang-nishu-mo-hui-nosaihagong-ji-zui-da-924ren-noge-ren-qing-bao.md",
+      "ts": 1796857586
+    },
+    "60474882a7ad80043df03dc68ad6e7476bc378a0901ba88ffbc42359b51cbedd": {
+      "link": "https://www.bbc.com/japanese/articles/c65y1e9lyxlpo?at_medium=RSS&at_campaign=rss",
+      "title": "AIの安全性めぐり世界には「時間が残されていない」……米MSトップが警告",
+      "saved": "2026-12-09-ainoan-quan-xing-mekurishi-jie-niha-shi-jian-kacan-sareteinai-mi-mstotuhukajing-.md",
+      "ts": 1796857586
+    },
+    "53873f2136f9b5b3c8ce01ebec56ba455b4ae4622f5dab03c8233db5b2ee7b7a": {
+      "link": "http://www3.nhk.or.jp/news/html/20260805/k10015196491000.html",
+      "title": "高校野球 夏の甲子園 全試合をハイライト動画で【随時更新】",
+      "saved": "2026-08-08-gao-xiao-ye-qiu-xia-nojia-zi-yuan-quan-shi-he-wohairaitodong-hua-te-sui-shi-geng-4.md",
+      "ts": 1796857586
+    },
+    "0ed2d95da7f8f1059a09995b93eeb4f058f32fbbf4bfb7ca17603d99dee681a9": {
+      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html",
+      "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
+      "saved": "2026-08-08-tai-feng-13hao-ying-xiang-hachang-shi-jian-sok-ku-jing-jie-wo-tai-feng-15hao-nod-4.md",
+      "ts": 1796857586
+    },
+    "c9490f279e38d3b2683927d11456eb302653cea6a802db21ddf7af3cbd615894": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199641000.html",
+      "title": "高校野球 夏の甲子園 長崎日大高が立正大淞南に快勝 2回戦へ",
+      "saved": "2026-08-08-gao-xiao-ye-qiu-xia-nojia-zi-yuan-chang-qi-ri-da-gao-kali-zheng-da-song-nan-niku-5.md",
+      "ts": 1796857586
+    },
+    "963b8ee85d40991286f69b3fe9273d872150d44fd30db8ad1770cfe281f1ff9a": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199361000.html",
+      "title": "高校野球 夏の甲子園 有明が立命館宇治に逆転勝ち 2回戦へ",
+      "saved": "2026-08-08-gao-xiao-ye-qiu-xia-nojia-zi-yuan-you-ming-kali-ming-guan-yu-zhi-nini-zhuan-shen-4.md",
+      "ts": 1796857586
+    },
+    "7952f877aecc873722d3ff21b94430e208ddc49e30462dee6fc9328e39f389b6": {
+      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015199541000.html",
+      "title": "高校野球 夏の甲子園【大会4日目の見どころ】",
+      "saved": "2026-08-08-gao-xiao-ye-qiu-xia-nojia-zi-yuan-da-hui-4ri-mu-nojian-tokoro-5.md",
+      "ts": 1796857586
+    },
+    "30a214a3a5d3c052b75737492f57ed887ec71687db2d66303472a37e33b24ca4": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199671000.html",
+      "title": "【プロ野球結果】首位ソフトバンク 西武との直接対決 初戦制す",
+      "saved": "2026-08-08-huroye-qiu-jie-guo-shou-wei-sohutohanku-xi-wu-tonozhi-jie-dui-jue-chu-zhan-zhi-s-5.md",
+      "ts": 1796857586
+    },
+    "4ba8569c8b647b07224cd3963236e5b24eec4782ccaedd1a08254b9aaa7c59be": {
+      "link": "http://www3.nhk.or.jp/news/html/20260808/k10015199801000.html",
+      "title": "Jリーグ開幕 連覇目指す鹿島が白星発進 若手の活躍も光る",
+      "saved": "2026-08-08-jrikukai-mu-lian-ba-mu-zhi-sulu-dao-kabai-xing-fa-jin-ruo-shou-nohuo-yue-moguang-5.md",
+      "ts": 1796857586
+    },
+    "2661cafd7e4a910fd01baa64c15f8f527eaffa6d49bec88b6ef48ca109ce50de": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199611000.html",
+      "title": "F・マリノス 三井寺眞 開幕戦で史上最年少の先発出場 先制点も",
+      "saved": "2026-08-07-fmarinosu-san-jing-si-zhen-kai-mu-zhan-teshi-shang-zui-nian-shao-noxian-fa-chu-c-5.md",
+      "ts": 1796857586
+    },
+    "a2355572d07d1d4fde2216d8b00cad22f14d132b7e2de0ff217dfbc1e9fa06a9": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199201000.html",
+      "title": "高校野球 健大高崎が八幡商に快勝 エース石垣聡志投手が完投",
+      "saved": "2026-08-07-gao-xiao-ye-qiu-jian-da-gao-qi-kaba-fan-shang-nikuai-sheng-esushi-yuan-cong-zhi--4.md",
+      "ts": 1796857586
+    },
+    "6da59734ae4bd2f7a186c33b3a1d738f30bc07de30d8a5351e5563fe6aefac86": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199371000.html",
+      "title": "サッカー日本代表 10月に国内でエクアドルなどと対戦",
+      "saved": "2026-08-07-satukari-ben-dai-biao-10yue-niguo-nei-teekuatorunatotodui-zhan-5.md",
+      "ts": 1796857586
+    },
+    "79803c2f9ff38f7f08364d747629092bb465e7f55399e9c78cedb1c2acdd67ca": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199211000.html",
+      "title": "東京五輪 競泳銀の本多灯選手 危険運転傷害の罪で在宅起訴",
+      "saved": "2026-08-07-dong-jing-wu-lun-jing-yong-yin-noben-duo-deng-xuan-shou-wei-xian-yun-zhuan-shang-4.md",
+      "ts": 1796857586
+    },
+    "075cb98b8dc4faec23499209e9485f5906bbfba32c39fd75d6e8aecbaab0a834": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199441000.html",
+      "title": "五輪 パラのメダリストなどに文部科学大臣顕彰",
+      "saved": "2026-08-07-wu-lun-haranometarisutonatoniwen-bu-ke-xue-da-chen-xian-zhang-5.md",
+      "ts": 1796857586
+    },
+    "fa6067179508565c423f0452d18b1d82e10f3f5bd6b9dc849ff885b6c5bb2ee7": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015198841000.html",
+      "title": "高校野球 東海大甲府が鶴岡東に勝利 序盤のリード守る",
+      "saved": "2026-08-07-gao-xiao-ye-qiu-dong-hai-da-jia-fu-kahe-gang-dong-nisheng-li-xu-pan-noritoshou-r-4.md",
+      "ts": 1796857586
+    },
+    "4dca57dd4610bdce983b63c45a9cd262481f2f40d72ae98ec092369130067ddf": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199101000.html",
+      "title": "レッドソックス吉田正尚 2安打1打点の活躍 チームは8連勝",
+      "saved": "2026-08-07-retutosotukusuji-tian-zheng-shang-2an-da-1da-dian-nohuo-yue-timuha8lian-sheng-5.md",
+      "ts": 1796857586
+    },
+    "ff9649a4d845d30165f901973b9043089d657e113a06876de535e861f1fc5ce7": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199071000.html",
+      "title": "広陵高校野球部めぐる暴力問題 中井前監督が陳謝 広島",
+      "saved": "2026-08-07-guang-ling-gao-xiao-ye-qiu-bu-mekurubao-li-wen-ti-zhong-jing-qian-jian-du-kachen-5.md",
+      "ts": 1796857586
+    },
+    "fdcc9322e6493c2b72e2d0053474b64ab164175d8f3b24b1dfebf26464be5120": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015198831000.html",
+      "title": "メッツ 千賀滉大 1回無失点 好リリーフ続ける",
+      "saved": "2026-08-07-metutu-qian-he-huang-da-1hui-wu-shi-dian-hao-ririhusok-keru-5.md",
+      "ts": 1796857586
+    },
+    "e4526d8898b1bcb735f270e69c972d510ee89e531c6fb6bce36dd30d8fdaf25f": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015198821000.html",
+      "title": "カブス 鈴木誠也 ノーヒットもチームはサヨナラ勝ちで4連勝",
+      "saved": "2026-08-07-kahusu-ling-mu-cheng-ye-nohitutomotimuhasayonarasheng-tite4lian-sheng-5.md",
+      "ts": 1796857586
+    },
+    "dc1cf2073a2670685ac47a7b006544fa14aa8ed5c7e880db798ce57b4ba349c2": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015198591000.html",
+      "title": "【プロ野球結果】セ・リーグ首位の阪神が1回に7点を奪って快勝",
+      "saved": "2026-08-07-huroye-qiu-jie-guo-serikushou-wei-noban-shen-ka1hui-ni7dian-woduo-tutekuai-sheng-5.md",
+      "ts": 1796857586
+    },
+    "ae160231b84c06babe7fd1cd269899b2340ac326e40535ad048661d37cbb273a": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015198581000.html",
+      "title": "サッカーJリーグ「秋春制」の新シーズンが今夜開幕",
+      "saved": "2026-08-07-satukajriku-qiu-chun-zhi-noxin-sisunkajin-ye-kai-mu-5.md",
+      "ts": 1796857586
+    },
+    "957a4db28cef565373cccb9dc05d4166ca31ca33b6a464a3f2c337986e28c334": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015198611000.html",
+      "title": "ラグビー日本代表 豪戦 明治大 伊藤龍之介など先発メンバーに",
+      "saved": "2026-08-07-rakuhiri-ben-dai-biao-hao-zhan-ming-zhi-da-yi-teng-long-zhi-jie-natoxian-fa-menh-5.md",
+      "ts": 1796857586
+    },
+    "22561934b59e2ba05cebc1c8ff033674b1ee39b68efcd3568d1d290f145d04f9": {
+      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015198641000.html",
+      "title": "高校野球 夏の甲子園【大会3日目の見どころ】",
+      "saved": "2026-08-07-gao-xiao-ye-qiu-xia-nojia-zi-yuan-da-hui-3ri-mu-nojian-tokoro-5.md",
+      "ts": 1796857586
+    },
+    "52e9d7134c8bbc8129393a3ea0458238ba75f357cf53bbf0af909994cb800ddf": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015198271000.html",
+      "title": "高校野球 佐野日大高が聖隷クリストファーとの投手戦を制す",
+      "saved": "2026-08-07-gao-xiao-ye-qiu-zuo-ye-ri-da-gao-kasheng-li-kurisutohuatonotou-shou-zhan-wozhi-s-4.md",
+      "ts": 1796857586
+    },
+    "e1734a44c7aa02e4ad427422e17e72153ce87b2f4302e5be65b12fd10e96de44": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015198201000.html",
+      "title": "高校野球 夏の甲子園 神村学園が東筑に勝利し2回戦へ",
+      "saved": "2026-08-06-gao-xiao-ye-qiu-xia-nojia-zi-yuan-shen-cun-xue-yuan-kadong-zhu-nisheng-li-si2hui-5.md",
+      "ts": 1796857586
+    },
+    "b472d15752bb8dae5a2be74e04efe97d7fc40bca376f898f3d840988b1dead89": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015198451000.html",
+      "title": "プロ野球 広島カープ 8月6日に合わせて「ピースナイター」開催",
+      "saved": "2026-08-06-huroye-qiu-guang-dao-kahu-8yue-6ri-nihe-wasete-hisunaita-kai-cui-5.md",
+      "ts": 1796857586
+    },
+    "ea182a342197a4b79241c5a8a4041b65ae8cb451c637a2925a85c9626ae67d2e": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015198401000.html",
+      "title": "FIFA 子会社設立計画撤回めぐり謝罪も 会長を“全面的に支持”",
+      "saved": "2026-08-06-fifa-zi-hui-she-she-li-ji-hua-che-hui-mekurixie-zui-mo-hui-chang-wo-quan-mian-de-5.md",
+      "ts": 1796857586
+    },
+    "285f5d5988f6940c21299be30e0d744a120efe018bd4d12d70b5fb55f091b58b": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015198311000.html",
+      "title": "バドミントン山口茜 地震被害の熊本へ“元気になるプレーを”",
+      "saved": "2026-08-06-hatomintonshan-kou-qian-di-zhen-bei-hai-noxiong-ben-he-yuan-qi-ninaruhurewo-5.md",
+      "ts": 1796857586
+    },
+    "271d06b6082a6d6513c8e57be667b1c39c42d38360ecb847ffad6a57f307a365": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015198281000.html",
+      "title": "バスケットボール 代表復帰の八村塁「ロス五輪が1番の目標」",
+      "saved": "2026-08-06-hasuketutohoru-dai-biao-fu-gui-noba-cun-toride-rosuwu-lun-ka1fan-nomu-biao-5.md",
+      "ts": 1796857586
+    },
+    "5fe94754a212c5fd148458af2939370c6eab15d9ef87b64dd8c44ad2ae4a8a62": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015198191000.html",
+      "title": "韓国警察 サッカーW杯監督選考めぐりサッカー協会を捜索",
+      "saved": "2026-08-06-han-guo-jing-cha-satukawbei-jian-du-xuan-kao-mekurisatukaxie-hui-wosou-suo-5.md",
+      "ts": 1796857586
+    },
+    "b66ab5bc2c8bb803b6d931636dc15a8a6fb72e38b55a5f33790ed44696e78ff7": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015197681000.html",
+      "title": "ドジャース 大谷翔平 今季初1試合2本のHR チームは6連敗",
+      "saved": "2026-08-06-tosiyasu-da-gu-xiang-ping-jin-ji-chu-1shi-he-2ben-nohr-timuha6lian-bai-4.md",
+      "ts": 1796857586
+    },
+    "d5df38e809b709afa6e1449e58620034a4f0e92b3a6d313ff938c577b5b313db": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015198061000.html",
+      "title": "吉田正尚 村上宗隆ともに無安打 レッドソックス完封勝ち7連勝",
+      "saved": "2026-08-06-ji-tian-zheng-shang-cun-shang-zong-long-tomoniwu-an-da-retutosotukusuwan-feng-sh-5.md",
+      "ts": 1796857586
+    },
+    "553dabf784aa6416367d536b8d7df03c416b852c8e8ef17b3c134015e6367f05": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015197771000.html",
+      "title": "ブルージェイズ岡本和真 5打数1安打1打点 チームの勝利に貢献",
+      "saved": "2026-08-06-hurusieisugang-ben-he-zhen-5da-shu-1an-da-1da-dian-timunosheng-li-nigong-xian-5.md",
+      "ts": 1796857586
+    },
+    "f4e90d8aaa9cb158bebccc99575683f50df084bfcc0a0afa416486e48569b5e9": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015197751000.html",
+      "title": "ロッキーズ菅野智之 レイズ戦で6回途中3失点 今季5敗目",
+      "saved": "2026-08-06-rotukisujian-ye-zhi-zhi-reisuzhan-te6hui-tu-zhong-3shi-dian-jin-ji-5bai-mu-5.md",
+      "ts": 1796857586
+    },
+    "7427e93a71cf569a52f77bf7fcc896b8b6f292d43a55938c34a893002307d36e": {
+      "link": "http://www3.nhk.or.jp/news/html/20260806/k10015196501000.html",
+      "title": "高校野球 夏の甲子園【大会2日目の見どころ】",
+      "saved": "2026-08-06-gao-xiao-ye-qiu-xia-nojia-zi-yuan-da-hui-2ri-mu-nojian-tokoro-5.md",
+      "ts": 1796857586
+    },
+    "7e6f71f17928ad80520b393d12550f6793f8a34a4718d5807e257e0d8327f635": {
+      "link": "http://www3.nhk.or.jp/news/html/20260805/k10015197531000.html",
+      "title": "【プロ野球結果】ソフトバンク マジックナンバー37点灯",
+      "saved": "2026-08-05-huroye-qiu-jie-guo-sohutohanku-masitukunanha37dian-deng-5.md",
+      "ts": 1796857586
+    },
+    "6d461105a723e7327ba2cbc1410ad7c7ed0c1ac0d673a33e2222f2a315c6b9f3": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9odHJ6aGhXbVdsMWpXeFRaaFpWZ1BmbG9rSFpPOGg5NzZIY1FXaWVwZFEzbFJsbm52a1JyZmtwd3hKNjB4T0RZRUx5cmFxUnJZZWVTZw?oc=5",
+      "title": "コーヒー摂取の「時間帯を限定」で早死にリスク低減 25年発表の研究 - CNN.co.jp",
+      "saved": "2026-04-26-kohishe-qu-no-shi-jian-dai-woxian-ding-tezao-si-nirisukudi-jian-25nian-fa-biao-n-5.md",
+      "ts": 1796857586
+    },
+    "75714bd8d91d40013d2ae135f50069da9b0d9420534a4889cb6bf177e04fbe46": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IcTJicS1XS1pxYm9Uekc1cExzSktmTmRKaFNHZlZwblItZnJpMWdLXzlXR2xFcHpHd0F6MEV5QWlZRndSQ2VhbF9jQ3RLamV3RmxDaQ?oc=5",
+      "title": "ポンペイの死者たちが迎えた最期の瞬間、DNA分析が長年の想定を覆す - CNN.co.jp",
+      "saved": "2026-01-31-honheinosi-zhe-tatikaying-etazui-qi-noshun-jian-dnafen-xi-kachang-nian-noxiang-d-6.md",
+      "ts": 1796857586
     }
   }
 }
