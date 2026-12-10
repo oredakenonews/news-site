@@ -1,0 +1,8 @@
+---
+title: "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法　欧州チームが実証"
+date: 2026-12-10 12:00:00 +0900
+categories: [ITmedia]
+---
+ドイツのシュトラールズント応用科学大学などに所属する研究者らが国際セキュリティ会議「CCS ’26」で発表した「Blue Bubbles, Red Flags: Investigating Privacy Leakage in Apple iMessage」は、米Appleの標準メッセージサービス「iMessage」に、利用者に一切気づかれることなく端末情報や利用状況、大まかな所在地域まで推測されてしまうプライバシー上の弱点があることを明らかにした研究報告だ。
+
+[続きを読む →](https://www.itmedia.co.jp/news/article/2612/10/2000003785/)
