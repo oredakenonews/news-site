@@ -1,155 +1,5 @@
 {
   "done": {
-    "87fe53d748d60a03a4adff9f1edc4f6c1cf84615400394f65fa711c663145e71": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/17/2000003275/",
-      "title": "楽天証券に不正アクセス、最大1125万口座のIDなど漏えいか　「テスト環境」の一部情報が流出のおそれ",
-      "saved": "2026-11-17-le-tian-zheng-quan-nibu-zheng-akusesu-zui-da-1125mo-kou-zuo-noidnatolou-eika-tes.md",
-      "ts": 1794929615
-    },
-    "07c3cf8eca797c5b5515922b502a77555fcd30777265f78c0f28cb064df35504": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/17/news072.html",
-      "title": "楽天証券、最大1125万口座の情報漏えいか　447万口座は「年収」「資産情報」も対象",
-      "saved": "2026-11-17-le-tian-zheng-quan-zui-da-1125mo-kou-zuo-noqing-bao-lou-eika-447mo-kou-zuo-ha-ni.md",
-      "ts": 1794929615
-    },
-    "072651dd337b4953c603f5118ef0ef0c3f0dc11ebc43cc381e45dddbd9a8f75a": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/17/2000003274/",
-      "title": "メルカリ、Google Play ストアでアプリが検索・ダウンロードできない状態に",
-      "saved": "2026-11-17-merukari-google-play-sutoateahurikajian-suo-taunrototekinaizhuang-tai-ni.md",
-      "ts": 1794929615
-    },
-    "4f60a9a6b4690ccd391ac1c72418cb0aa9aa7a687a61f6eb2be4c6420c7da14e": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wR0xfdGVxM0tmMjJZa0JvQ3J2MS05RkVla3ZTT3NUMEV1RFVsQmpYd1ZpWTU0WW5nTmpLTlpQZnFjcGRPa2JKbk1kUW1rZnhhYnkyMg?oc=5",
-      "title": "SNSで話題、韓国の「スカーフおじさん」 「買うな」のトークに大行列 - CNN",
-      "saved": "2026-11-17-snstehua-ti-han-guo-no-sukahuosisan-mai-una-notokunida-xing-lie-cnn.md",
-      "ts": 1794929615
-    },
-    "d4e5897b1ba4cb86e450c1540d14287ce6ea777ffd1adcf2ee4f2fb12f46ec13": {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fVDdKelM0aDNXMmNVckQyWDY0N2k3SGFsR1gtZTZNSG56LW8tWloyZVZocEk3VnFZSmwyNzJDMVBoTFBELVp3WmtaYlJtMEU?oc=5",
-      "title": "トランプ氏、商務長官の解任検討せず エヌビディア騒動巡り - CNN",
-      "saved": "2026-11-17-toranhushi-shang-wu-chang-guan-nojie-ren-jian-tao-sesu-enuhiteiasao-dong-xun-ri-.md",
-      "ts": 1794929615
-    },
-    "849f9d280a56d196e866d971e8ed0ae9f0bebabc869e1a45d9ea0dfeb7842fbb": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PVUxraTRwWjR6bkQzbzdvcjhETGNQWVJMMkJLQTB6c25wQTZzSW9sSldwVlFWVHV0LUtNa0ZyYWxYVlpoYjhnRDZyVy16aURvRkRPQg?oc=5",
-      "title": "ゼロカロリー甘味料で血栓リスク2倍超、心臓発作のリスク増大 24年研究 - CNN",
-      "saved": "2026-11-17-serokarorigan-wei-liao-texie-shuan-risuku2bei-chao-xin-zang-fa-zuo-norisukuzeng-.md",
-      "ts": 1794929615
-    },
-    "4386df02b5effa3e2f8c3442d715c892683c4dbbd71a638352535c609d7fbfe3": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQLXVLRktfdHM1dHpmX1pzWFgxZ0ltd3VmSDR4Y0M3enhJY2xLckhRX05pMm9uWEUwZGhDTm10aG5zWVREZkg2bm9FRWdwRjhnOFVV?oc=5",
-      "title": "クリミア半島とロシア本土を結ぶ橋が一部崩落 ロシアとウクライナ、2夜連続で応酬 - CNN",
-      "saved": "2026-11-17-kurimiaban-dao-torosiaben-tu-wojie-huqiao-kayi-bu-beng-luo-rosiatoukuraina-2ye-l.md",
-      "ts": 1794929615
-    },
-    "533ab4174325f163e58813586b87ef3b558c6956fb30253893bb0bb0db92922a": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/17/2000003270/",
-      "title": "東京都、水道利用者個人情報871件含むHDD紛失　一部に口座番号も　10月に同様事案",
-      "saved": "2026-11-17-dong-jing-du-shui-dao-li-yong-zhe-ge-ren-qing-bao-871jian-han-muhddfen-shi-yi-bu.md",
-      "ts": 1794929615
-    },
-    "3c9f4125b86b2f8b596d9568e62a8c49fcd15ee4293ef423f31821c79b5e3e34": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01QndhSkVrT2RFcEk0NzJ6YUZibDlLdVRQRnZFeFFPUU9UbE1ud04xQjctZ19qSE1BeEJWXzZ1SFF0cGVvcFRMLXlmWXdxbkF4?oc=5",
-      "title": "トランプ氏、訪中時に金正恩氏と「会うかもしれない」 - CNN",
-      "saved": "2026-11-17-toranhushi-fang-zhong-shi-nijin-zheng-en-shi-to-hui-ukamosirenai-cnn.md",
-      "ts": 1794929615
-    },
-    "4b50740b9835bdba5e85b5431fe557ac4cab79a5c11568c66dcbfa34e5f90dbf": {
-      "link": "https://www.bbc.com/japanese/articles/crgqx1pe258go?at_medium=RSS&at_campaign=rss",
-      "title": "米カリフォルニア州がオープンAIを提訴、暴走AIによるハッキング攻撃めぐり",
-      "saved": "2026-11-17-mi-karihuoruniazhou-kaohunaiwoti-su-bao-zou-ainiyoruhatukinkugong-ji-mekuri.md",
-      "ts": 1794929615
-    },
-    "b6eb3771205decb2ba4fd62566c07bdd7506eb8704f5342b6f8452934cea1726": {
-      "link": "https://www.bbc.com/japanese/articles/ck3rgq2nr8rro?at_medium=RSS&at_campaign=rss",
-      "title": "キーウの主要な橋2本をロシアが攻撃、市長が発表　米欧ウのオンライン協議の後に",
-      "saved": "2026-11-17-kiunozhu-yao-naqiao-2ben-worosiakagong-ji-shi-chang-kafa-biao-mi-ou-unoonrainxie.md",
-      "ts": 1794929615
-    },
-    "13962286a2f1ba5432c4b2def6c3dc1f5fbff43bd72250715cb903fa4dd55aa9": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jUk1tMVhhTjU0cFV3Qk1VWU9Hc0ZnaExPbEdYMy13RVhkLVZJMGVRUGo0ZG1lS2dUUEFZaEZablhFN2YzSkFqTFpWb2NhRHQ1?oc=5",
-      "title": "トランプ氏、商務長官の解任検討せず 財務長官との対立は対中姿勢の違いに起因 - CNN",
-      "saved": "2026-11-17-toranhushi-shang-wu-chang-guan-nojie-ren-jian-tao-sesu-cai-wu-chang-guan-tonodui.md",
-      "ts": 1794929615
-    },
-    "ec0cffd552d93abafb49aefd1a76e75c3fe9741f1b129239c9afdc1f3a9f9ee7": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43ZVhfVHhOeU0wR202VzZJbXdwSVB1aFlkbF91Y1FLUkg4WXc4c1p3ZXZaS2pCVzVBQmp1aGhGc21TVnBKMHpuUWRFVzhxOGpfYVRF?oc=5",
-      "title": "韓国、大学入試でスマートデバイス対策 受験者が着用するすべての眼鏡を検査へ - CNN",
-      "saved": "2026-11-17-han-guo-da-xue-ru-shi-tesumatotehaisudui-ce-shou-yan-zhe-kazhao-yong-surusuheten.md",
-      "ts": 1794929615
-    },
-    "510c6ced71588031b01e457a9fda7d75a6a98359609df126f528c2437a926526": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/17/2000003266/",
-      "title": "メルカリと駿河屋、米国で合弁　実店舗運営、AI活用した査定・価格設定も",
-      "saved": "2026-11-17-merukaritojun-he-wu-mi-guo-tehe-bian-shi-dian-pu-yun-ying-aihuo-yong-sitacha-din.md",
-      "ts": 1794929615
-    },
-    "01b52f239facb72f8be37dc3baeea6f8249976abf774622b289cca33d88ce5c8": {
-      "link": "https://www.bbc.com/japanese/articles/crgqx1p18275o?at_medium=RSS&at_campaign=rss",
-      "title": "バーナム英首相、イギリスはEU離脱で得たものよりも失ったものの方が多かったと発言",
-      "saved": "2026-11-17-hanamuying-shou-xiang-ikirisuhaeuli-tuo-tede-tamonoyorimoshi-tutamononofang-kadu.md",
-      "ts": 1794929615
-    },
-    "b4faa075ceb7f879749613984ca089860d708e5f71698bbf99270ef659091db1": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KenFFSHBCYUMzUngwSnJtanc4NE8tMUswdVhvXzZCVDlaaGRTTlc5cl9TYVhyOVllZDgtVC04LTVlUVBlZzFxRUVwUEdNcXZQ?oc=5",
-      "title": "運航停止よりホワイトハウスの改修を優先か、記者の指摘にトランプ氏が反発 - CNN",
-      "saved": "2026-11-17-yun-hang-ting-zhi-yorihowaitohausunogai-xiu-woyou-xian-ka-ji-zhe-nozhi-zhai-nito.md",
-      "ts": 1794929615
-    },
-    "a5b916cb3de62bed09fa4aeb5bbef49a0f6ac70cdc35f175167bddc30439aed3": {
-      "link": "https://www.bbc.com/japanese/articles/c6wy0dd09pd8o?at_medium=RSS&at_campaign=rss",
-      "title": "韓国の税理士試験トップ合格者、生成AIなどを使った不正認める",
-      "saved": "2026-11-17-han-guo-noshui-li-shi-shi-yan-totuhuhe-ge-zhe-sheng-cheng-ainatowoshi-tutabu-zhe.md",
-      "ts": 1794929615
-    },
-    "bcc6fa1419e289074e9d9f98b58377e2d4f9598011460d9a8fdd027cba223697": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/17/2000003261/",
-      "title": "ドコモ3度の通信障害「大変遺憾」と総務相　「構造的な課題、洗い出し求める」",
-      "saved": "2026-11-17-tokomo3du-notong-xin-zhang-hai-da-bian-yi-han-tozong-wu-xiang-gou-zao-de-nake-ti.md",
-      "ts": 1794929615
-    },
-    "6fc9a9598282433348af8482ad6e6bf23b7aeb563961d286732016d50ddb7281": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaZGgxUzU3MW56QmllOEtRSUs3aF9teVZ1TDlIeFdtTWR0N0dSbXhzT3ZGeVRaUmJuQnlJS09TcnlINFk5dEpiT292bWlHdXpH?oc=5",
-      "title": "トランプ氏、中国スパイ疑惑の女性について習氏と協議する「かもしれない」 - CNN",
-      "saved": "2026-11-17-toranhushi-zhong-guo-suhaiyi-huo-nonu-xing-nituitexi-shi-toxie-yi-suru-kamosiren.md",
-      "ts": 1794929615
-    },
-    "7b286dc15c348f885030381ad93932d9d8df0084da476e3ecd4066deeac9d9b1": {
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lODU2b1NDZW1vcUhmMmFGaXdZd1RtQnpFVDNmeFRlTTdaV0FTaWNPNnVZQUJ6bVlILWIzNFR4UmRtT1ZVUkx3cFk3emdWcC1ZVEdIRDFWYw?oc=5",
-      "title": "米ピザハット共同創業者、ダン・カーニー氏が死去 1958年に弟と1号店開業 - CNN",
-      "saved": "2026-11-17-mi-hisahatutogong-tong-chuang-ye-zhe-tankanishi-kasi-qu-1958nian-nidi-to1hao-dia.md",
-      "ts": 1794929615
-    },
-    "1fb85bb0f62501098a4678e3947d069f39e4ef5aa502e465d49d3177bed05332": {
-      "link": "https://www.bbc.com/japanese/articles/cvde1k4e7p3xo?at_medium=RSS&at_campaign=rss",
-      "title": "ウクライナが過去最大のドローン攻撃、クリミア半島の象徴的な橋に被害とロシア",
-      "saved": "2026-11-17-ukurainakaguo-qu-zui-da-notorongong-ji-kurimiaban-dao-noxiang-zheng-de-naqiao-ni.md",
-      "ts": 1794929615
-    },
-    "5f23d687a69376896f7904722f144362c20acd3b783e76c08b6085eb39aceb96": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pVm1sc2tQMDIxVURaUG84N3EzZ2tldnRZTnVNRnJOQ25ucHFzeE96OTkzR0pXUDMzOG95Qi1UQ2tlREJzTC1LT052d2xpcVhq?oc=5",
-      "title": "エプスタイン氏は「他殺の可能性大」、法医学の専門家が発表 NY検視局は自殺との判断維持 - CNN",
-      "saved": "2026-11-17-ehusutainshi-ha-ta-sha-noke-neng-xing-da-fa-yi-xue-nozhuan-men-jia-kafa-biao-nyj.md",
-      "ts": 1794929615
-    },
-    "d8c5063389c326b7be1283d0c14bd7bb729231f7a09ebc28d13ead283037f830": {
-      "link": "https://www.bbc.com/japanese/articles/cw62pzk48vpvo?at_medium=RSS&at_campaign=rss",
-      "title": "法医学専門家、エプスティーン元被告は殺害された可能性が高いと指摘　検視資料を独自に分析",
-      "saved": "2026-11-17-fa-yi-xue-zhuan-men-jia-ehusuteinyuan-bei-gao-hasha-hai-saretake-neng-xing-kagao.md",
-      "ts": 1794929615
-    },
-    "13b9ca398c47d0e2f9bf599bfdd1f26172fb9896f3ebc1a1981ef40736baa1cd": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HeGJ6emV4eE9EcU1yc0dSREV0UGphdldDMFh6ZE5BNFdlNmRzRjk2VFlOZEpNQjJ2czJuNzk1R250UFRWbnlHbl82c3ZxQ0FGX24yUw?oc=5",
-      "title": "シャチがホエールウォッチングの船のそばを泳ぐ様子＝2024年1月、カリフォルニア州ハンティントンビーチ沖 - CNN",
-      "saved": "2026-11-14-siyatikahoeruuotutinkunochuan-nosohawoyong-kuyang-zi-2024nian-1yue-karihuoruniaz.md",
-      "ts": 1794929615
-    },
-    "ccd1df26543fe9074d3095e928fa945ac38d5d3f1f5404520acd2fec2bbc8fe2": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13dU5EQU91ZDR2VGNmaXAyT0hnbFZNRVcyek9HZVNxNm9kUndBVDItUXVJYVd2S3Job0V5djFFSHFHMVV1UkpNcEFqd3JOY0F3dU5F?oc=5",
-      "title": "マックに強盗、特殊部隊員１１人が食事中と知らず フランス(1/2) - CNN",
-      "saved": "2016-06-10-matukuniqiang-dao-te-shu-bu-dui-yuan-11ren-kashi-shi-zhong-tozhi-rasu-huransu-1--4.md",
-      "ts": 1794929615
-    },
     "a6d231d775221db74d4e540630df610de9a5d536422734de55d20ef16d636339": {
       "link": "https://www.bbc.com/japanese/articles/cr15ez9jyenwo?at_medium=RSS&at_campaign=rss",
       "title": "エヌビディア、好調な業績を発表　フアン前CEOの復帰はないと強調",
@@ -8117,6 +7967,156 @@
       "title": "写真特集：英王室の子どもたち(1/12) - CNN.co.jp",
       "saved": "2021-05-02-xie-zhen-te-ji-ying-wang-shi-nozi-tomotati-1-12-cnn-co-jp-2.md",
       "ts": 1797504452
+    },
+    "5f35c938bfcb08060cf309bc26acf4b221317d19f20091efb0ab25274364140d": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qZkFFcmlDeXQxaFlNUTM4N1B2Mk9JUlRDMGN1dVZ5bzJUWHBXMUZXX1N2RTd2b2haU0xtcGJ3YVlac21IMFh6RWpaallTT2F0RlA4?oc=5",
+      "title": "イスラエル国防相、ヨルダン川西岸の過激派入植者取り締まりを指示 - CNN.co.jp",
+      "saved": "2026-12-18-isuraeruguo-fang-xiang-yorutanchuan-xi-an-noguo-ji-pai-ru-zhi-zhe-qu-ridi-mariwo.md",
+      "ts": 1797556457
+    },
+    "ab076ba9878c144912bc1a2cad3b101cafbb8430a936926e29961c3e23f3ba63": {
+      "link": "https://www.bbc.com/japanese/articles/cqy4jj1rjgjmo?at_medium=RSS&at_campaign=rss",
+      "title": "ゼレンスキー氏、トランプ氏の主張は「ばかげている」　「ウクライナは和平求めていない」発言に反発",
+      "saved": "2026-12-18-serensukishi-toranhushi-nozhu-zhang-ha-hakaketeiru-ukurainahahe-ping-qiu-meteina.md",
+      "ts": 1797556457
+    },
+    "702e05dd12e62578062174c27e2403475045e743397c91fad4d9c308e06d3883": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WTF9rWG5salVQelJrc29Nc3gzWlZiRUxtT3NjMGlyQVVVQmhfUkRud0t3MDBzMEtJRGY1TDlZZlU3RWd3eFhmZVRQUjh2RVBB?oc=5",
+      "title": "トランプ氏、ラトニック商務長官の強硬な議会証言を称賛 「見事に自己弁護」 - CNN.co.jp",
+      "saved": "2026-12-18-toranhushi-ratonitukushang-wu-chang-guan-noqiang-ying-nayi-hui-zheng-yan-wocheng.md",
+      "ts": 1797556457
+    },
+    "6228785cc474f5531ca8290e1003f0704029d7702e6e587fca5625b1ca087810": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004159/",
+      "title": "Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは",
+      "saved": "2026-12-18-adobenokimanniwen-ku-premierenida-zai-saretaaiasisutantonoyi-yi-toha.md",
+      "ts": 1797556457
+    },
+    "5dbb1cadf20db976f4652fe8bc3534dabf1b3277a3e25e188276fb5a47e808a0": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JZ1dsNVRzYVoxTnBTcUJtWXdCTGQzX1ZtZFhzNnNNVnd4RkNtZkZNX0JYeE1nVlFWWkVRaGFmVFhZR1ZRWTU5RTFuV2FoZkZ2?oc=5",
+      "title": "NY地下鉄の暴行死事件、15歳少女の釈放認める 米裁判所 - CNN.co.jp",
+      "saved": "2026-12-18-nydi-xia-tie-nobao-xing-si-shi-jian-15sui-shao-nu-noshi-fang-ren-meru-mi-cai-pan.md",
+      "ts": 1797556457
+    },
+    "60c807a2adce9bdd9764e42e3a6d4d58051c0334941df16fa929909491fe7e71": {
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BRDRCcEZMWGVJdEI3S3RSQWlnYkExajRfUHhHRE1JX19jeFY0RDY3NVk2VkZ3U1hvSHlmWlpINzVXU09yekdIMjlNMVhodDQ?oc=5",
+      "title": "NY地下鉄の暴行死事件、新たな映像公開 - CNN.co.jp",
+      "saved": "2026-12-18-nydi-xia-tie-nobao-xing-si-shi-jian-xin-tanaying-xiang-gong-kai-cnn-co-jp.md",
+      "ts": 1797556457
+    },
+    "850de407e171463eb7ed881a7e7ab81568abc1eef17c99a08becc15b4c35096b": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+      "saved": "2026-12-18-shui-mokaesientowoshi-ushi-dai-he-jin-nian-1nian-no-aitorento-wozhen-rifan-ru.md",
+      "ts": 1797556457
+    },
+    "893b8f63b5d84c83ce20896d783e42db1099a51319529a4974e95955d667cd74": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
+      "title": "SBI系提供の銀行アプリに不正アクセス　脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
+      "saved": "2026-12-18-sbixi-ti-gong-noyin-xing-ahurinibu-zheng-akusesu-cui-ruo-xing-noxiu-zheng-kajian.md",
+      "ts": 1797556457
+    },
+    "a18d1541e3e5f1908959b422f3a1f3a9fb473c85ce436fbac59cae49d64d1b8e": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news027.html",
+      "title": "ミズノの「枕」が年間目標の“倍以上“売れたワケ　短期間で「約300本」のショート動画を作成、手応えは？",
+      "saved": "2026-12-18-misunono-zhen-kanian-jian-mu-biao-no-bei-yi-shang-mai-retawake-duan-qi-jian-te-y.md",
+      "ts": 1797556457
+    },
+    "06914362cc84db84032241b85ce682ee292418d5a79ca063ffc3e746c3a8c4f8": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か　配送情報やゲームのデジタルコードも",
+      "saved": "2026-12-18-konaminotong-fan-saito-gu-ke-qing-bao-23nian-fen-zui-da-224mo-jian-liu-chu-ka-pe.md",
+      "ts": 1797556457
+    },
+    "5d34905eedab92f5dd47df1a3464a92feba55fde98af39e31ec7b012dba3a37f": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+      "saved": "2026-12-18-claude-hohoquan-tenopcahurinisheng-tewen-zhang-woru-li-tekiru-kuitukuru-li-dui-m.md",
+      "ts": 1797556457
+    },
+    "d401b74bf5611a72d7e2d1542bb725f37ec77021e195d862b394e26c37786e0f": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news026.html",
+      "title": "「当日欠勤OK」「1日1時間から勤務」――東大阪市の物流倉庫では、なぜ“柔軟すぎる“働き方が許されるのか",
+      "saved": "2026-12-18-dang-ri-qian-qin-ok-1ri-1shi-jian-karaqin-wu-dong-da-ban-shi-nowu-liu-cang-ku-te.md",
+      "ts": 1797556457
+    },
+    "22dbad560c4d253261f41517d704af4b5f2ecefbcf3c626e25858196628237f3": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news017.html",
+      "title": "「正論を言う人」が嫌われる、これだけの理由　“無駄な争い“を生まない「伝え方の処方箋」【危機管理のプロが解説】",
+      "saved": "2026-12-18-zheng-lun-woyan-uren-kaxian-wareru-koretakenoli-you-wu-tuo-nazheng-i-wosheng-man.md",
+      "ts": 1797556457
+    },
+    "2a2e2034ee5613a92e8952e3bb84c86741300e2fa8302490466f90dbb0a9586c": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news024.html",
+      "title": "会食の一言から「2週間」でゲーム開発部設立　任天堂・スクエニのCG担うD・A・Gの組織力",
+      "saved": "2026-12-18-hui-shi-noyi-yan-kara-2zhou-jian-tekemukai-fa-bu-she-li-ren-tian-tang-sukueninoc.md",
+      "ts": 1797556457
+    },
+    "c90850e8ee2b18c791a1101a4569420a0b2805971ab8e6ba388c1f45aa2b2774": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+      "title": "日本は「世界のデータセンター置き場」として勝てる？　カギは「半導体と電力」",
+      "saved": "2026-12-18-ri-ben-ha-shi-jie-notetasentazhi-kichang-tositesheng-teru-kakiha-ban-dao-ti-todi.md",
+      "ts": 1797556457
+    },
+    "82d77f7d4f7d6b47c7767d76ab37153fba0881f85a1a97bf73c47ec11affa1fa": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news038.html",
+      "title": "イライライラ……約7割がデジタル上で「月1回以上不愉快な体験」をする“ざんねん“な実態",
+      "saved": "2026-12-18-irairaira-yue-7ge-katesitarushang-te-yue-1hui-yi-shang-bu-yu-kuai-nati-yan-wosur.md",
+      "ts": 1797556457
+    },
+    "cec7b3cacb43b829d229af887154ff9268227f66668fee4ad6f4c3aa7260ded0": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news018.html",
+      "title": "東京エレクトロン河合社長が語る「戦略の2本柱」　半導体の製造装置市場は「5000億ドル規模」へ成長見込む",
+      "saved": "2026-12-18-dong-jing-erekutoronhe-he-she-chang-kayu-ru-zhan-lue-no2ben-zhu-ban-dao-ti-nozhi.md",
+      "ts": 1797556457
+    },
+    "3cbb81ffcc5c194629e0ae70ca88e46a87f3178fe8dc015330e6e48f878f6eb3": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news023.html",
+      "title": "家電で苦戦する「パナソニック」　法人向けに注力するも、一筋縄ではいかないワケ",
+      "saved": "2026-12-18-jia-dian-teku-zhan-suru-hanasonituku-fa-ren-xiang-kenizhu-li-surumo-yi-jin-nawa-.md",
+      "ts": 1797556457
+    },
+    "57bd1eba4ec0d1d4a3b54da870dcedda3636b0fed970dc728ee82e8c1ac05f90": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xOXp6dXI4b1NDMlpqMjB3M0UtUmRvOE84eXMwUFZnMm9Vb295WUhFZUcxYUUyZDZxYnJoTGhfUjVNOGJTblRsQ3hLRGMzUnMtSUR3?oc=5",
+      "title": "英、貴族院を廃止して公選制の上院に 首相が発表 - CNN.co.jp",
+      "saved": "2026-12-17-ying-gui-zu-yuan-wofei-zhi-sitegong-xuan-zhi-noshang-yuan-ni-shou-xiang-kafa-bia.md",
+      "ts": 1797556457
+    },
+    "11fbb45041fe71988f9fad5ea03d6891ba704c3248caeb56c33c0169be3aeab1": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lajVUaXkxNWRRU0ZlNkxSMk0xUC1VaVUtbXVhM1EzbkZOM04taklLRVZOLXNnYzdYR1lLdzI5RFZOVUJ1aWN4d0ctRk9TSEpqTDF1UQ?oc=5",
+      "title": "オドワイヤー氏の追跡装置では、手荷物はヒースロー空港にあると表示されていた/Aris Suwanmalee/Adobe Stock - CNN.co.jp",
+      "saved": "2026-12-17-otowaiyashi-nozhui-ji-zhuang-zhi-teha-shou-he-wu-hahisurokong-gang-niarutobiao-s.md",
+      "ts": 1797556457
+    },
+    "96e44206cf92edd0ebb3f2944c4fac14b07d10171bacc4e3d6ed7340682a7554": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55NEpfUWJvTnpxQXE0NWxJZlhzYkQ0a2I5SXE4QzlfN2JwV1NGNjc1ejVvdkhYVnJ1SXM1RUxTU1hMVkd4MjJrWEVKTlY0VWdXbG5Mcw?oc=5",
+      "title": "プロポーカー選手、エアタグで紛失荷物を追跡 23年の生放送で航空会社批判(1/3) - CNN.co.jp",
+      "saved": "2026-12-17-hurohokaxuan-shou-eatakutefen-shi-he-wu-wozhui-ji-23nian-nosheng-fang-song-tehan.md",
+      "ts": 1797556457
+    },
+    "5f8bab4be0e32cea6dadacea04d526548e311fe58138367e55c98cb3818863e5": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0RUpCMzJoVDRlTWUwVXYyQXJuVXllOE9LVVRCdWtWVlJBWXFtU2ZDSDB0VHBqV0VCdjNWSG12QjNmTXE2ckJlUk04YXhmVjQ0?oc=5",
+      "title": "米国の田舎道で見つかった首のない男性遺体、胸に「X」の文字 50年以上経て妻を殺人罪で訴追 - CNN.co.jp",
+      "saved": "2026-12-17-mi-guo-notian-yadoru-dao-tejian-tukatutashou-nonainan-xing-yi-ti-xiong-ni-x-nowe-2.md",
+      "ts": 1797556457
+    },
+    "ee0048b9d40be48ba54659fc71c49f07f3c1f05c15d06ca491427e64dc3ef6c2": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00bnVoV3Z1VEEzMlI2WHVxZTd0SGtZQzJOdVFZc19USExOTk5HV1g0WE55aDNEbTVfWVBpbThzR1d1UEMtNW84ZDRiLWI1b0JrSGV3?oc=5",
+      "title": "11歳男児が狂犬病で死亡、目覚めたら顔の上にコウモリが カナダ - CNN.co.jp",
+      "saved": "2026-07-02-11sui-nan-er-kakuang-quan-bing-tesi-wang-mu-jue-metarayan-noshang-nikoumorika-ka-3.md",
+      "ts": 1797556457
+    },
+    "493fbb7ca2087f7421bf78ecc3731381e7cd00e9883831612b70d841d4978b26": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TZ0dUcUcxc3AxcTBxd3NFQmoxbS10N2JycDgwQnY1S2NVSmhoTXF5c2YxVER0QzFMQnFubUJYMkNTQ2pGd2tGUGtCekg0cGN5MDJZ?oc=5",
+      "title": "戦争の代償、ロシアが「耐えられないものに」 仏首相 - CNN.co.jp",
+      "saved": "2022-10-04-zhan-zheng-nodai-chang-rosiaka-nai-erarenaimononi-fo-shou-xiang-cnn-co-jp-5.md",
+      "ts": 1797556457
+    },
+    "f402afac450246329bd3a45596f642f147065e506e706915c43b1c82be4452c5": {
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLUTRScGFaY05uSjJlODZ4NEVtZ2hpNlJHa2hDWndWeFFQY0hPNHVJRkJsQ294UnhHN2MydXRxWDc4WjltX1MwcEdDTW1PM3BwQmlqVDZR?oc=5",
+      "title": "米紙記者、「日本人の優勝は不愉快」のツイートで解雇に - CNN.co.jp",
+      "saved": "2017-05-30-mi-zhi-ji-zhe-ri-ben-ren-noyou-sheng-habu-yu-kuai-notuitotejie-gu-ni-cnn-co-jp-3.md",
+      "ts": 1797556457
     }
   }
 }
