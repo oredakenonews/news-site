@@ -1,761 +1,5 @@
 {
   "done": {
-    "841c12785f839846db29d3e7ccbf1a00f34d933392d003026b247de0dfb41f8e": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pTFVpaGlST0VST1owRDVrV09Vd0FILW10bkVJWW5QTzF5S1pWRGcxWUdiYUtVZU41cmNmaHh0OGhxWGxac1F3RlprMzBoaUd3?oc=5",
-      "title": "米防衛技術大手パランティアの従業員にストーカー行為、ロシア人の男を逮捕・起訴 情報筋 - CNN",
-      "saved": "2026-11-19-mi-fang-wei-ji-shu-da-shou-haranteianocong-ye-yuan-nisutokaxing-wei-rosiaren-non.md",
-      "ts": 1795056987
-    },
-    "d72cfad56c5829e84a774fbdcd5609e680d5a4b0337b6691672bd3f4b9a17005": {
-      "link": "https://www.bbc.com/japanese/watch/cmy86pww32vgo?at_medium=RSS&at_campaign=rss",
-      "title": "米ロ両大統領が握手、習主席は笑顔で見守る　APEC首脳会議",
-      "saved": "2026-11-19-mi-roliang-da-tong-ling-kawo-shou-xi-zhu-xi-haxiao-yan-tejian-shou-ru-apecshou-n.md",
-      "ts": 1795056987
-    },
-    "21ff88c60bd11bb4d4014c4c7fffa3e4037569b21580cf60a015f41a77292fbd": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003321/",
-      "title": "OpenAIのAIモデル、AMDのGPU回路設計を最大14％改善　独自チップ「ハラペーニョ」でも成果",
-      "saved": "2026-11-19-openainoaimoteru-amdnogpuhui-lu-she-ji-wozui-da-14-gai-shan-du-zi-tituhu-harahen.md",
-      "ts": 1795056987
-    },
-    "07db2ab65166a1d809e5dcd6d595373ac6ca55ecb291d6856de8ef32ffb63618": {
-      "link": "https://www.bbc.com/japanese/articles/ck782wyn9974o?at_medium=RSS&at_campaign=rss",
-      "title": "米中ロ3首脳、顔を合わせ握手　中国での歴史的会談を前に",
-      "saved": "2026-11-19-mi-zhong-ro3shou-noy-yan-wohe-wasewo-shou-zhong-guo-tenoli-shi-de-hui-tan-woqian.md",
-      "ts": 1795056987
-    },
-    "61f6ee169fe49921f0950c4b7b1cce9d8c7e191094d84357883285097f296abd": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WaVFHOHZjMThDOTducGZOV3Bub0ppc1RFSEw5bld1bjdvWnFlNzBwRlY0MG4ydUNmOEUxQkY5Nmwyd2FlN0lUYjNSUkVHSFNqUWhB?oc=5",
-      "title": "イスラエル人入植者、72歳パレスチナ人女性を射殺 軍がパレスチナ人2人を拘束 - CNN",
-      "saved": "2026-11-19-isuraeruren-ru-zhi-zhe-72sui-haresutinaren-nu-xing-woshe-sha-jun-kaharesutinaren.md",
-      "ts": 1795056987
-    },
-    "7536fbf7fae9f21d6e75d40474ece6a2118b0b701beadc1f258d81e205e49448": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FYlZqOEdZbzg5T3d6WTRYaGJtNlZ5bVE4cGpvaGpXRTF3dUNzMVJBZGJtQ003d1dBNDhWNVFwNzNsY0V4bE1fSTRGRzEwRW9aNlhn?oc=5",
-      "title": "クリミア半島とロシア本土を結ぶ橋に再び攻撃 - CNN",
-      "saved": "2026-11-19-kurimiaban-dao-torosiaben-tu-wojie-huqiao-nizai-higong-ji-cnn.md",
-      "ts": 1795056987
-    },
-    "d8b8f6e56d5cbbc7d13ed53b12c191e835ae4745736c23806073359b775a75bd": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZUzhyQ1RCWi1GaDFkazhoTnFfeW9aZEYzbEZTSDh3YTJuUkQ4M1otOWlsdUhxQnFZUkhxU2kySklTTng5LWRhOHdYcmRXQ0Vq?oc=5",
-      "title": "ジェフリーズ氏、民主党の下院議長候補に圧倒的多数で選出 急進左派の反発を退ける - CNN",
-      "saved": "2026-11-19-siehurisushi-min-zhu-dang-noxia-yuan-yi-chang-hou-bu-niya-dao-de-duo-shu-texuan-.md",
-      "ts": 1795056987
-    },
-    "ddb3a5a9c5adf45fcfee5ef6899b4fc392c56b2a00da95aee66dd3f2cc209ac7": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003319/",
-      "title": "Google、AIエージェント機能「Tasks in Gemini」を日本を含む6カ国で無料提供　旧「Gemini Spark」",
-      "saved": "2026-11-19-google-aiesientoji-neng-tasks-in-gemini-wori-ben-wohan-mu6kaguo-tewu-liao-ti-gon.md",
-      "ts": 1795056987
-    },
-    "4300f4a711a9f800ac2bfd450ba6acfab40eb1ca7cb40d5dcf9fb308cb0e7cd8": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mMnpscHRiSkR3a3VKR0EzM2FLckViRVVobDJIX25WTkcxMHFmRHhzenV0ckZzMy0xOHZkVVQydlN5RDRGRFVScWM1aUNRam0teEVZ?oc=5",
-      "title": "日中首脳、正式会談はなぜ見送られる見通しなのか - CNN",
-      "saved": "2026-11-19-ri-zhong-shou-noy-zheng-shi-hui-tan-hanasejian-song-rarerujian-tong-sinanoka-cnn.md",
-      "ts": 1795056987
-    },
-    "ee210929cf15c0361c29663f8a5eb05c7184ff77423a3a447c97c7f2db70e038": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003313/",
-      "title": "28年春導入の「手ぶら改札」　40駅の顔ぶれに透けるJR東の狙い　東京メトロも“陣営”入り",
-      "saved": "2026-11-19-28nian-chun-dao-ru-no-shou-huragai-zha-40yi-noyan-hurenitou-kerujrdong-noju-i-do.md",
-      "ts": 1795056987
-    },
-    "5616dd5bf1469e31bfc6c926d3754cd45d32be065acc8b5cbb3088be98b6c202": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003316/",
-      "title": "六花亭、カード番号全桁＋セキュリティコード約8000件流出か　決済画面のプログラム改ざん",
-      "saved": "2026-11-19-liu-hua-ting-katofan-hao-quan-hang-sekiyuriteikotoyue-8000jian-liu-chu-ka-jue-ji.md",
-      "ts": 1795056987
-    },
-    "f21a684b02d81f34a440097809bbbc94fd10adff787f58b36aec00dabeba444c": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11MkthWmlSZUx5NUNOTjhYT05SWUxHeVBZQUNGdTdwYktEd1h0ak1od0JYMnl0czEteDNrblJsWTBOUDBxLXlncWRHNERUWndu?oc=5",
-      "title": "米、ベネズエラと軍事協定 ヘグセス氏「協力的な安全保障上のパートナーに」 - CNN",
-      "saved": "2026-11-19-mi-henesueratojun-shi-xie-ding-hekusesushi-xie-li-de-naan-quan-bao-zhang-shang-n.md",
-      "ts": 1795056987
-    },
-    "7e63f62bd60476db7d32200af1a5d85929296ccb8a49cbb872d38b151343df4d": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Nem1IaWF3QnJ0ZUt1SXYyb29wQ1pEMkpHemx6b3dxVEV1LW80NkRIaVk2QWtVWjhXLTNFMk9vRVVIclE5V3NjN01QYWNFMDhJ?oc=5",
-      "title": "トランプ氏、プーチン氏と19日に個別会談へ 米特使はドイツでウクライナ協議 - CNN",
-      "saved": "2026-11-19-toranhushi-hutinshi-to19ri-nige-bie-hui-tan-he-mi-te-shi-hatoituteukurainaxie-yi.md",
-      "ts": 1795056987
-    },
-    "a7d0472ceb5adda899cdb7d9606db53b58732a0aa69422f2d52b3c473058fa86": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003314/",
-      "title": "AIで仕事は速くなったのに、チームの成果につながらないのはなぜ？　9500人調査が示した「落とし穴」",
-      "saved": "2026-11-19-aiteshi-shi-hasu-kunatutanoni-timunocheng-guo-nitunakaranainohanase-9500ren-diao.md",
-      "ts": 1795056987
-    },
-    "b06bec5f54ee1c54488e50b9f969c6de275716c75db9e747c0b8031a429305a4": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news004.html",
-      "title": "SOMPOひまわり生命の社員はなぜ“睡眠に本気“？　「睡眠データを記録・分析」、見えてきた「生産性」への影響",
-      "saved": "2026-11-19-sompohimawarisheng-ming-noshe-yuan-hanase-shui-mian-niben-qi-shui-mian-tetawoji-.md",
-      "ts": 1795056987
-    },
-    "3cdac22e30bcb7c8cbbf5619414be397d33e057bda83a969d6258bc33e6a0b80": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003315/",
-      "title": "Google、「Gemini 4 Neon」発表　「Carbon」と「Hydrogen」の中間を担うモデル、「Pro」プランでも利用可能",
-      "saved": "2026-11-19-google-gemini-4-neon-fa-biao-carbon-to-hydrogen-nozhong-jian-wodan-umoteru-pro-h.md",
-      "ts": 1795056987
-    },
-    "4a01a50b87284ee30e9f8f5b967ff87022d0b38d1bd7e837d2f6cd7e19e95a50": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news007.html",
-      "title": "自治体、国からの「確認依頼」に「年360億円」の人件費──なぜこんなに手間が掛かる？",
-      "saved": "2026-11-19-zi-zhi-ti-guo-karano-que-ren-yi-lai-ni-nian-360yi-yuan-noren-jian-fei-nasekonnan.md",
-      "ts": 1795056987
-    },
-    "2626bd387b2cf1ff500eadd20f0f461152e737c6b2a51cf3c301be0e584982e7": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news042.html",
-      "title": "Microsoft障害、ユーザー補償どうなる？　「月額料金の最大100％分をクレジット付与」明記した“契約“の中身",
-      "saved": "2026-11-19-microsoftzhang-hai-yusabu-chang-tounaru-yue-e-liao-jin-nozui-da-100-fen-wokuresi.md",
-      "ts": 1795056987
-    },
-    "9f43026c8f949c8d74ccc40bfd80448f758652678280e72697c1c36417259b89": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news036.html",
-      "title": "孫正義氏が「墓石に刻んでほしい」と明かした言葉　流した涙、もう「時間との勝負」やり残したことは？",
-      "saved": "2026-11-19-sun-zheng-yi-shi-ka-mu-shi-nike-ntehosii-toming-kasitayan-xie-liu-sitalei-mou-sh.md",
-      "ts": 1795056987
-    },
-    "7f1c0bd6223d2b1af9e2525b955dbc980c37e58c5d7251216ba6eca2c5cf2c27": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news017.html",
-      "title": "副業も「成果の一部」になる時代へ　日立Lumada担当部長が実践する「副業管理職」という働き方",
-      "saved": "2026-11-19-fu-ye-mo-cheng-guo-noyi-bu-ninarushi-dai-he-ri-li-lumadadan-dang-bu-chang-kashi-.md",
-      "ts": 1795056987
-    },
-    "d4e52110b58dec71113354844568ffb1f244680c27ff54068e5e208f61888233": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news032.html",
-      "title": "アサヒは購買データ、サッポロは売り場連動、フマキラーはAI　3社が挑むリテールメディアの次の一手",
-      "saved": "2026-11-19-asahihagou-mai-teta-satuhorohamai-richang-lian-dong-humakirahaai-3she-katiao-mur.md",
-      "ts": 1795056987
-    },
-    "eacd50cb574e76e49d820ba41d4949ceeb6ccff405671322046f61360afa0ff7": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news015.html",
-      "title": "三井物産、複雑な貿易業務でどうAI活用？　「荒くていいから作ってみる」　年間2000時間の業務を削減できたワケ",
-      "saved": "2026-11-19-san-jing-wu-chan-fu-za-namao-yi-ye-wu-tetouaihuo-yong-huang-kuteiikarazuo-tutemi.md",
-      "ts": 1795056987
-    },
-    "2afefa2fbf0628cf82e63aa7fa7efb6d5e3a25f0f9f9121a07f4ebfb04e8ec97": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmRWpjS0pCeFhpLVF3YWFGQXRaY2VEek1rZ3oza05WRlBUYjhHWm5ROXB5bWJ1ai1BdjYzMExYTmRoRFU0NDlxeHdGRW9VUHM1TzJZ?oc=5",
-      "title": "トランプ氏、中国でのAPEC歓迎晩餐会に出席 プーチン氏と握手 - CNN",
-      "saved": "2026-11-19-toranhushi-zhong-guo-tenoapechuan-ying-wan-can-hui-nichu-xi-hutinshi-towo-shou-c.md",
-      "ts": 1795056987
-    },
-    "ac1d5f3805fddddb524557380e06e9362c6c79c8a53404b881c49c8c5951e6cd": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/18/news086.html",
-      "title": "孫正義氏が明かす、アンソロピック出資見送りの舞台裏　「僕の失敗」「あん時入れときゃよかった」",
-      "saved": "2026-11-18-sun-zheng-yi-shi-kaming-kasu-ansorohitukuchu-zi-jian-song-rinowu-tai-li-pu-noshi.md",
-      "ts": 1795056987
-    },
-    "921d301c7c775b92483c7cd6e0b2a6162bc35b2db04b28da3851669ee251194f": {
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yQ05zQ1FRa3RNaVVZcGM2RnhKVHVyRWRPdU50NXdYd0hDTW5qeWkxNktfczVHd1VlSDdfcmRIZEZ0SVdOTFpWUi13Z01oYkp6djhaQkN3?oc=5",
-      "title": "写真特集：氷のスイレンに穴をのぞき込むホッキョクグマ、26年自然写真コンテスト(9/12) - CNN",
-      "saved": "2026-11-18-xie-zhen-te-ji-bing-nosuirennixue-wonosokiip-muhotukiyokukuma-26nian-zi-ran-xie--2.md",
-      "ts": 1795056987
-    },
-    "21546c8cd35bf6659071b0c30293a774262894244067a02f54e26a538193bd35": {
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTC01SGh4ZmxXdGJuUDV4aUZ6cjBFYmNzdENrWERKRDJ6QnZfWFFiS1JsSUFaZXBlR2puSWUzWlV4ZXNMS08xazByX29vel9sR1BXWW5B?oc=5",
-      "title": "写真特集：氷のスイレンに穴をのぞき込むホッキョクグマ、26年自然写真コンテスト(5/12) - CNN",
-      "saved": "2026-11-18-xie-zhen-te-ji-bing-nosuirennixue-wonosokiip-muhotukiyokukuma-26nian-zi-ran-xie--3.md",
-      "ts": 1795056987
-    },
-    "b2c83f15022aebf1a409317b31d8a698e1cb1abf4655640d5d46c6945fae2a0d": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WY1M0RmVHOEdyZWlrdkZ0amJ6S0JEU0MwV1Y5SXBOci1kWG4tSndXemJhYXpaZFdNV2w1Tk03eFFMX3h0TEdDaG84eFFwQUVCM3ow?oc=5",
-      "title": "米中ロの3首脳が会談、世界のエネルギー流通や国際法について議論 中国国営メディア - CNN",
-      "saved": "2026-11-19-mi-zhong-rono3shou-noy-kahui-tan-shi-jie-noenerukiliu-tong-yaguo-ji-fa-nituiteyi.md",
-      "ts": 1795091501
-    },
-    "182502f8817ddc40d02029b514dd0424d8ba9c26af2842f07d24b94285b41b7e": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003351/",
-      "title": "美少女ゲーム「NIKKE」経由でマルウェア感染　北海道2自治体、委託先が認める",
-      "saved": "2026-11-19-mei-shao-nu-kemu-nikke-jing-you-temaruueagan-ran-bei-hai-dao-2zi-zhi-ti-wei-tuo-.md",
-      "ts": 1795091501
-    },
-    "ffef441ff54416a809efc30ff621aac488b59fd29a8963330ea3ed495d8ad4b8": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news072.html",
-      "title": "PHPにまた「重大な脆弱性」、緊急メンテナンス相次ぐ　影響範囲は？",
-      "saved": "2026-11-19-phpnimata-zhong-da-nacui-ruo-xing-jin-ji-mentenansuxiang-ci-ku-ying-xiang-fan-we.md",
-      "ts": 1795091501
-    },
-    "44ceb9fc3df97c4d3715312c2827e297ac8203bc67185cb2c71913dcf2c59e02": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003344/",
-      "title": "「焼肉きんぐ」「ゆず庵」など11アプリ、会員の氏名・電話番号の項目を廃止　予定を前倒し",
-      "saved": "2026-11-19-shao-rou-kinku-yusuan-nato11ahuri-hui-yuan-noshi-ming-dian-hua-fan-hao-noxiang-m.md",
-      "ts": 1795091501
-    },
-    "5fe79148e03b4d3dbda242c085b330cd540adeb0b3bdcc44958ee1d41e572b44": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0eVg5R1YtcklnWGdtUlBGdVJWUEhPSGF1eHZoeGJtNVpuUll3eWtUdzc2LWVJRUFXVGVIajNJaEVaQjg2U0J5c1R1eXFlaW5PZGNkZQ?oc=5",
-      "title": "海氷の融解で陸地へ追いやられる20万頭のセイウチ、動き出す保護の取り組み 米アラスカ州 - CNN",
-      "saved": "2026-11-19-hai-bing-norong-jie-telu-di-hezhui-iyarareru20mo-tou-noseiuti-dong-kichu-subao-h.md",
-      "ts": 1795091501
-    },
-    "d2965183b96b22e93530e7482809fbaa2f793bfe0541e22a159319fbf6158a05": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003347/",
-      "title": "楽天証券、アンソロピックIPOで「抽選対象外」の表示不具合　後から「当選」の報告相次ぐ　「想定より申し込み多く」",
-      "saved": "2026-11-19-le-tian-zheng-quan-ansorohitukuipote-chou-xuan-dui-xiang-wai-nobiao-shi-bu-ju-he.md",
-      "ts": 1795091501
-    },
-    "7ba04d34945e21f8f6ab378eb58806acd1e1af6a05eea8d19ed9ccb2fb1af344": {
-      "link": "https://www.bbc.com/japanese/articles/cmn80y0wz535o?at_medium=RSS&at_campaign=rss",
-      "title": "米中ロの3首脳が歴史的会談　トランプ氏は習氏、プーチン氏と個別会談も",
-      "saved": "2026-11-19-mi-zhong-rono3shou-noy-kali-shi-de-hui-tan-toranhushi-haxi-shi-hutinshi-toge-bie.md",
-      "ts": 1795091501
-    },
-    "c894a5a412a0809a4ebe92ace68d022909800708ac07d48f1dffb4b0dedf565a": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003338/",
-      "title": "脆弱性で話題「nginx」なんて読む？　「ンギンクス」ではなく……",
-      "saved": "2026-11-19-cui-ruo-xing-tehua-ti-nginx-nantedu-mu-nkinkusu-tehanaku.md",
-      "ts": 1795091501
-    },
-    "7022c02a9871d18745bd6165e3c2d8b64bdde4aa138f7180c8acaf0459095bec": {
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55WUEyVEs4X2JPU1hacE9ERHdFdm1QNF8xaHpVZlhSRWl6U2VHejU3QWt2R3lLb1VQSnphTUZqcVZyNFdoRGpIY3d6RHBFZ3VzcmlyM3RMekhVdw?oc=5",
-      "title": "「子羊の目が不気味」、復元された15世紀絵画に戸惑いの声 20年ベルギー - CNN",
-      "saved": "2026-11-19-zi-yang-nomu-kabu-qi-wei-fu-yuan-sareta15shi-ji-hui-hua-nihu-huo-inosheng-20nian.md",
-      "ts": 1795091501
-    },
-    "25459a6c7d5f270c24f55a184e4581fe70753ecc9aaa75d036243c3e3468670c": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news061.html",
-      "title": "レゾナック社長「日本企業でもこんなに変われる」　反対署名が届いてもやめなかった、大規模改革のウラ側",
-      "saved": "2026-11-19-resonatukushe-chang-ri-ben-qi-ye-temokonnanibian-wareru-fan-dui-shu-ming-kajie-i.md",
-      "ts": 1795091501
-    },
-    "3f18fae9c046e15a8123245052f25729ec8e4ce3a8ef2cba04fdf596a80d5885": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yazYwQjN1djBGNWR3N0NpelRueUNjSVdjVGVGSjlRUmQycXc2QTJBb3VhbWU5emFtcnpfVVJKbGxRLWlBVkMxemdJWW9YMGlkZ1h3?oc=5",
-      "title": "トランプ氏、プーチン氏、習氏の3首脳会談が「ヤルタ会談2.0」ではない理由 - CNN",
-      "saved": "2026-11-19-toranhushi-hutinshi-xi-shi-no3shou-noy-hui-tan-ka-yarutahui-tan-2-0-tehanaili-yo.md",
-      "ts": 1795091501
-    },
-    "bb6f1a044bff39b16c051b9e9767a650c297bb9a4523d6993a902d62cf0b9e3e": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsUlJFLWF6YTF4MzB1bmVVMFBveEVqR0lxX3Ixbml0NXdUWktidWVhb21tc0FuanBwNEVUcWtQMTBSVV9fVTlHMTJXcUNaZjBk?oc=5",
-      "title": "トランプ氏、習氏の演説中に目をつぶる姿 APEC首脳会議 - CNN",
-      "saved": "2026-11-19-toranhushi-xi-shi-noyan-shuo-zhong-nimu-wotuhuruzi-apecshou-noy-hui-yi-cnn.md",
-      "ts": 1795091501
-    },
-    "33780ad43b64d4e7fadbd8f4c0ba589673645490f1b05ddbdc41993dbc49e682": {
-      "link": "https://www.bbc.com/japanese/articles/c5j9m1kkkj3ro?at_medium=RSS&at_campaign=rss",
-      "title": "ウクライナがクリミア橋を攻撃、1週間で3度目　ロシア当局が発表",
-      "saved": "2026-11-19-ukurainakakurimiaqiao-wogong-ji-1zhou-jian-te3du-mu-rosiadang-ju-kafa-biao.md",
-      "ts": 1795091501
-    },
-    "d63639006e8561e56a826a002bb18d156807d1cbacfad17bf0af1239309a3711": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news067.html",
-      "title": "免許証画像の「保管義務はない」　レンタカー事業に対し、個人情報保護委員会が注意喚起",
-      "saved": "2026-11-19-mian-xu-zheng-hua-xiang-no-bao-guan-yi-wu-hanai-rentakashi-ye-nidui-si-ge-ren-qi.md",
-      "ts": 1795091501
-    },
-    "fd7430c83d42ed6d3323b08f3c3e6aaca3289e45a5d3e6d82c5aee4bebdc5de7": {
-      "link": "https://www.bbc.com/japanese/articles/ckdd19vjz85do?at_medium=RSS&at_campaign=rss",
-      "title": "「グランド・セフト・オート6」発売、レビューではすでに傑作と話題に",
-      "saved": "2026-11-19-kurantosehutooto6-fa-mai-rehiyutehasutenijie-zuo-tohua-ti-ni.md",
-      "ts": 1795091501
-    },
-    "dccad8f552418c8cf19b744fb2d8c7a3f1db31a9c3d0745a9907ea6bcf65924a": {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40S1doQXcyeXgwQk95MHhFMUlKUEtRWi1ieUx2RmxRZEs4UXNtQWpWR3JZWXJCNFJSaVIzY2JSM3NnZ3N1UlZyUV9ZTjZUdXM?oc=5",
-      "title": "トランプ氏、APEC首脳会議の場でプーチン氏と会談 - CNN",
-      "saved": "2026-11-19-toranhushi-apecshou-noy-hui-yi-nochang-tehutinshi-tohui-tan-cnn.md",
-      "ts": 1795091501
-    },
-    "0e12421ff076a6798f94f7cefd77cd93b4cb7e3c1a700ed52dc530dd8ba39ea0": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003334/",
-      "title": "nginx「緊急」脆弱性、官房長官が「必要な措置」呼び掛け",
-      "saved": "2026-11-19-nginx-jin-ji-cui-ruo-xing-guan-fang-chang-guan-ka-bi-yao-nacuo-zhi-hu-higua-ke.md",
-      "ts": 1795091501
-    },
-    "50fe2375d92ed67726b78edd220419f6a599679d9507de5f9b2a1ff5c11a30e5": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPRkJ6M2xPNE9mWklwLXkwaktBQ3R5U2V5N0Z6ZEE3d0VxUG5XYm5hcEd2bXpPdVBOdnQ4Q3dpU0RvVjZBWHBCWjV1TF8yemFrd29v?oc=5",
-      "title": "「彼は私の友人」 トランプ氏、首脳会談でプーチン氏を称賛 - CNN",
-      "saved": "2026-11-19-bi-hasi-noyou-ren-toranhushi-shou-noy-hui-tan-tehutinshi-wocheng-zan-cnn.md",
-      "ts": 1795091501
-    },
-    "1680180c04cebc3929d281200e3f9f496ca325fb9d29f9847caa9295332a8222": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sSHJIeE1mV3NMZFllLXlVbUdfTFYwaFo5MGhLR1FQOElzWjdtY3M3a01XZlhiUzNBbGs2Y2VpYWhSZzE1S2U0cW9XYlpwdHRKR3dZ?oc=5",
-      "title": "【分析】ロシア、異例の武力誇示繰り返す 米中との3首脳会談控えての思惑は - CNN",
-      "saved": "2026-11-19-fen-xi-rosia-yi-li-nowu-li-kua-shi-zao-rifan-su-mi-zhong-tono3shou-noy-hui-tan-k.md",
-      "ts": 1795091501
-    },
-    "f1c085c8336fb15aeff179b1a0b7e910925fba90d36da367f0d0903a22e6e9e5": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/19/news062.html",
-      "title": "ファミマ「飲料補充ロボット」を本格導入　24時間稼働で、従業員の作業時間を「7割」削減",
-      "saved": "2026-11-19-huamima-yin-liao-bu-chong-rohotuto-woben-ge-dao-ru-24shi-jian-jia-dong-te-cong-y.md",
-      "ts": 1795091501
-    },
-    "270fc5ecb371025e5abb0ffe00a7a75f5496d391c32d8f7bdd6dc655f3f005a0": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003332/",
-      "title": "Microsoftの「Agent Framework」が侵害され、認証情報を盗む不正版がPyPIで公開",
-      "saved": "2026-11-19-microsoftno-agent-framework-kaqin-hai-sare-ren-zheng-qing-bao-wodao-mubu-zheng-b.md",
-      "ts": 1795091501
-    },
-    "a8f581520c77202e8d48a130bb0d9805d3572943eb897d06ebab35e522f0e2dd": {
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4aGlEcjBCSnlzTHJQbHZEVlVfYXFqa2dqcWJzWVQ4MXpXRWY1eFRPaWEwRTF6YW5BUnZGRTBzaHI5R3ZaSFotcXBoVHVtUFBNOWc?oc=5",
-      "title": "【分析】相次ぐシステム障害、SNSのアルゴリズムが米国民の不安を増幅 - CNN",
-      "saved": "2026-11-19-fen-xi-xiang-ci-kusisutemuzhang-hai-snsnoarukorisumukami-guo-min-nobu-an-wozeng-.md",
-      "ts": 1795091501
-    },
-    "0cb261ff08ec4aa7a7f8bce5d1cf17753ecf1ea6aa3041ba03c1f564c9982166": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BcjF2NlBGc05CRk54T19abV9CeS1MU2h5NkpaYnJyaENBelhQUVFla3JlRm1uS2xzX3B4dzhDcGVWTS1CMWZYYTlkcVQ5R2F1WkgtTw?oc=5",
-      "title": "探査機ボイジャー1号、地球から「1光日」に到達 最も遠い人工物、交信に往復2日 - CNN",
-      "saved": "2026-11-19-tan-cha-ji-hoisiya1hao-di-qiu-kara-1guang-ri-nidao-da-zui-moyuan-iren-gong-wu-ji.md",
-      "ts": 1795091501
-    },
-    "557916af61783f4d282e0b9a87fbb177c1050279449aeaf9c21c03e031e93e79": {
-      "link": "https://www.bbc.com/japanese/articles/cqy4jmk887v1o?at_medium=RSS&at_campaign=rss",
-      "title": "米民主党、下院議長にジェフリーズ氏を指名　黒人として初就任の公算大",
-      "saved": "2026-11-19-mi-min-zhu-dang-xia-yuan-yi-chang-nisiehurisushi-wozhi-ming-hei-ren-tositechu-ji.md",
-      "ts": 1795091501
-    },
-    "98998c89970b38f0be90163b092cbc471e475fcf71ba4ec402f926380bee52e6": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003325/",
-      "title": "Webサーバソフト「nginx」にリモートコード実行の「緊急」脆弱性、日本政府も更新呼び掛け",
-      "saved": "2026-11-19-websahasohuto-nginx-nirimotokotoshi-xing-no-jin-ji-cui-ruo-xing-ri-ben-zheng-fu-.md",
-      "ts": 1795091501
-    },
-    "f33096edb58bffe7932ad161cd1d3cbfe5e6650c102b7b10cb0a73ee35862e82": {
-      "link": "https://www.bbc.com/japanese/articles/cj62p6q10xngo?at_medium=RSS&at_campaign=rss",
-      "title": "イスラエル軍、ガザ地区で「撤退ライン」越える地上作戦を開始",
-      "saved": "2026-11-19-isuraerujun-kasadi-qu-te-che-tui-rain-yue-erudi-shang-zuo-zhan-wokai-shi.md",
-      "ts": 1795091501
-    },
-    "574f5eaa56aae04bb694f9dbdc3be149c25b99e85be7c3af05cb1681d36c2dae": {
-      "link": "https://www.bbc.com/japanese/articles/cx30gd42zv3mo?at_medium=RSS&at_campaign=rss",
-      "title": "ゴッホ晩年の作品、記録的な1億9040万ドルで落札　ナチスとの関係めぐり論争",
-      "saved": "2026-11-19-kotuhowan-nian-nozuo-pin-ji-lu-de-na1yi-9040mo-toruteluo-zha-natisutonoguan-xi-m.md",
-      "ts": 1795091501
-    },
-    "b621fc5f712dec5c5854432ca90db202e0e241643e74aa7d71953826be7026ff": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DSGdWMEZScGNVVkc3ZDJBc21sVmMzYmpmRmthNWlpX1ZqWmxIOVZzb3BkX28zNmQtM3E3dl9KNjZ6cUM4eDZfelIxMjY4cW5vd3VB?oc=5",
-      "title": "イラン、湾岸地域での攻撃範囲拡大 米軍によるミサイル発射施設への攻撃受け - CNN",
-      "saved": "2026-11-19-iran-wan-an-di-yu-tenogong-ji-fan-wei-kuo-da-mi-jun-niyorumisairufa-she-shi-she-.md",
-      "ts": 1795091501
-    },
-    "a53e52e40922ffba65c284ad75d03d6a25f7cb57fa13a75024d893867f169fc0": {
-      "link": "https://www.bbc.com/japanese/articles/crlyenvl96jqo?at_medium=RSS&at_campaign=rss",
-      "title": "【解説】 プーチン氏にとって米中ロ首脳会談は快挙＝BBCロシア編集長",
-      "saved": "2026-11-19-jie-shuo-hutinshi-nitotutemi-zhong-roshou-noy-hui-tan-hakuai-ju-bbcrosiabian-ji-.md",
-      "ts": 1795091501
-    },
-    "98276d19b09bb2fb45c18ea903929e4eb994c39475225bfea6d7dc75ebf047e3": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003324/",
-      "title": "職人の技、AIで見える化　工科高校でモーションキャプチャー　企業の8割超が継承に不安",
-      "saved": "2026-11-19-zhi-ren-noji-aitejian-eruhua-gong-ke-gao-xiao-temosiyonkiyahutiya-qi-ye-no8ge-ch.md",
-      "ts": 1795091501
-    },
-    "7242b9fc66f5acde3bb72406c4ab14451770198e68a65fcff8094af73e83f961": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003309/",
-      "title": "ちまたの“格安GPT”、中身は偽物？　非公式APIのモデル偽装を調査した結果……",
-      "saved": "2026-11-19-timatano-ge-an-gpt-zhong-shen-hawei-wu-fei-gong-shi-apinomoteruwei-zhuang-wodiao.md",
-      "ts": 1795091501
-    },
-    "efec20ecdcdaef1e2d160732639553da01de8424e5bceea4d94b43ecd272945c": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003312/",
-      "title": "楽天証券漏えい、“テスト環境に顧客情報”のマズさ　識者「一般的でない」",
-      "saved": "2026-11-19-le-tian-zheng-quan-lou-ei-tesutohuan-jing-nigu-ke-qing-bao-nomasusa-shi-zhe-yi-b.md",
-      "ts": 1795091501
-    },
-    "c8715fe9650e751395b46a651d933ba0f3dc346660fb9e42e2aaf372f2a0b528": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003310/",
-      "title": "AIモデルとAIエージェントをつなぐ「APIルーター」に注意？　428件を調べてわかった乗っ取り手口　暗号資産を盗む例も",
-      "saved": "2026-11-19-aimoterutoaiesientowotunaku-apiruta-nizhu-yi-428jian-wodiao-hetewakatutacheng-tu.md",
-      "ts": 1795091501
-    },
-    "de415fd6e666af6b6ccc16e97a45ad43384f55ce65092d094424e5a1a0813cff": {
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sakp0QWRKY0c0cDZDS1JWbkcyWUdDSUV0bkhiWmRvdF9rUWRSLWpHdXdJeFhvUXJzR3hFQjEtemg3bzc1VDBtMU5Pb1htT1lKZHkxMk5zMFlvQQ?oc=5",
-      "title": "ゴッホの「花咲く栗の木」、300億円で落札 ナチス巡る混乱もオークション記録更新 - CNN",
-      "saved": "2026-11-19-kotuhono-hua-xiao-kuli-nomu-300yi-yuan-teluo-zha-natisuxun-ruhun-luan-mookusiyon.md",
-      "ts": 1795091501
-    },
-    "5f05ff818a92fe417577d66c1213c4367256a6832ee0a0f0a03e019f87e38182": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003323/",
-      "title": "体操、強化にAI導入　スポーツ振興センターと富士通が共同研究開始「無限の可能性ある」",
-      "saved": "2026-11-19-ti-cao-qiang-hua-niaidao-ru-suhotuzhen-xing-sentatofu-shi-tong-kagong-tong-yan-j.md",
-      "ts": 1795091501
-    },
-    "c2a64e6b9934ef5bf1f3f3b657f196386f3c972f39219304098dca4732589a58": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTFZnQWFYeFItVXp4MkRDWkViM09sTlFSOHFmTzNJbWJ5QzdrS0tsZlNpam10MS1sNnhoa2pHTlpuTjVUaEtkVUZUVkM3OUdOWVNz?oc=5",
-      "title": "バンジージャンプで女性死亡、ロープなしで橋から投げ落とされる ブラジル - CNN",
-      "saved": "2026-06-16-hansisiyanhutenu-xing-si-wang-rohunasiteqiao-karatou-keluo-tosareru-hurasiru-cnn-5.md",
-      "ts": 1795091501
-    },
-    "efa59fc98a8428e1e4807cf7a76d40c8c8f2119bb68ea4a26216e4ae52635b3f": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yQm0xUWVQanEzdFlGR1JsbmVYWjE0NHhUNnJ4ZUY0Nm1OeTdsTkJva21hU0FXTzRONGVvQmloZTY5a0VRVXhtNkhHZm5VclgtWmZBNg?oc=5",
-      "title": "ヒトラーのDNA解析で驚くべき発見、英研究チームの発表がドキュメンタリーに - CNN",
-      "saved": "2025-11-14-hitoranodnajie-xi-tejing-kuhekifa-jian-ying-yan-jiu-timunofa-biao-katokiyumentar-7.md",
-      "ts": 1795091501
-    },
-    "84d98b76a1fc4b9dff02a554e8b7d480184013a1110c41a33a0ae8c7d8e7c2c2": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jbzBPODNucFh6Q0lhQ19EY3B5T1JNSjlKeEg1VW5RUzVaQzMwdVBhNWdzMlBvVGJkSlRnYlpKZDZCbUR0SVRDZnBQM0tZaWg0NWZz?oc=5",
-      "title": "クルーズ船に乗船の８０代女性、島に取り残されて死亡 オーストラリア - CNN",
-      "saved": "2025-10-30-kurusuchuan-nicheng-chuan-no80dai-nu-xing-dao-niqu-rican-saretesi-wang-osutorari-8.md",
-      "ts": 1795091501
-    },
-    "59a180582f49b3fb1b1d4bb11aa029c446998a3a020e2c4dc4b946506fbad05e": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4taDl5SDRmVVhKTWlRVFVTWGxrWnJnb1ZZcV9aQUpkVnVBSGxOOEpSWnVueDFIWldIZ0dMbzdVTnp0U01vMUczVmkzRXZ6UEw5a3JLdw?oc=5",
-      "title": "殺処分のキリン解体を一般公開、死骸はライオンの餌に デンマーク - CNN",
-      "saved": "2014-02-10-sha-chu-fen-nokirinjie-ti-woyi-ban-gong-kai-si-hai-haraionnoer-ni-tenmaku-cnn.md",
-      "ts": 1795091501
-    },
-    "e5b5819eafc094da3fcc769bec0559a4fa492ce31d275a6259805d22d0608a77": {
-      "link": "https://www.bbc.com/japanese/articles/c6gqx971yqq1o?at_medium=RSS&at_campaign=rss",
-      "title": "動物園のカバが飼育場に落ちた帽子を飲み込んで死亡　米オハイオ州",
-      "saved": "2026-11-20-dong-wu-yuan-nokahakasi-yu-chang-niluo-titamao-zi-woyin-miip-ntesi-wang-mi-ohaio.md",
-      "ts": 1795143091
-    },
-    "50cfe7a7a5c1f8e33ec653c717bda9a2548a72fbf907f3054428a5a994c91a14": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNcGRVcG9CeEJkLXlJcTF5d3FyMVZ3a05rV29PbVBiNFVqRHZOajEzM210T2Z0MDBfZExYVmZxUHNfWTVSSWxSejVHVnJfS3VXc25Z?oc=5",
-      "title": "国際司法裁判所、ミャンマーによるジェノサイドの罪を認定 少数民族ロヒンギャを迫害 - CNN",
-      "saved": "2026-11-20-guo-ji-si-fa-cai-pan-suo-miyanmaniyorusienosaitonozui-woren-ding-shao-shu-min-zu.md",
-      "ts": 1795143091
-    },
-    "e30ef98223fcfad3aac1533c415abfcadca0a03253038abbec38502343719186": {
-      "link": "https://www.bbc.com/japanese/articles/cw1md545zk5xo?at_medium=RSS&at_campaign=rss",
-      "title": "米検察、ロシア人をスパイ罪で起訴　ウクライナ支援する米企業を狙ったか",
-      "saved": "2026-11-20-mi-jian-cha-rosiaren-wosuhaizui-teqi-su-ukurainazhi-yuan-surumi-qi-ye-woju-tutak.md",
-      "ts": 1795143091
-    },
-    "4f07bcf2209b9f73878439c11ed5fb53f8bd0fad6f53a0c2579a0e03e5f72a27": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/20/news024.html",
-      "title": "日立が「フィジカルAI」で狙う“5年で事業規模2倍”の勝算　3.5万人の新会社トップが語る「戦略の2本柱」とは？",
-      "saved": "2026-11-20-ri-li-ka-huisikaruai-teju-u-5nian-teshi-ye-gui-mo-2bei-nosheng-suan-3-5mo-ren-no.md",
-      "ts": 1795143091
-    },
-    "8d8ae331e62009e2d5bcf689f834afbb9c046788b203f68c67510f84e11c45b6": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vTmduTnRvOXUyWm40MGZRX2hTZmlGX00yS3d5MkJRNW5iTU1RY1NLRjhseUlSNWhEcThvVkdraVFxR1dDT0x4WWphekg4SzhH?oc=5",
-      "title": "トランプ氏、イラン戦争巡る判断は「急がず」 年明けに情勢を見極める考え - CNN",
-      "saved": "2026-11-20-toranhushi-iranzhan-zheng-xun-rupan-duan-ha-ji-kasu-nian-ming-keniqing-shi-wojia.md",
-      "ts": 1795143091
-    },
-    "45f202db895c61083b3f1e008f4a05b9016ad295af3a8b1cc305d7837e06bd09": {
-      "link": "https://www.bbc.com/japanese/articles/cm1wr0nrp1e7o?at_medium=RSS&at_campaign=rss",
-      "title": "アメリカの「はしか排除国」認定、26年ぶり取り消し　2年連続の記録的症例数を受け",
-      "saved": "2026-11-20-amerikano-hasikapai-chu-guo-ren-ding-26nian-huriqu-rixiao-si-2nian-lian-sok-noji.md",
-      "ts": 1795143091
-    },
-    "6cbd110cd40e64efbeb533ec2e6ff0b144b36c3629188fd2ffc1731093868b70": {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OYVNhQ3VFVTl5bHdzY1FacjJTeFcwOVBEeUhUSGdIWk0wNDBUMEFlMmhVQWVSSnJaR1cwWWNKb1NjM28xUE4zSERsakNsWDg?oc=5",
-      "title": "カバのフィオナ、ニット帽のみ込んで死ぬ - CNN",
-      "saved": "2026-11-20-kahanohuiona-nitutomao-nomiip-ntesi-nu-cnn.md",
-      "ts": 1795143091
-    },
-    "667f5513872836de201b1cfa481df726e8e78181fe78d4c0fbaefab9b96de40d": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZWGVGSE84TzRUUkR5OU5iTnN0bVk1UWpzcTFhSURJT25ycFN0ZnZQZjdCcVRMeEFkVFZucnNGNGFzanY3TE0xeTc3NFRCM09KUzZKVQ?oc=5",
-      "title": "世界中に愛されたカバのフィオナ、観客のニット帽のみ込んで死ぬ 米シンシナティ動物園 - CNN",
-      "saved": "2026-11-20-shi-jie-zhong-niai-saretakahanohuiona-guan-ke-nonitutomao-nomiip-ntesi-nu-mi-sin.md",
-      "ts": 1795143091
-    },
-    "8394b856986f3b9cf60ec36a1c0762cc0eb6b7ae510ff9c20bd8abecdb5a058b": {
-      "link": "https://www.bbc.com/japanese/articles/crq5vz4j0xlvo?at_medium=RSS&at_campaign=rss",
-      "title": "ミャンマー軍はロヒンギャにジェノサイドと認定　国際司法裁判所",
-      "saved": "2026-11-20-miyanmajun-harohinkiyanisienosaitotoren-ding-guo-ji-si-fa-cai-pan-suo.md",
-      "ts": 1795143091
-    },
-    "6e84790fe45132caa59d338e75e850bae8183b8f30fef92c6d5267fd5abe9968": {
-      "link": "https://www.bbc.com/japanese/articles/c6702wn1xkepo?at_medium=RSS&at_campaign=rss",
-      "title": "米中ロ3首脳が「平和宣言」を発表、歴史的な会談後",
-      "saved": "2026-11-20-mi-zhong-ro3shou-noy-ka-ping-he-xuan-yan-wofa-biao-li-shi-de-nahui-tan-hou.md",
-      "ts": 1795143091
-    },
-    "dcac32696aaee4135f76b2112dbbfe2655ce6efa204bdf95f71430b1008c2c8b": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tX3p5SDFObnZ5TkJrd3ozV2NFdlZBb1M1emNWRXlfTmMxbFNYZlBjdmZpcXlXMXJxa3EydVlMczRQLXdwOURsVmpRYlVQLUwwNWhv?oc=5",
-      "title": "クリミア半島とロシア本土結ぶ橋に週3回目の攻撃、鉄道も一時停止 プーチン氏は報復表明 - CNN",
-      "saved": "2026-11-20-kurimiaban-dao-torosiaben-tu-jie-huqiao-nizhou-3hui-mu-nogong-ji-tie-dao-moyi-sh.md",
-      "ts": 1795143091
-    },
-    "9cd5f4aa8cf5341c508689564d96ca4a6f3f1a28f07d2adb856fc1597cea69f9": {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hdzZqV0JFQXpYU3Zpam1OOU9yeW9KSE5MeWd0WXJzcEI3UlE1LUpEdjBzQVU2QVpmS0JpckFKUXNhNmtnblRZXzhMbVRfWkE?oc=5",
-      "title": "トランプ氏、プーチン氏と習氏に「強いメッセージ」 クシュナー氏 - CNN",
-      "saved": "2026-11-20-toranhushi-hutinshi-toxi-shi-ni-qiang-imetusesi-kusiyunashi-cnn.md",
-      "ts": 1795143091
-    },
-    "404c3607bcb38614a7d4b1c13039a73d91089d7742613fcae8f5c09bc36149b5": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003358/",
-      "title": "Google、宇宙AIデータセンター構想「Project Suncatcher」でベゾス氏のBlue Originと提携　2029年に衛星打ち上げへ",
-      "saved": "2026-11-20-google-yu-zhou-aitetasentagou-xiang-project-suncatcher-tehesosushi-noblue-origin.md",
-      "ts": 1795143091
-    },
-    "4751981bf8d141f6c691622d12dbf2720dfd436fa5c7642c4678e59349e4ec15": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003357/",
-      "title": "PHP「緊急」脆弱性、サービス一時停止の動き再び　ウマ娘やグラブル、イープラスなど緊急メンテ",
-      "saved": "2026-11-20-php-jin-ji-cui-ruo-xing-sahisuyi-shi-ting-zhi-nodong-kizai-hi-umaniang-yakurahur.md",
-      "ts": 1795143091
-    },
-    "33a3392d6ba705396a9c78d7a234ed181fc744a05ed6b94c4e061ea2af5a5b0f": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PY2RtSGM5YTR3RWhzSEEwYk1pLVdGUl9PWWFJTWJSSHQ3V1pJOS1UZUYtQkY0Snp6TEtGTnd4STRWeFZQNHJtd19sYTJPQ2p3?oc=5",
-      "title": "トランプ氏、故ピート・ローズ氏に死後恩赦 野球賭博で大リーグを永久追放 - CNN",
-      "saved": "2026-11-20-toranhushi-gu-hitorosushi-nisi-hou-en-she-ye-qiu-du-bo-teda-rikuwoyong-jiu-zhui-.md",
-      "ts": 1795143091
-    },
-    "53aee7d11b24770f936d8321d8d1f33508fc45a1ff3bd08f79c28028451d1eb6": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003330/",
-      "title": "日本で受け入れられるのか？　ネットにつながらない携帯「INFOBAR ZERO」　KDDIが語った発売の意図",
-      "saved": "2026-11-20-ri-ben-teshou-keru-rerarerunoka-netutonitunakaranaixi-dai-infobar-zero-kddikayu-.md",
-      "ts": 1795143091
-    },
-    "940a496d129ffb821168bf83936897250e24b7c158a2fbe2add13559f9f396fc": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003356/",
-      "title": "Mac版「Gemini」にユーザーの代わりにアプリを操作する「computer use」機能追加　まず米国で",
-      "saved": "2026-11-20-macban-gemini-niyusanodai-wariniahuriwocao-zuo-suru-computer-use-ji-neng-zhui-ji.md",
-      "ts": 1795143091
-    },
-    "fe5de1a0e2336d9c0821ed7882eec242089e432c603d33d8364fbc2ce19b245a": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jYzdCUGl5VVVWdk5JbS05UDRBNjhsZUlSY2Vqdkx6WnpkZ1JlaDlEaFZSWGFWN0NOcElSalZ4OEw5SGYzeTJjVEoyWktkRFZ3?oc=5",
-      "title": "トランプ氏、プーチン氏と習氏に「非常に強いメッセージ」 ウクライナ巡る有志会合に電話参加 - CNN",
-      "saved": "2026-11-20-toranhushi-hutinshi-toxi-shi-ni-fei-chang-niqiang-imetusesi-ukurainaxun-ruyou-zh.md",
-      "ts": 1795143091
-    },
-    "54a30f78fa91a7c157bab090605f93d905559cf2dab1042eca1578265d769340": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003355/",
-      "title": "湘南美容クリニックのSBC、162万人分の個人情報流出　パスワードは「暗号化せず保存していた」",
-      "saved": "2026-11-20-xiang-nan-mei-rong-kurinitukunosbc-162mo-ren-fen-noge-ren-qing-bao-liu-chu-hasuw.md",
-      "ts": 1795143091
-    },
-    "e03b0bfd454f33514779cfcf2f69513d231e2cc957e850871bca5c9d6971bcb3": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/20/news042.html",
-      "title": "伊藤忠が月1.3万時間削減、数千件の「二重業務」解消へ　AI推進で経営陣を動かした「定量の匂い」とは？",
-      "saved": "2026-11-20-yi-teng-zhong-kayue-1-3mo-shi-jian-xue-jian-shu-qian-jian-no-er-zhong-ye-wu-jie-.md",
-      "ts": 1795143091
-    },
-    "19ae14b0535a23d093ea2d9420ed6f4087236df0cc14a8665795101c0ca4bca6": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/20/news041.html",
-      "title": "AI需要で「シェア0→50％」急成長　半導体設計のアーム社が仕掛ける“新ビジネス“の正体は？",
-      "saved": "2026-11-20-aixu-yao-te-siea0-50-ji-cheng-chang-ban-dao-ti-she-ji-noamushe-kashi-gua-keru-xi.md",
-      "ts": 1795143091
-    },
-    "bbed2e8c71eacd8a186f488b6c85c0361e88ddc03d1bccb4c89c35a8462dc302": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003354/",
-      "title": "AnthropicがNasdaq上場、IPO調達額は史上最大の813億ドル　初値は公開価格を34％上回る",
-      "saved": "2026-11-20-anthropickanasdaqshang-chang-ipodiao-da-e-hashi-shang-zui-da-no813yi-toru-chu-zh.md",
-      "ts": 1795143091
-    },
-    "e5eb90b4ad0cc3d2383e1936a6f2da63c32760001c082a1735dd3f7c5cd37860": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/20/news030.html",
-      "title": "「4000個」のアプリを自作　最初は“全然興味ナシ“だった社員を巻き込んだ、老舗建設会社のDXがすごかった",
-      "saved": "2026-11-20-4000ge-noahuriwozi-zuo-zui-chu-ha-quan-ran-xing-wei-nasi-tatutashe-yuan-wojuan-k.md",
-      "ts": 1795143091
-    },
-    "029f1e18a9e6de20b2850b259ad45a287ec584db786ca4e33c5ee43f29f6c7a2": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/20/news012.html",
-      "title": "かつての王者「かっぱ寿司」は、なぜ赤字に転落したのか　競合3社に差をつけられたワケ",
-      "saved": "2026-11-20-katutenowang-zhe-katuhashou-si-ha-nasechi-zi-nizhuan-luo-sitanoka-jing-he-3she-n.md",
-      "ts": 1795143091
-    },
-    "74939173f90562aebc832004cd82db39501e1228ddf1f5947eb1bbb9b2a06930": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ubEstMzRCcDhnSVE1WHllQWM0cndHMFZmUlo2UVZTZUZBWnM2NHhNSkJhcVZPYjRMUzJwWlQ2Ny16MldROUV3OHJwYjl2SGJLV2FZ?oc=5",
-      "title": "【分析】前例なき3首脳会談、中ロが掲げる「新世界秩序」の勝利 - CNN",
-      "saved": "2026-11-19-fen-xi-qian-li-naki3shou-noy-hui-tan-zhong-rokajie-keru-xin-shi-jie-zhi-xu-noshe.md",
-      "ts": 1795143091
-    },
-    "6def83f1c78bc9d427b6ae459a418184881d09790ec62211a349b3385e662263": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1La0xNNWo2QnBnOGE4YW1XZWdqemFUR1MxWjZ0aEp4WmxkSUVwcllpSko0VUdfUDdtcjVxUkdLR0NWdUxrbDlCWE9oSWM1VnVlUEkzeg?oc=5",
-      "title": "演説中に目をつぶる姿を見せたトランプ氏 - CNN",
-      "saved": "2026-11-19-yan-shuo-zhong-nimu-wotuhuruzi-wojian-setatoranhushi-cnn.md",
-      "ts": 1795143091
-    },
-    "a2ed3891fdb5a6ad5bf444d2e63baeb4f7cbdc84d8150b3a32a619c6a2f51b98": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QS2Jfc1NsTEF6b3YxMURoeVRYeWwyLWRESDQwMjMteUo4NFdPWVE2NFRQWUUwRzRjSXBURnZvRU83YkJ5ZUpiSVdSbVBLdDMz?oc=5",
-      "title": "【分析】トランプ氏支持率、崩壊が始まった可能性(1/2) - CNN",
-      "saved": "2026-04-22-fen-xi-toranhushi-zhi-chi-lu-beng-huai-kashi-matutake-neng-xing-1-2-cnn-2.md",
-      "ts": 1795143091
-    },
-    "74de36a630e37dc0fb99985a7100c483278f83b7c4ca85e3666058b67fd75d83": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCRnpGazJoTE9aZXBuVlR3dXMya3hDb3Fqdjlxd0pyUWpJa1R0d2JqYWtGMklqdzIyN0h4R0hvVUJSNTdKbXV4akVubHF1ZS02?oc=5",
-      "title": "ケネディ米保健福祉長官、トランプ氏の「とんでもない」食習慣を暴露 「どうして生きられるのか分からない」 - CNN",
-      "saved": "2026-01-17-keneteimi-bao-jian-fu-zhi-chang-guan-toranhushi-no-tontemonai-shi-xi-guan-wobao--7.md",
-      "ts": 1795143091
-    },
-    "122524e581bc8c416dda84aa6a25d42779c80634fe73cede62afd396442c87ec": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kd2VkYUNMSzhYbDhra25KVGRSR0x2RkV2UzU4TEJZYXdmMmg4Q093ZDVjbUNoSUJlNzVtR1pHWk8zSVNMb21lU29oT0FKZml6b2xrLQ?oc=5",
-      "title": "北極圏で異変、今冬の天候めぐり極渦とエルニーニョが「大気バトル」 - CNN",
-      "saved": "2026-11-20-bei-ji-quan-teyi-bian-jin-dong-notian-hou-mekuriji-wo-toeruniniyoka-da-qi-hatoru.md",
-      "ts": 1795177910
-    },
-    "0f2c5cfbd2e4ad3eb0f2b7b92cc7f75baff13f50200818ecfabe6cc31bf41df1": {
-      "link": "https://www.bbc.com/japanese/articles/c9e85mzrjn5xo?at_medium=RSS&at_campaign=rss",
-      "title": "アメリカとヴェネズエラ、軍事協力の再構築で合意　マドゥロ前大統領拘束から1年足らず",
-      "saved": "2026-11-20-amerikatouenesuera-jun-shi-xie-li-nozai-gou-zhu-tehe-yi-matouroqian-da-tong-ling.md",
-      "ts": 1795177910
-    },
-    "c004ffce30654830fa56395b10b76eaa651cdc27eaf720bf5af1a88ef418c011": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9veEtqRXFWLVBRbGJRenZvZ29yNWs2Nk9SMEg1bEs3RXBpTFR6NndhUWtDcm5kd01mUzVxMnFTX1lFQ1N4ak1SbmRLVDgya1VoSnJF?oc=5",
-      "title": "ロシアがウクライナに大規模攻撃、死者も 米中ロ会談で「世界平和の推進役」を自任 - CNN",
-      "saved": "2026-11-20-rosiakaukurainanida-gui-mo-gong-ji-si-zhe-mo-mi-zhong-rohui-tan-te-shi-jie-ping-.md",
-      "ts": 1795177910
-    },
-    "833bc19b4855ed45b80789a875c36d828c130a48a282f47b86a850231eee081d": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/20/news065.html",
-      "title": "政府システムで「個人情報」漏えいか　7月から“非正規のアクセス”――デジタル庁の説明は？",
-      "saved": "2026-11-20-zheng-fu-sisutemute-ge-ren-qing-bao-lou-eika-7yue-kara-fei-zheng-gui-noakusesu-t.md",
-      "ts": 1795177910
-    },
-    "5314cab0311c4ab6fd3e331fe6b3a87fe9549578720fcb1d58a3961ec7097c4b": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003376/",
-      "title": "韓国大学入試で電子機器不正111件摘発　AI受験疑惑巡り死者も発生",
-      "saved": "2026-11-20-han-guo-da-xue-ru-shi-tedian-zi-ji-qi-bu-zheng-111jian-zhai-fa-aishou-yan-yi-huo.md",
-      "ts": 1795177910
-    },
-    "befd13e0002b700494733f7591fb92181313439d9a1aabebcfde99642f8b4fb8": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96YUVHUjlPeGZiWldEUzR5SkJIVlZSX2Q5MXc2NGcyblY4bDJzUWE5UDZKTk9QQUYwdzNpTTY0RHhSTTFNT0lmVHRWZ1VjRWVHTEFN?oc=5",
-      "title": "ヘンリー王子、必要ならロシアと戦うため軍に復帰する用意 英メディアに発言 - CNN",
-      "saved": "2026-11-20-henriwang-zi-bi-yao-nararosiatozhan-utamejun-nifu-gui-suruyong-yi-ying-meteianif.md",
-      "ts": 1795177910
-    },
-    "02ac60149ed26c43910bab7cec37b009782ca859ae4ed55b94909a664a9c9c4e": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003371/",
-      "title": "片山財務相、楽天証券は「顧客の不安解消に、できること全部していただきたい」",
-      "saved": "2026-11-20-pian-shan-cai-wu-xiang-le-tian-zheng-quan-ha-gu-ke-nobu-an-jie-xiao-ni-tekirukot.md",
-      "ts": 1795177910
-    },
-    "0a99e7fcc8dfd9d1edd2a4b7ef523d76af0d7b44d8a24a6c008821bf229ccbc5": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003374/",
-      "title": "H3ロケット打ち上げ、JAXAから三菱重工に移管　来年1月の11号機から",
-      "saved": "2026-11-20-h3roketutoda-tishang-ke-jaxakarasan-ling-zhong-gong-niyi-guan-lai-nian-1yue-no11.md",
-      "ts": 1795177910
-    },
-    "3786bbcb62feee91d124e2775c6976da562671021ed04a81e45d2b24d60541c3": {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BWnZDdVNjS0lvRHZRS3lnVFpoNjM2YkJsYVB6TE5CTW94REpVQjFFUkoxWHZZNDJDa2ZCQ19JS3ZBTDlOTDNEUVdlb0dlc2c?oc=5",
-      "title": "アンソロピックを率いる7人とは - CNN",
-      "saved": "2026-11-20-ansorohitukuwolu-iru7ren-toha-cnn.md",
-      "ts": 1795177910
-    },
-    "1c16f1d1e6f1067ab87c54e8987461201af986a0467b9f2de4453ea1de4abcbe": {
-      "link": "https://www.bbc.com/japanese/watch/cxj05q9yd06jo?at_medium=RSS&at_campaign=rss",
-      "title": "米中ロ3首脳は会談で何を得たのか、BBC各国特派員の意見",
-      "saved": "2026-11-20-mi-zhong-ro3shou-noy-hahui-tan-tehe-wode-tanoka-bbcge-guo-te-pai-yuan-noyi-jian.md",
-      "ts": 1795177910
-    },
-    "a28916014dd018665852f9f6d1c53b71cd6892c67b6c9c7ab8b9eeb3154b0d0c": {
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oVGpDZ3laeWdkMDktdk5UZlRRVmd4SmR6U3hDMUsxd3dxRGZxcmExWUlfYktvUklEaWFqWVA2LTIta3NYTElLeERqeXB0azFkWUE?oc=5",
-      "title": "アンソロピック上場、従業員のほぼ全員が「百万長者」に 「億万長者」も600人 - CNN",
-      "saved": "2026-11-20-ansorohitukushang-chang-cong-ye-yuan-nohohoquan-yuan-ka-bai-mo-chang-zhe-ni-yi-m.md",
-      "ts": 1795177910
-    },
-    "18824b9ce02dea037ce683b0363c6fb796024a25a09d12b240e10c8cdf0bb07a": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003369/",
-      "title": "ドンキのAI社員「近藤あい」が正式デビュー　販促POPや動画で活躍へ　運営元「すでに裏に20人ぐらいいる」",
-      "saved": "2026-11-20-tonkinoaishe-yuan-jin-teng-ai-kazheng-shi-tehiyu-fan-cu-popyadong-hua-tehuo-yue-.md",
-      "ts": 1795177910
-    },
-    "c19ed944fbb8bed4f60975608001bf59ac8e55e50fec97cc6ebef301ae1bc52e": {
-      "link": "https://www.bbc.com/japanese/articles/cx24e1zed21ro?at_medium=RSS&at_campaign=rss",
-      "title": "米アンソロピックが上場、AI企業として初　投資と技術の行方は",
-      "saved": "2026-11-20-mi-ansorohitukukashang-chang-aiqi-ye-tositechu-tou-zi-toji-shu-noxing-fang-ha.md",
-      "ts": 1795177910
-    },
-    "31cc905df8f575245e170dbe101016eee55dfdc5913631124b5867eabd1e51e6": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zTUlIRTRGUldESUtoYThnMS1MSUxMRmpJSTVLTjl5M25DRU1SY0tWZmtpM1ZGWU1EeXNRRFUzdzdRUUlrRUNnZFpqU1hmNEVaZjBDbQ?oc=5",
-      "title": "鉄器時代の女性、意図的な斬首で殺された可能性 北アイルランドに残された「湿地遺体」の謎を解く - CNN",
-      "saved": "2026-11-20-tie-qi-shi-dai-nonu-xing-yi-tu-de-nazhan-shou-tesha-saretake-neng-xing-bei-airur.md",
-      "ts": 1795177910
-    },
-    "52bc9423ff4d07305f7107133aceb0afc2165d4fd7a566f74e7ffbee48650d85": {
-      "link": "https://www.bbc.com/japanese/articles/cvwy0n8p07r7o?at_medium=RSS&at_campaign=rss",
-      "title": "欧州諸国首脳、ウクライナでの戦争終結に向けてロシアと協議する用意あると",
-      "saved": "2026-11-20-ou-zhou-zhu-guo-shou-noy-ukurainatenozhan-zheng-zhong-jie-nixiang-keterosiatoxie.md",
-      "ts": 1795177910
-    },
-    "fc9c902cfacebc1411dced5f271744bf4ed250471d1b84884847e6efe9897385": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003368/",
-      "title": "Microsoft、AIによるサイバー攻撃にAIエージェントで対抗する新サービス「Microsoft Perception」提供開始",
-      "saved": "2026-11-20-microsoft-ainiyorusaihagong-ji-niaiesientotedui-kang-suruxin-sahisu-microsoft-pe.md",
-      "ts": 1795177910
-    },
-    "bacbcfebd4d2f60efe2a76d90cf9c1019e2582152f3dfdcfcab46cfecff191e5": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003367/",
-      "title": "ハンコヤドットコム、カード番号やセキュリティコード8220件漏えいか　決済画面改ざんされる",
-      "saved": "2026-11-20-hankoyatotutokomu-katofan-hao-yasekiyuriteikoto8220jian-lou-eika-jue-ji-hua-mian.md",
-      "ts": 1795177910
-    },
-    "dca7774f6544e4d08b36f60b49542f0ba93c341bc5b997fba7529feb8ae439b7": {
-      "link": "https://www.bbc.com/japanese/articles/ckpdwe1gwyyxo?at_medium=RSS&at_campaign=rss",
-      "title": "膵臓がん治療薬の臨床試験で一部の患者の腫瘍消失、効果に大きな期待",
-      "saved": "2026-11-20-cui-zang-kanzhi-liao-yao-nolin-chuang-shi-yan-teyi-bu-nohuan-zhe-nozhong-yang-xi.md",
-      "ts": 1795177910
-    },
-    "c7728cd8132d5eba7228f6e556f7346ddd58621f508c0cbb1608d30f106650bf": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003362/",
-      "title": "掘らずに地中レーダー探査、AI分析も　奈良文化財研究所が挑む次世代のサイバー考古学",
-      "saved": "2026-11-20-jue-rasunidi-zhong-retatan-cha-aifen-xi-mo-nai-liang-wen-hua-cai-yan-jiu-suo-kat.md",
-      "ts": 1795177910
-    },
-    "839c6cb0a8ebb4a9dfe000da6a7f82737e8ffa4cb66fd83ef4e8f79038b05c66": {
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92dXd1TVpqYUZBTlItUXBqSDB0UW1QTHlVX09CUHBFU25aV0oxLV91TVpkVE9MYkxhVXc3R3JFU2hvREJBNzhqMFF4WTMzWHZCZVNJVmZnTQ?oc=5",
-      "title": "アンソロピック上場もAI不安を払拭できず、ハイテク株に激しい売り ナスダックは年初来の上昇分消失 - CNN",
-      "saved": "2026-11-21-ansorohitukushang-chang-moaibu-an-wofu-shi-tekisu-haitekuzhu-niji-siimai-ri-nasu.md",
-      "ts": 1795229936
-    },
-    "47e775b0ed562db8c42d594dfea33d02b9b4330dd0a74e9bf0c443352a9a01e3": {
-      "link": "https://www.bbc.com/japanese/articles/cxg5rdrdlq6no?at_medium=RSS&at_campaign=rss",
-      "title": "ポーランドにロシアのミサイル着弾とトゥスク首相　近くでウクライナの同盟国が演習中",
-      "saved": "2026-11-21-horantonirosianomisairuzhao-dan-totousukushou-xiang-jin-kuteukurainanotong-meng-.md",
-      "ts": 1795229936
-    },
-    "85490f32872572921d765e137b2da3a31086b68c82212c7b0cc24141a8892931": {
-      "link": "https://www.bbc.com/japanese/articles/cx62pzp8dgv4o?at_medium=RSS&at_campaign=rss",
-      "title": "米ナスダック急落、アンソロピック株も　ハイテク株に売り圧力",
-      "saved": "2026-11-21-mi-nasutatukuji-luo-ansorohitukuzhu-mo-haitekuzhu-nimai-riya-li.md",
-      "ts": 1795229936
-    },
-    "37e959324fc13647d935005b83dc54fc6d2c20b1c449b63b281fbf0e94e5bf0f": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjVWNuMkY5TXQwMFZHRmlwa2FFSnozS3kybEc5UDFKUl9qLVo2Xy00OFFHTzBzTlJ4RkE0Tzcyc1hCRll6eEhMeThEeGc0SVBueHVV?oc=5",
-      "title": "ゼレンスキー氏、トランプ氏のプーチン氏「友人」発言に反応 「我々にとっては人殺し」 - CNN",
-      "saved": "2026-11-21-serensukishi-toranhushi-nohutinshi-you-ren-fa-yan-nifan-ying-wo-nitotuteharen-sh.md",
-      "ts": 1795229936
-    },
-    "ffb7b323ccdbcadc2167ba8fa7592b04002415ede56ade4b76b985529e4d4b55": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqVjNONVl3a0pCdDVsR3R4cElRM2p5SnZNMWxpVXpKdUx1R1ZsdENXZEdqR3E5NTdlRWdFQkt5R0FZanBsQjVrTFlHak5nVEZv?oc=5",
-      "title": "【分析】「私はMAGAではない」 マスク氏の方向転換が発する強烈なサイン - CNN",
-      "saved": "2026-11-21-fen-xi-si-hamagatehanai-masukushi-nofang-xiang-zhuan-huan-kafa-suruqiang-lie-nas.md",
-      "ts": 1795229936
-    },
-    "d263e69e5ff7cfe4a7a4de05767060682dd84c97b2ec27677506e98bd79688ac": {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rWVd0eXhVc0FiQ3dyOU55TDEzRDlUZkp1MWNCQ29NTTRHd2dia25HN1J5TVlMM2FIeEs4UHpRWUdWaWljNzFVcERpYTktazQ?oc=5",
-      "title": "トランプ氏、プーチン氏「友人」発言で追及受ける - CNN",
-      "saved": "2026-11-21-toranhushi-hutinshi-you-ren-fa-yan-tezhui-ji-shou-keru-cnn.md",
-      "ts": 1795229936
-    },
-    "26ec2adaf88260d7008548933c8fa63966f874808856193cd560822f440fcc8d": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44NmYzUjl2TjFWYmI0cnA2cmRteG5HTV8taVNfcVI1ZDNua2RnRHhsMndBN0tBMEpsZ2w3TmdQVTJKZ2s5ZE5DSDQ3Mndnd1hV?oc=5",
-      "title": "トランプ氏、プーチン氏との「友情」を正当化 「米国にとって友人かは何とも言えない」 - CNN",
-      "saved": "2026-11-21-toranhushi-hutinshi-tono-you-qing-wozheng-dang-hua-mi-guo-nitotuteyou-ren-kahahe.md",
-      "ts": 1795229936
-    },
-    "c6641ae81232413e633ab3daeaad4801ecf56de751d702962660329281d3ee91": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NM2ZCYmpLLUtnOFFiOGpTZG1IZHdWY1FQdDdMYWRLZ2hndXE5WUxMOXU4UXE2NVNrdGk2ajZlRmdQR2NrUExCVlRuOUVLbHhUN1NQbA?oc=5",
-      "title": "ブルーライトカットのめがね、目の負担軽減の助けにならず 23年国際研究で結論 - CNN",
-      "saved": "2026-11-20-hururaitokatutonomekane-mu-nofu-dan-qing-jian-nozhu-keninarasu-23nian-guo-ji-yan.md",
-      "ts": 1795229936
-    },
-    "e0391f6a1667db457619c158e7c6073cfb2cd01c1a9eab786df8e3757997fc1c": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003381/",
-      "title": "デジ庁、政府機関向けファイル共有サービスで漏えいか　7月末から第三者がアクセス",
-      "saved": "2026-11-20-tesiting-zheng-fu-ji-guan-xiang-kehuairugong-you-sahisutelou-eika-7yue-mo-karadi.md",
-      "ts": 1795229936
-    },
-    "6606406dab5167f61e47bb9bef3d06a0ed631ba77804b755c996e13a21ccef3c": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sSGluYmJJOHB1amt6YkYxTlZ5VWRfcHV2alZseE9yRjk5Mnk0alVoYUFhTTR5MnNoUFZ1Y09MVEtRbFVubFBPU0preTdEQjE3SmVMMg?oc=5",
-      "title": "英ヘンリー王子がテレグラフ紙に対し、必要ならロシアと戦うため軍に復帰する用意があると発言した - CNN",
-      "saved": "2026-11-20-ying-henriwang-zi-katerekurahuzhi-nidui-si-bi-yao-nararosiatozhan-utamejun-nifu-.md",
-      "ts": 1795229936
-    },
-    "bc0b8c6b3da6f039ea2af04f763a94b824718709f010d6f312c276fd7b2fa76d": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XSURGN1AxX2lyekhJWDhnemg4NWtSUnFCem9GTkhKVWtHUzRlWjd3RnQyT21yTXFzOTN3WWRXajVvZE1ubm9xZEVjS1lQNXQtelQ4Yw?oc=5",
-      "title": "アンソロピックの時価総額はナスダックでの取引初日に1兆7600億ドルに達した/Mike Segar/Reuters - CNN",
-      "saved": "2026-11-20-ansorohitukunoshi-jia-zong-e-hanasutatukutenoqu-yin-chu-ri-ni1zhao-7600yi-toruni.md",
-      "ts": 1795229936
-    },
-    "9be8a5a45a18a8b4db8a05a00b6aa75cbf83d443b979f2f6ebcd82efe0410d9b": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Zd2ZVT241QjVvME5XQTZwWmd4MDFUTDJWOVQ2NGY2Unhjd2tKYV9YTHdoV2cwSzByV0loTTlnbE5xbUdNUHFCQVotTUU5TXFwU1JEaw?oc=5",
-      "title": "極渦とエルニーニョが「大気バトル」を繰り広げている - CNN",
-      "saved": "2026-11-20-ji-wo-toeruniniyoka-da-qi-hatoru-wozao-riguang-keteiru-cnn.md",
-      "ts": 1795229936
-    },
-    "66a93810ab122fbc8eacded16fa48579ef79585dca730ef8f924ccd92ae4177e": {
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93T25zQk5mTnMzc25YaGFYQTFTMmNvX2pwckJ1ZG9oR2x1MTB0VXZWMU1jSGNXazR1SUhnRWJ3Y0RnS2dfZlF2OHk2WTE4V0c3NGQtU1BR?oc=5",
-      "title": "写真特集：氷のスイレンに穴をのぞき込むホッキョクグマ、26年自然写真コンテスト(4/12) - CNN",
-      "saved": "2026-11-18-xie-zhen-te-ji-bing-nosuirennixue-wonosokiip-muhotukiyokukuma-26nian-zi-ran-xie--4.md",
-      "ts": 1795229936
-    },
-    "f6505ea0cb91f44c79462707c3da5f0fc9427fbae03075cd79a4a5545def1fc3": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52cEx0b0JPdlMwM1pjam1DNy1EaUZ5UGhIZ3dHZk9SS3RjUktDczhsVGg3ODFpWVJGSW1jXzJFYnhmbG80RjUyY0JsMTV2TFR3RGZOWQ?oc=5",
-      "title": "アフガンで行方不明の旧ソ連兵士、３３年ぶりに生存を確認 - CNN",
-      "saved": "2013-03-07-ahukantexing-fang-bu-ming-nojiu-solian-bing-shi-33nian-hurinisheng-cun-woque-ren.md",
-      "ts": 1795229936
-    },
     "3046a6eff1935ae319c6ee16079bafbe71682d136015e7af14d56c099b3c9922": {
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KR3R0LW9jWHo4MlFrc0UycW5vbDVkSWpSZGx2QlNSOTBCdkM0RWtCaDRuM3dZc0VTY1JZc1BMYkdQeXlSV3lVWV9Mc0ZyU29HdXlr?oc=5",
       "title": "ホルムズ海峡におけるイランの攻撃、紛争開始以来の最高水準に 海事データ分析 - CNN",
@@ -8009,6 +7253,372 @@
       "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
       "saved": "2026-12-19-google-gemini-helium-fa-biao-gao-su-di-kosutotefu-za-natasukuwochu-li-wu-liao-yu.md",
       "ts": 1797642067
+    },
+    "60d19e827d2cbe1d566ec4c736b734fc6975ef57fce04813703e6a3f5a659bd0": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02WHlObnlUQllvSm9NT09tUTZSZ1ZzXzRXaE5UN0xoTkRNY2xOdW9LZTBQeGlaenk5eE1UQVJndnY4QzFmS2lQNzhFMk5wcUszMVhfUQ?oc=5",
+      "title": "チンパンジーに史上初のペースメーカー装着、元通り元気に 米フロリダ州 - CNN.co.jp",
+      "saved": "2026-12-21-tinhansinishi-shang-chu-nohesumekazhuang-zhao-yuan-tong-riyuan-qi-ni-mi-hurorita.md",
+      "ts": 1797826428
+    },
+    "6f2e61dcde727cb4e8d202f1af9595b7d42a564fa7679feeecab7c8f5bf185ea": {
+      "link": "https://www.bbc.com/japanese/articles/ckreed55djn0o?at_medium=RSS&at_campaign=rss",
+      "title": "ウクライナがクリミア橋をさらに攻撃、鉄道輸送が停止と",
+      "saved": "2026-12-21-ukurainakakurimiaqiao-wosaranigong-ji-tie-dao-shu-song-kating-zhi-to.md",
+      "ts": 1797826428
+    },
+    "f6f27ae0deccc3af541c970467b1191fa09ca4cab184ba9aeb7c3c62693536ae": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004085/",
+      "title": "ロボットと人の恋愛を規制？　中国政府がガイドライン提案　「感情的な依存」を危惧",
+      "saved": "2026-12-21-rohotutotoren-nolian-ai-wogui-zhi-zhong-guo-zheng-fu-kakaitorainti-an-gan-qing-d.md",
+      "ts": 1797826428
+    },
+    "c2a9798bfe1a4e2d6d827577ddf24bcd98924e4892371d193eb8cfb7d5952c40": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004220/",
+      "title": "「AIの攻防も一句に」川柳が映す採用現場の本音、学生の待遇重視や無断欠席も課題　就活リサーチ",
+      "saved": "2026-12-21-ainogong-fang-moyi-ju-ni-chuan-liu-kaying-sucai-yong-xian-chang-noben-yin-xue-sh.md",
+      "ts": 1797826428
+    },
+    "25cf605fa5c7cebb91726d783d29ab1b71278d7aa5e41359c210ec2e47845e24": {
+      "link": "https://www.bbc.com/japanese/articles/cr3ww6nwd1j0o?at_medium=RSS&at_campaign=rss",
+      "title": "レバノン首都で大規模な反政府デモ　ヒズボラ支持者ら武装解除などに抗議",
+      "saved": "2026-12-21-rehanonshou-du-teda-gui-mo-nafan-zheng-fu-temo-hisuhorazhi-chi-zhe-rawu-zhuang-j.md",
+      "ts": 1797826428
+    },
+    "6ca21c24b4bbe5b31fa6bb0d20c331b72e087a001a8bb9e209f8f122a5963fd7": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004219/",
+      "title": "AI起業家の支援組織設立　前LINEヤフー会長の川辺氏、「『バカ者の革命』ポイント」",
+      "saved": "2026-12-21-aiqi-ye-jia-nozhi-yuan-zu-zhi-she-li-qian-lineyahuhui-chang-nochuan-bian-shi-hak.md",
+      "ts": 1797826428
+    },
+    "00d3084cf3fe95496ca8a19b5a7110ace1b20443123ba9d987f1c812e7f6bade": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000003799/",
+      "title": "全社員の年収一律50万円アップ、Claude＆Copilotで実現　京都の旅館が実践する驚きのAI活用",
+      "saved": "2026-12-21-quan-she-yuan-nonian-shou-yi-lu-50mo-yuan-atuhu-claude-copilotteshi-xian-jing-du.md",
+      "ts": 1797826428
+    },
+    "9b50c7683f7b5c4afca4678d95ab330bc6f4f9b2dae7567dbbe2035e0da4a289": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+      "title": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も　独自の目標を追求し、稼働停止に",
+      "saved": "2026-12-21-openainoshe-nei-aiesientokazuo-qu-yashi-zuo-jia-xiang-shi-jie-te-jie-hun-shi-mo-.md",
+      "ts": 1797826428
+    },
+    "d572b4447d10e1c76a82ef6711d84adf3d02c08501cd204a26c66bbbe126c632": {
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0ydHB3QUtmRl9JVWtGVmtTRWFyd0s4MVU2U2RjdGktck9uSnYyaWM1cS00RE9NUVFuQWJma3dSOElzMlIyZWhqYnY5Um1WUTlNWU92ZW53?oc=5",
+      "title": "人気ゲーム「GTA6」、イランも禁止 アラブ諸国に広がる規制の動き - CNN.co.jp",
+      "saved": "2026-12-21-ren-qi-kemu-gta6-iranmojin-zhi-arahuzhu-guo-niguang-karugui-zhi-nodong-ki-cnn-co.md",
+      "ts": 1797826428
+    },
+    "4ea32499de6f2ceeef23c9a3c01aa33692cfd5a1f1d622155ead431ea9aa4890": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004208/",
+      "title": "「ウマ娘」などに影響、NHNテコラスへの不正アクセスは顧客システムの侵害が起点　脆弱性突かれ管理サーバに侵入許す",
+      "saved": "2026-12-21-umaniang-natoniying-xiang-nhntekorasuhenobu-zheng-akusesuhagu-ke-sisutemunoqin-h.md",
+      "ts": 1797826428
+    },
+    "9bdbc6f9e6f63683101a1c4bca8ebd5de9308f3362078fa968608a5cb05b0f5f": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRa2RVSHRzRm0xRlZWTDgyR0F4Rzc5SXl5azMzQ0NVVUpCNEUtNGlBX1pESDR1TWJpNFIxZzFEc29rSVMwMTF5MlRXVklQYmIzYzJn?oc=5",
+      "title": "セルビア、工場爆発の調査で国際的な支援を要請 ロシア関与の報道も - CNN.co.jp",
+      "saved": "2026-12-21-seruhia-gong-chang-bao-fa-nodiao-cha-teguo-ji-de-nazhi-yuan-woyao-qing-rosiaguan.md",
+      "ts": 1797826428
+    },
+    "ba4699b22dd86a0d29bb62a47b690099cd8e333fcccb2f7f6cde8381be888d4c": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3X2VQZTN3ZE5OU2t6c2E0OFpqUEZYNjBvVnJqbG9ZZGwwOWdSRENoUm0zWFo2ZmZfdjM4T2VjQk0ySmJjWHdIakRNc2hTellDS3Zr?oc=5",
+      "title": "テヘラン近郊で車両が爆発、2人死亡 「標的絞った暗殺」とイランメディア - CNN.co.jp",
+      "saved": "2026-12-21-teheranjin-jiao-teche-liang-kabao-fa-2ren-si-wang-biao-de-jiao-tutaan-sha-toiran.md",
+      "ts": 1797826428
+    },
+    "c70118ea34aa57cdaee933c153d2d6c5811ba607a7145086f1920185f18dae96": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+      "title": "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
+      "saved": "2026-12-21-ri-ben-noaihami-zhong-nizhen-rihui-saresok-kerunoka-3ren-noshi-zhe-niwen-ku-sohu.md",
+      "ts": 1797826428
+    },
+    "355a73e4478a95dae7f810dbf6fb44cac5d553cd3032dbe98147657039f34740": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news003.html",
+      "title": "2027年、総務は「つくって終わり」を卒業する　職場を育てる“ぶらぶら総務”のススメ",
+      "saved": "2026-12-21-2027nian-zong-wu-ha-tukututezhong-wari-wozu-ye-suru-zhi-chang-woyu-teru-hurahura.md",
+      "ts": 1797826428
+    },
+    "06aff717d115e7225d7f9280fc3d633b733c1bf5a3ecf5c254962155a1e14073": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+      "saved": "2026-12-21-meta-aiesiento-muse-tonohui-hua-woguang-gao-nihuo-yong-he-wu-xiao-hua-sitemogong.md",
+      "ts": 1797826428
+    },
+    "4ccbb07ead248d348f509b439d66b786e17f09ef6f54aab682391ccad07186aa": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004202/",
+      "title": "ファミマのネットプリントから印刷情報36万件漏えいか　アプリ関連サーバに不正アクセス",
+      "saved": "2026-12-21-huamimanonetutohurintokarayin-shua-qing-bao-36mo-jian-lou-eika-ahuriguan-lian-sa.md",
+      "ts": 1797826428
+    },
+    "598d2cbc104364177e1fc2bdc46c04fc630d0390b1e3c966fb9fdc2a166db3bf": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news009.html",
+      "title": "東大阪市の物流会社が“100種類のシステム”を内製!?　「自社エンジニアの採用」にこだわるワケ",
+      "saved": "2026-12-21-dong-da-ban-shi-nowu-liu-hui-she-ka-100zhong-lei-nosisutemu-wonei-zhi-zi-she-ens.md",
+      "ts": 1797826428
+    },
+    "ff77719d62199340c1d4510f0d6faf1e462c91e656c4877d15445c93aca3a0a9": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news007.html",
+      "title": "AIが船長に？　「釣り人の課題」が生んだシステムは「船のOS」になれるのか",
+      "saved": "2026-12-21-aikachuan-chang-ni-diao-riren-noke-ti-kasheng-ntasisutemuha-chuan-noos-ninarerun.md",
+      "ts": 1797826428
+    },
+    "259c52fbd84b673ca87a12b58bd04a8f4a70063f6cd1235fc3f4a080d3bad0a2": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news013.html",
+      "title": "急拡大する「コメ兵」何がすごい？　売上高は5年で4倍、他社と一線を画す“二刀流モデル“とは",
+      "saved": "2026-12-21-ji-kuo-da-suru-komebing-he-kasukoi-mai-shang-gao-ha5nian-te4bei-ta-she-toyi-xian.md",
+      "ts": 1797826428
+    },
+    "7256597374f0798afb424ddddefb0ddbd303c38cee4589220a69bf3e9692ab98": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news011.html",
+      "title": "オムロン、AI推進で直面した“意外な課題”　「話がかみ合わない」を解決する会議前のひと工夫とは？",
+      "saved": "2026-12-21-omuron-aitui-jin-tezhi-mian-sita-yi-wai-nake-ti-hua-kakamihe-wanai-wojie-jue-sur.md",
+      "ts": 1797826428
+    },
+    "53cbfc777389c4783681aafbd33e606bd0cfb6e567d5a48157bc5538d595a01d": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SMFB5bHpOb1Vkd3VkTGFya3V1aFBVUmxwNmt2R2pjdkRrVmNBMkswNVM0Y2JnOFZkazVSRFVDd2dxRTNPMXJmbWFWMDk3bFlvelAtNA?oc=5",
+      "title": "病院の前で飼い主の退院を６日間待ち続けたボンジュク - CNN.co.jp",
+      "saved": "2026-12-20-bing-yuan-noqian-tesi-izhu-notui-yuan-wo6ri-jian-dai-tisok-ketahonsiyuku-cnn-co-.md",
+      "ts": 1797826428
+    },
+    "b0249e08bcdb51c8b1a61f7dac385d74ba1d67b38af9dcca8914d524b3f27e6f": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNbllKR3FNN3puV21ZbWowTnlKU053djIzWnM5VERmcU1XNEVtN1Z0bzNUOGZka0JIcEFBdjBYaHVFM25xSGR6QjdDN0tQM0JoRDgzdQ?oc=5",
+      "title": "トルコの忠犬、病院前で6日間待機 飼い主の退院を待つ 21年 - CNN.co.jp",
+      "saved": "2026-12-20-torukonozhong-quan-bing-yuan-qian-te6ri-jian-dai-ji-si-izhu-notui-yuan-wodai-tu-.md",
+      "ts": 1797826428
+    },
+    "645212b7eba78685cb2ae970b5b9fae2fe5b74092c341536a973fe49a717c44e": {
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XUkZDbUhZX1BjZkZvWUZVSm1ER0dWZjAzaVR2bnpmY0dNU3JnZmhWWWhwLXdTMEl2dk9lTzRYbnFYYWlTME5PUVd6SzFpSGwtb29RLW5B?oc=5",
+      "title": "「デューンズデイ」が週末の映画館を席巻、北米の興収記録塗り替える勢い - CNN.co.jp",
+      "saved": "2026-12-20-teyunsutei-kazhou-mo-noying-hua-guan-woxi-juan-bei-mi-noxing-shou-ji-lu-tu-riti-.md",
+      "ts": 1797826428
+    },
+    "74664cd9f30d00b013b4d6e6033dd007b561df67812488ec50b2dffe2796d07a": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2cUc0LWlKT3ZBMjc5MTlEeWhnQ20wMDJmSXM4bnZ4MmZHbWYwam84M29sVkdqM2FfempRamtvYy0xLVFoR1djRVFNVlFjRVUzOHNn?oc=5",
+      "title": "元聖職者がレイプの罪で禁錮16年、性的虐待を「神の定め」と説く 英国 - CNN.co.jp",
+      "saved": "2026-12-20-yuan-sheng-zhi-zhe-kareihunozui-tejin-gu-16nian-xing-de-nue-dai-wo-shen-noding-m.md",
+      "ts": 1797826428
+    },
+    "40d6da99a416b6e6e63d7bfe158c56bc7ba17e0744caabd9a713bb48aaca1469": {
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0SW92MUVSeW95dFJoRGs2MnRyNzhkODI1VEVVQlJjTUZQYjBPTjNUbTJhZGNtZVlnVGd2TlpiYU9HdlNmRUN0cmJTcktPaEk?oc=5",
+      "title": "移民船が岩に衝突、15人死亡 伊沿岸警備隊が救助活動 - CNN.co.jp",
+      "saved": "2026-12-20-yi-min-chuan-kayan-nichong-tu-15ren-si-wang-yi-yan-an-jing-bei-dui-kajiu-zhu-huo.md",
+      "ts": 1797826428
+    },
+    "7dea7b3217b1b2b64e5c4b32c519b8d25211e1a30aef55afa53719ad4da19c07": {
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZV0twclk0RWJVdkpMcWtnZVg1X0pKSEFqeFkweEk2SGk2N2JOelZaVnp3RkFiWS12RmlLY0JpNEJHRWNLN09SRzlFZEJjYVk?oc=5",
+      "title": "街頭にあふれる新政権への抗議デモ、テルアビブ - CNN.co.jp",
+      "saved": "2026-12-20-jie-tou-niahureruxin-zheng-quan-henokang-yi-temo-teruahihu-cnn-co-jp.md",
+      "ts": 1797826428
+    },
+    "85c7644c7a8b36ff5f5672e2e7b8ccd1ac1c9cd20597dd009c38e0ba6061d61d": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10U0ZNNGhWWnV2OUR6M3NVR3ExemRRdTJ1RDMyRTVoRDZWaVhPcGJleEJ5XzJIN1M2bzAxWTNrd3c3SU1jclN1WWNpQTJpMDNkQndF?oc=5",
+      "title": "【分析】新政権打倒のうねりが街頭へ、退陣後も続くネタニヤフ氏の闘い - CNN.co.jp",
+      "saved": "2026-12-20-fen-xi-xin-zheng-quan-da-dao-nounerikajie-tou-he-tui-zhen-hou-mosok-kunetaniyahu.md",
+      "ts": 1797826428
+    },
+    "b78cf8f5c7f7077883a7e12d25266ce35e33a2d3fcb228bffe41ab45b967b23a": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SbDh4NzV1TmtZREFUb0gxeGtBRDI2VGlJV2labE9GNlBnOTFNY1YzXzE3WXo2X0FRcnRUc3JUcTBWdVByeWxjdG9iay04WWQ1?oc=5",
+      "title": "トランプ政権、ソマリア難民数千人を強制退去の対象に - CNN.co.jp",
+      "saved": "2026-12-20-toranhuzheng-quan-somarianan-min-shu-qian-ren-woqiang-zhi-tui-qu-nodui-xiang-ni-.md",
+      "ts": 1797826428
+    },
+    "cc4d869c1201e48982d6cfb3ba84438ea4372f2ce72c6174e0ce05ffdefa889f": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004211/",
+      "title": "「EVは維持費が安い」は本当か　テスラ「モデル3」5年の実績とプリウスの試算で検証",
+      "saved": "2026-12-20-evhawei-chi-fei-kaan-i-haben-dang-ka-tesura-moteru3-5nian-noshi-ji-tohuriusunosh.md",
+      "ts": 1797826428
+    },
+    "9c547ebd378e8c681eb88ff157a4fbb52dd6ac11bf620a700ff65e811b27741b": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kWnRiS1lYTUluLXMyaDJaVGlLbnlmWlVKa2IxU1ZnUGxmclhNUzExOUoybzRtZFB2NXlaM0tjYzE4eHVHSE1nYnp5MHZwRzZa?oc=5",
+      "title": "エプスタイン文書公開法案、拒否権巡り政権の見解割れる トランプ氏への政治的影響に懸念の声 - CNN.co.jp",
+      "saved": "2026-12-20-ehusutainwen-shu-gong-kai-fa-an-ju-fou-quan-xun-rizheng-quan-nojian-jie-ge-reru-.md",
+      "ts": 1797826428
+    },
+    "e3496d0c9d2faafb41937a844564f9f56f8ac5fa92ad5dabdfd8841f08de470d": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43UGxWZ194bEJtU2l0U25Qbmxhb09ZTDVORER6UUVQbUxRN0g1Nk9tMExpY1RtVHZWOXFrV2VLZWhlZWlJSWo1VFRGMk8xOUZyaHNxQQ?oc=5",
+      "title": "米保守系団体の集会で演説するバンス副大統領に対して、組織的なやじが浴びせられた - CNN.co.jp",
+      "saved": "2026-12-20-mi-bao-shou-xi-tuan-ti-noji-hui-teyan-shuo-suruhansufu-da-tong-ling-nidui-site-z.md",
+      "ts": 1797826428
+    },
+    "08edcf351c849e4d39020befc2f39e0f9b0d0cd179d8178ccb89136133b36da9": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15cERxYVVrMS0wblR5U09QT3FyekF0NEtMNFpucUdkMktvR0c2cGFtaURBQzJ1Zl9iRWtyOXJRYXkxd0U4NUFBX1l3c2p4MXlY?oc=5",
+      "title": "保守団体の集会でバンス氏にやじ、極右配信者の支持者たちが組織的に実行 米フェニックス - CNN.co.jp",
+      "saved": "2026-12-20-bao-shou-tuan-ti-noji-hui-tehansushi-niyasi-ji-you-pei-xin-zhe-nozhi-chi-zhe-tat.md",
+      "ts": 1797826428
+    },
+    "90be8754af15467c3faa18ba28e23716793404855c4850222e25e36f4d28cb11": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "saved": "2026-12-20-google-deepmindnoaian-quan-xing-yan-jiu-ze-ren-zhe-katui-she-aiban-tierunohuiri-.md",
+      "ts": 1797826428
+    },
+    "053dfa50e86d3551d889f13e14470c46d8172d2f593839c358a8607dfccc58d7": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/20/news002.html",
+      "title": "ボーナス支給の翌日に辞める部下　「もらい逃げ」と嘆く上司――「すれ違い」のウラで企業が陥る“3つの誤解”",
+      "saved": "2026-12-20-honasuzhi-gei-noyi-ri-nici-merubu-xia-moraitao-ke-totan-kushang-si-surewei-i-nou.md",
+      "ts": 1797826428
+    },
+    "e08fd423f7a09a990f6036ba0b392eed62098141b281f9689b6c67b8fd0d4709": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+      "saved": "2026-12-20-anthropic-claude-niyorullmyan-jiu-wozhi-xian-he-an-quan-dui-ce-woxun-rijing-zhen.md",
+      "ts": 1797826428
+    },
+    "dec810aca3633399b2b1f62ef0e05dc9c71c6b63586541fcb1fb2d8ec5e9206d": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ENXZGUUoyQ0lkelBaWTlSY0tjVjJ3UVVJY2g2ZDBuaThJc1JiY0h3eVVLT3UyQ3BxdWtSNGljMzBLNmw2Zkd4Q2p4NXV4Y1k5UUZzRQ?oc=5",
+      "title": "中国系米国人の地質学者ヨウリン・チェン氏と妻のユファン・ロン氏が並んでポーズを取っている写真＝カナダ・ブリティッシュコロンビア州のヨーホー国立公園/Dr. Yufang Rong/Handout/Reuters - CNN.co.jp",
+      "saved": "2026-12-20-zhong-guo-xi-mi-guo-ren-nodi-zhi-xue-zhe-yourintienshi-toqi-noyuhuanronshi-kabin.md",
+      "ts": 1797826428
+    },
+    "40c0e7809e4b3e5986e9455a0689b924739d66df3af0c6277f4f8a26c1b21a37": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mMmdCRThCelpQcC01WXBIMTZJVFpyTVltcDJiLTlJdEQ0OS04SW5XeEFfS0Z2RmxncWlPVzAxWThfamY1bXhvRkVsOHBBa0pFMFl0dg?oc=5",
+      "title": "男性が空港のモニター乗っ取り、プレステつなぎ遊ぶ 注意され「ゲームオーバー」 20年米 - CNN.co.jp",
+      "saved": "2026-12-19-nan-xing-kakong-gang-nomonitacheng-tuqu-ri-huresutetunakiyou-hu-zhu-yi-sare-kemu.md",
+      "ts": 1797826428
+    },
+    "5ecebac6c00b8c5ffdb88cbb6972b4a560aaa8c31e7595bbba3ad4563ee11976": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+      "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+      "saved": "2026-12-19-1password-bu-zheng-akusesunodiao-cha-jie-guo-wogong-biao-wei-nocai-yong-mian-jie.md",
+      "ts": 1797826428
+    },
+    "c81e5be6accbfa5a7801437411c6118e3ac17fb6041c6fd5e5e133383aaf80fc": {
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GY1RuekE4NmhtMTg2RE9Pa3QtWXdNalBhbWdUNWNpQTlUY1YteHdoRlN1MkY5NVZjTDFHUnZScjNqQkJKOG50a3FmSXBCV0hKcVZHU3ZOMlRhZw?oc=5",
+      "title": "「デューン 砂の惑星PART3」、中国で先行上映の中止相次ぐ ダライ・ラマに関する衣装デザイナーの発言原因か - CNN.co.jp",
+      "saved": "2026-12-19-teyun-sha-nohuo-xing-part3-zhong-guo-texian-xing-shang-ying-nozhong-zhi-xiang-ci.md",
+      "ts": 1797826428
+    },
+    "d0cdac8e09830262df3b9b0dfe506ec2edaa774e6ae7c40fe8e78d02b4fd430e": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
+      "saved": "2026-12-19-openai-gpt-live-1-2-fa-biao-jian-ru-wen-ku-hua-suwotong-shi-nichu-li-dot-tonoyin.md",
+      "ts": 1797826428
+    },
+    "52f071db6366d8f51d2fa8395f582eb7ca5b5f1b11e11013a54153c877fb5b45": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/19/news014.html",
+      "title": "「ウマ娘」2週間で緊急AWS移行、間に合うのか？　見えてきたシステム移行の難しさ",
+      "saved": "2026-12-19-umaniang-2zhou-jian-tejin-ji-awsyi-xing-jian-nihe-unoka-jian-etekitasisutemuyi-x.md",
+      "ts": 1797826428
+    },
+    "5d3f6cd2923a580194f7da029d752d11dffa8edbd8ce31590179b38ce128670b": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+      "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス",
+      "saved": "2026-12-19-nosima-mohairuhui-yuan-nomeatonatozui-da-1848mo-jian-lou-ei-she-nei-notetafen-xi.md",
+      "ts": 1797826428
+    },
+    "2cd3921c7ec0b98cb71c8822c6d2e0557f93bd082fa6b0dfc2e346d1080f46c8": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+      "title": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい　クレカ番号や銀行口座番号、パスポート番号も",
+      "saved": "2026-12-19-tonkinodian-zi-mane-majica-nibu-zheng-akusesu-gu-ke-qing-bao-yue-75mo-jian-lou-e.md",
+      "ts": 1797826428
+    },
+    "010099ad2dcd0fb6cd8129063c0a66cac1a3891bbdfd3f696a03a86a91b83443": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13RjBrcTlVM1cta2R4THpfNXdlUVVrcDlqLXltZmFhOTdKRS1lNkgzdDZVdVlVMmZuazlZVmNnREpWZEl5M3VDdnlOR1UtRl9aQ1VZ?oc=5",
+      "title": "伊ランペドゥーザ島沖でゴムボートが岩に衝突、15人死亡 「希望」と書かれたTシャツの少女も - CNN.co.jp",
+      "saved": "2026-12-19-yi-ranhetousadao-chong-tekomuhotokayan-nichong-tu-15ren-si-wang-xi-wang-toshu-ka.md",
+      "ts": 1797826428
+    },
+    "52fbe2bb50717306c8a542cad1e9bcafeffe38635565751b43207a9a0b02460c": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
+      "title": "えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい　ロッカー予約サイトからも1694人分",
+      "saved": "2026-12-19-ekinetutonibu-zheng-akusesu-jre-id-1mo-3336ren-fen-lou-ei-rotukayu-yue-saitokara.md",
+      "ts": 1797826428
+    },
+    "29f76c25b6e76c0d45b3b50dd050d1642b11da5ac3f20856685b06a6765c829e": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004201/",
+      "title": "テスラ「モデル3」オーナー、初のユーザー車検に挑戦　“鬼門”といわれた検査の行方は",
+      "saved": "2026-12-19-tesura-moteru3-ona-chu-noyusache-jian-nitiao-zhan-gui-men-toiwaretajian-cha-noxi.md",
+      "ts": 1797826428
+    },
+    "85a54148d2a86a8c027cc6fe6b235e0753a78de071b1f3806fb13d6377828958": {
+      "link": "https://www.bbc.com/japanese/articles/cm9303yzn59lo?at_medium=RSS&at_campaign=rss",
+      "title": "日本が防衛費を大幅増額　「強い危機感の下」で決定と高市首相",
+      "saved": "2026-12-19-ri-ben-kafang-wei-fei-woda-fu-zeng-e-qiang-iwei-ji-gan-noxia-tejue-ding-togao-sh.md",
+      "ts": 1797826428
+    },
+    "48fb7c6187b305443c576526b9e3c16e3cd753988fda15a60340930e4db38fcc": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NemhvZFBvNVZWUTBBY3FhN1VxVjJLcFFoaEJIcDZ3WkVFNlJWVDdpaW91N1BzY2VHcnNQb0M1YkxCSlpvdkpmLUtpTmtqeWJR?oc=5",
+      "title": "【分析】対キューバ軍事作戦、ベネズエラ急襲ほどあっさりとはいかない可能性 その理由は - CNN.co.jp",
+      "saved": "2026-12-19-fen-xi-dui-kiyuhajun-shi-zuo-zhan-henesueraji-xi-hotoatusaritohaikanaike-neng-xi.md",
+      "ts": 1797826428
+    },
+    "5c232d68556f133ba6238d4819ff70b7938589458d69c8b66652cf6897d48fde": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "saved": "2026-12-19-aishi-dai-nibi-yao-nanoha-sukusiyoli-tatuta-heng-sukurorumotekiru-fmv-mouse-x-te.md",
+      "ts": 1797826428
+    },
+    "d62fa0abcd4003828cc289a244c85444a4ea2a6b21a2555fca4df75e56d5c588": {
+      "link": "https://www.bbc.com/japanese/articles/cqwy4ynnde1zo?at_medium=RSS&at_campaign=rss",
+      "title": "バーナム英首相、イギリスは「博物館国家」であってはならないと　貴族院廃止の意図説明",
+      "saved": "2026-12-19-hanamuying-shou-xiang-ikirisuha-bo-wu-guan-guo-jia-teatutehanaranaito-gui-zu-yua.md",
+      "ts": 1797826428
+    },
+    "874dc98899222a02ae1386e9c3f1508b823c7ed3149f9c997e35c01e775d951f": {
+      "link": "https://www.bbc.com/japanese/articles/c6jrer7v937qo?at_medium=RSS&at_campaign=rss",
+      "title": "マドゥロ氏失脚に賭けて巨利得た米兵、電信詐欺で有罪　拘束作戦に関与",
+      "saved": "2026-12-19-matouroshi-shi-jiao-nidu-keteju-li-de-tami-bing-dian-xin-zha-qi-teyou-zui-ju-shu.md",
+      "ts": 1797826428
+    },
+    "a025fe2569748788978653035502e8d7b34a8faa40d919b8becaee171352b789": {
+      "link": "https://www.bbc.com/japanese/articles/cm7828jg7443o?at_medium=RSS&at_campaign=rss",
+      "title": "ウクライナがクリミア半島とロシアをつなぐ橋を攻撃、ロシア当局が発表",
+      "saved": "2026-12-19-ukurainakakurimiaban-dao-torosiawotunakuqiao-wogong-ji-rosiadang-ju-kafa-biao.md",
+      "ts": 1797826428
+    },
+    "0ebf67e9fd3f1321d6cfa16673bf4de7cee9380e411cbc943982070a2cce57d5": {
+      "link": "https://www.bbc.com/japanese/articles/cw7727nry5ddo?at_medium=RSS&at_campaign=rss",
+      "title": "マンジョーネ被告に拘禁35年以上の量刑　米保険会社CEO殺害",
+      "saved": "2026-12-19-mansiyonebei-gao-niju-jin-35nian-yi-shang-noliang-xing-mi-bao-xian-hui-she-ceosh.md",
+      "ts": 1797826428
+    },
+    "d5840f10567c87cdef85bec0e35a612936e6c6b6498c5c0a9f6d91ae7f30d66a": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nM3ltTVVpS1RmTjV2RG1KU0U2ZURuMFUzeGlDU2xFMkp6OUxkTU5Qb1kydDRsMEtVSjdkbWRneTJ3T01Rc1VJTlRQWFdKMXFT?oc=5",
+      "title": "NYの通りに巨大陥没穴 道路を閉鎖、建物の避難措置も - CNN.co.jp",
+      "saved": "2026-12-19-nynotong-riniju-da-xian-mei-xue-dao-lu-wobi-suo-jian-wu-nobi-nan-cuo-zhi-mo-cnn-.md",
+      "ts": 1797826428
+    },
+    "2bb20c69683b5c850a3ba92ae1998a067e0a3cf82cfb8aab18383f2d9b444b58": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00VXFGQktBemJvTkxvbHhzRGhLNjgzanNQd1pQZXdNMnFwdzVRRnlpUVJhUWpuY1RIU0dLeDhkUFNSendsV1ZxTGlST0ZQYUxx?oc=5",
+      "title": "トランプ氏、司法長官らとの電話で怒りぶちまけ 政敵への捜査難航で説明要求 CNN EXCLUSIVE - CNN.co.jp",
+      "saved": "2026-12-19-toranhushi-si-fa-chang-guan-ratonodian-hua-tenu-rihutimake-zheng-di-henosou-cha-.md",
+      "ts": 1797826428
+    },
+    "decc0820639a412f605796bad8e50ef027bfa821a67e99ef66955049c64be9b0": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004163/",
+      "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた　ファインダー付きで何が変わった？",
+      "saved": "2026-12-19-5nian-hurifu-huo-no-om-system-pen-woyu-nojie-teshi-tutemita-huaintafu-kitehe-kab.md",
+      "ts": 1797826428
+    },
+    "f257b695af9cec73e5b7013d2d368f27c473101cd162feb203243236bef137f4": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wbU5OWHJRemg3aEtiRk01QzJyaTNBRFlUMWdraVYybDhRUmwxa0VQSU10Q0paSWhOUUI2YTN0YXNyeGtOblEzUklrOUw3Z3p6SVQ5aw?oc=5",
+      "title": "中国で2年間拘束されているとみられる米国人科学者、ヨウリン・チェンさんの写真を持つ妻/Jacquelyn Martin/AP - CNN.co.jp",
+      "saved": "2026-12-19-zhong-guo-te2nian-jian-ju-shu-sareteirutomirarerumi-guo-ren-ke-xue-zhe-yourintie.md",
+      "ts": 1797826428
+    },
+    "4ef9865f4da3504d40e27122d1be0432a46f3dafe78c985425fc9841b65e6885": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sWlNLdzdqVU13RUdfTHFMNUJub1FoRkd2QTJ6NHFhUVhveHlIMUZUOGQ2djNIYnpJZnN6ZWJpZTZ1NWwyZE1Nd2d5RXdJWktO?oc=5",
+      "title": "中国を訪れた米科学者、二度と戻らず 妻はトランプ氏の解放努力に期待(1/2) - CNN.co.jp",
+      "saved": "2026-12-19-zhong-guo-wofang-retami-ke-xue-zhe-er-du-toli-rasu-qi-hatoranhushi-nojie-fang-nu-2.md",
+      "ts": 1797826428
+    },
+    "7f7e81e91d6b32c1b6facc0d254e021dd6103c316e1f36de51bcc2202d91b34a": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LWUM1dVlDRTNqWEt1Umt1YXZmOEhBMXZzYzVBNmhjaENfWnk2NUFpNC1WQ01wd0Z1SmNaTVlPSVM0OC1rRnl0ZTVnZ2kyV3c3eWpjVQ?oc=5",
+      "title": "匿名の来店客が37ドルの飲食代に対し、1万6000ドルのチップを支払う出来事があった - CNN.co.jp",
+      "saved": "2026-12-15-ni-ming-nolai-dian-ke-ka37torunoyin-shi-dai-nidui-si-1mo-6000torunotituhuwozhi-f.md",
+      "ts": 1797826428
+    },
+    "830af6c8acf1912dd64bdc38f3f87e4715ca109737e22bda8cc383c4ddc9e7f4": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCaXlNbWxxZXdETzFLbHltRk8yZFlMS25yams5UGtHajhoY05QYnF3V1paQkdFUC0zSnFKaVpYTVlkSTBuZWp3WFQxX0RyNWw4eThtRQ?oc=5",
+      "title": "地震に見舞われた中国甘粛省白銀市で、住民の避難を支援する警察官ら - CNN.co.jp",
+      "saved": "2026-12-14-di-zhen-nijian-wu-waretazhong-guo-gan-su-sheng-bai-yin-shi-te-zhu-min-nobi-nan-w.md",
+      "ts": 1797826428
+    },
+    "918619567f4975212f14ccd526dc85a89717de390d0871407c7087052befd13d": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Sa3REUDdfbE9uQU9wX3BacFlhNzdOMklTWDVjNzJrTVc0bTlUX1NHXzlwbmYya1Z0eER1U0RiTFhiZDhrVWctenA0YU14dWhPcl9QeA?oc=5",
+      "title": "「クマが一緒にいてくれた」 行方不明の男児を森で発見 - CNN.co.jp",
+      "saved": "2019-01-29-kumakayi-xu-niitekureta-xing-fang-bu-ming-nonan-er-wosen-tefa-jian-cnn-co-jp-2.md",
+      "ts": 1797826428
     }
   }
 }
