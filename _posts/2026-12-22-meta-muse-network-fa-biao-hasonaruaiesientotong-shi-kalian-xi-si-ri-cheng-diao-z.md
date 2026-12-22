@@ -1,0 +1,8 @@
+---
+title: "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行"
+date: 2026-12-22 10:31:26 +0900
+categories: [ITmedia]
+---
+Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。
+
+[続きを読む →](https://www.itmedia.co.jp/news/article/2612/22/2000004273/)
