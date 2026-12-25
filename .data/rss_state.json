@@ -1,65 +1,5 @@
 {
   "done": {
-    "a060371bab1d4b421606dff7637c5379cb2169781bef0a8d52833e7b0b43f07e": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/24/2000003427/",
-      "title": "ソフトバンク、アイティメディアの売却検討か　2社「コメント控える」「決定した事実ない」",
-      "saved": "2026-11-24-sohutohanku-aiteimeteianomai-que-jian-tao-ka-2she-komentokong-eru-jue-ding-sitas.md",
-      "ts": 1795539684
-    },
-    "c5d4c8ba4c61c09fc38731a79efc1a25a7655158f173f185345353d6ef973c29": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/24/2000003419/",
-      "title": "無印良品、不正アクセスで株主優待が“紙に逆戻り”　電子クーポンにはいつ戻る？　広報に聞いた",
-      "saved": "2026-11-24-wu-yin-liang-pin-bu-zheng-akusesutezhu-zhu-you-dai-ka-zhi-nini-li-ri-dian-zi-kuh.md",
-      "ts": 1795539684
-    },
-    "98cfa4ff6bbba2e9952a09492eb6a8ac5f3484a9975a31c266e752fc937412f3": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/24/2000003405/",
-      "title": "月に3度の障害……揺らぐドコモの信頼　通信品質が安定しない理由は？",
-      "saved": "2026-11-24-yue-ni3du-nozhang-hai-yao-rakutokomonoxin-lai-tong-xin-pin-zhi-kaan-ding-sinaili.md",
-      "ts": 1795539684
-    },
-    "da0a5db0573d9ac15a816bf7849e1fd5b2d83ba476c49f92602636731d415a13": {
-      "link": "https://www.bbc.com/japanese/articles/ckvg2qyr1ypno?at_medium=RSS&at_campaign=rss",
-      "title": "【解説】 ウクライナでの戦争が拡大、リビア海域でのロシア艦船攻撃から分かること",
-      "saved": "2026-11-24-jie-shuo-ukurainatenozhan-zheng-kakuo-da-rihiahai-yu-tenorosiajian-chuan-gong-ji.md",
-      "ts": 1795539684
-    },
-    "7980630b2a9747b158ea33a2a148b7b05de7bcb6bb7d0597abdbead19f6efa59": {
-      "link": "https://www.itmedia.co.jp/business/articles/2611/24/news035.html",
-      "title": "アンソロピックはなぜ、OpenAIを差し置いて「史上最大IPO」できたのか　“事業展開のうまさ“を識者が語る",
-      "saved": "2026-11-24-ansorohitukuhanase-openaiwochai-sizhi-ite-shi-shang-zui-da-ipo-tekitanoka-shi-ye.md",
-      "ts": 1795539684
-    },
-    "94b4cd48bed74b8b8ffe8e561208ac117eb57ac824f9ba6cf7a3286cebb64f1e": {
-      "link": "https://www.bbc.com/japanese/articles/cvp865xdg927o?at_medium=RSS&at_campaign=rss",
-      "title": "トルコ富豪、アンドリュー元王子に75万ポンド提供と　法廷で証言",
-      "saved": "2026-11-24-torukofu-hao-antoriyuyuan-wang-zi-ni75mo-hontoti-gong-to-fa-ting-tezheng-yan.md",
-      "ts": 1795539684
-    },
-    "b9289a337d56476586133f480db73c0f569771773acac5ea6c551c03a4814643": {
-      "link": "https://www.bbc.com/japanese/watch/cxnv41n72ldqo?at_medium=RSS&at_campaign=rss",
-      "title": "「世界経済史上最大のUターン」フアン氏のエヌビディア復帰、専門家の反応は",
-      "saved": "2026-11-24-shi-jie-jing-ji-shi-shang-zui-da-noutan-huanshi-noenuhiteiafu-gui-zhuan-men-jia-.md",
-      "ts": 1795539684
-    },
-    "d01bd875386d324207e262a9d1ef48e74f23fabfb02e5bbdca8768bd515216c9": {
-      "link": "https://www.bbc.com/japanese/articles/cvn0d5pw63plo?at_medium=RSS&at_campaign=rss",
-      "title": "ネパール新首相がインド初訪問、関係再構築を模索　インドは復興支援に16億ドル約束",
-      "saved": "2026-11-24-neharuxin-shou-xiang-kaintochu-fang-wen-guan-xi-zai-gou-zhu-womo-suo-intohafu-xi.md",
-      "ts": 1795539684
-    },
-    "f1615bcb90b53162927d2b1cd01e1febadb058ce195a6a3205fcfd534ac33ffc": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/24/2000003409/",
-      "title": "東京都内自治体の中小企業向けサイバーセキュリティー支援相次ぐ　専門家訪問や窓口開設",
-      "saved": "2026-11-24-dong-jing-du-nei-zi-zhi-ti-nozhong-xiao-qi-ye-xiang-kesaihasekiyuriteizhi-yuan-x.md",
-      "ts": 1795539684
-    },
-    "3d3913ed55b07ef517f1c66dbace153765d79f97163d3a31db6e5c23644f9058": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/24/2000003408/",
-      "title": "爆増するサイバー攻撃、魔の手はITだけでなく「OT」にも　元米軍のセキュリティ専門家が警鐘",
-      "saved": "2026-11-24-bao-zeng-surusaihagong-ji-mo-noshou-haittaketenaku-ot-nimo-yuan-mi-jun-nosekiyur.md",
-      "ts": 1795539684
-    },
     "8c11b4bec15a112d5f6c52f76f946d22a3caa8cea1a7b5aec56d72fc1ec06018": {
       "link": "https://www.bbc.com/japanese/watch/c9m2jlx13y67o?at_medium=RSS&at_campaign=rss",
       "title": "トランプ氏がフアン氏のCEO復帰を後押し、AI生成画像も投稿",
@@ -8375,6 +8315,198 @@
       "title": "写真特集：「ミリオンダラー・ベイビー」に「ローハイド」、イーストウッドさんのキャリアを振り返る(2/9) - CNN.co.jp",
       "saved": "2026-12-23-xie-zhen-te-ji-miriontaraheihi-ni-rohaito-isutoututosannokiyariawozhen-rifan-ru--9.md",
       "ts": 1798110682
+    },
+    "3a003e39c93441b1b8eedd19d64ce0b3d6b1ba52a6c8d6db76d589c0057d46db": {
+      "link": "https://www.bbc.com/japanese/articles/cxlyyv7mly36o?at_medium=RSS&at_campaign=rss",
+      "title": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
+      "saved": "2026-12-25-rosiatoukurainanokurisumasuting-zhan-oomunewei-chi-toliang-da-tong-ling-ukuraina.md",
+      "ts": 1798164649
+    },
+    "17c4d5bae53e3be84a82f91393b4c90930cd604dead9b1f2d43e022986088522": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004401/",
+      "title": "老舗ISP「ベッコアメ」終了へ　32年の歴史に幕　「設備老朽化」で　GMOインターネットが発表",
+      "saved": "2026-12-25-lao-pu-isp-hetukoame-zhong-liao-he-32nian-noli-shi-nimu-she-bei-lao-xiu-hua-te-g.md",
+      "ts": 1798164649
+    },
+    "0d0421476fb2992fbfb1251aef7edc16231ad62f7ac46e50002ac40d3095c21b": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKMWZ4YlNVX0xVbERxNlJyd0VYVnJ2aEpZTzZjZVhOZGNON0tLYnBJMGlkMklCa2JZYlVBQ1dXMVdFeG1EYWRLQ0h3OXVkZ2Nqck5j?oc=5",
+      "title": "「静かなクリスマス」は一筋の希望、それでも停戦持続は信じられず 攻撃止んだウクライナ(1/2) - CNN.co.jp",
+      "saved": "2026-12-25-jing-kanakurisumasu-hayi-jin-noxi-wang-soretemoting-zhan-chi-sok-haxin-siraresu-.md",
+      "ts": 1798164649
+    },
+    "25dd345dd6721c7716b508f30ccbb5d2429feff461b05b82b7ef2c738047ba26": {
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hRDVIS0tScG9mREJqSk04NFVRbW9xVzRfZlk1cWcwMTBXVUtxdk5pZno3cG5pcjVWUTh1eGJ0cmxaTmJnOXpGcHc5enByVkk?oc=5",
+      "title": "「たとえ5時間だけでもありがたい」 停戦のウクライナ - CNN.co.jp",
+      "saved": "2026-12-25-tatoe5shi-jian-taketemoarikatai-ting-zhan-noukuraina-cnn-co-jp.md",
+      "ts": 1798164649
+    },
+    "fb82a38f420ba1ebc2f97fd26bcc2c155582ecd4945a8f0bf703e81c0816f0be": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "saved": "2026-12-25-microsoft-aisaihagong-ji-nowu-tai-li-wogong-kai-zhi-shi-wowu-jie-suruai-chi-ze-s.md",
+      "ts": 1798164649
+    },
+    "eb96bf080f8e8a36197a0832dd9e602bcf18862d60256c272c56efcc3dacd4fb": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004398/",
+      "title": "「GMOイエラエ」上場承認　「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」",
+      "saved": "2026-12-25-gmoierae-shang-chang-cheng-ren-netutonosekiyuriteimogmo-nozhong-he-lian-jie-kara.md",
+      "ts": 1798164649
+    },
+    "4da021242b746a13f83c22dd3a0f4e3925117589cefe2964bac00f877e2c1b79": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "saved": "2026-12-25-aiesientohanase-jie-hun-shi-woju-ketanoka-openaikashe-nei-ainoyu-xiang-wai-noju-.md",
+      "ts": 1798164649
+    },
+    "eea392049eb4ac971e3c9ddbd7e9b4e78d4d2e5f124f5ac30c499843390deae4": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tOVZOdzVzcEVGQUFOTEl3T3g1U21zTTdBTktJTFYyTloyVE9VcFNrN0NWUExvaHIyX2VFOHc0NkxoSjZVdXhvc0pSdGF3SU1u?oc=5",
+      "title": "米国防総省、宗教局トップにヘグセス氏の側近起用 人種差別や同性愛嫌悪の投稿拡散 - CNN.co.jp",
+      "saved": "2026-12-25-mi-guo-fang-zong-sheng-zong-jiao-ju-totuhunihekusesushi-noce-jin-qi-yong-ren-zho.md",
+      "ts": 1798164649
+    },
+    "387499855e5764054ba1623ab712771a95541c005c8ff8b445a7cd3e2895be93": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
+      "title": "オランダ裁判所、MetaのAIグラスの販売を禁止　プライバシー侵害とGDPR違反で",
+      "saved": "2026-12-25-orantacai-pan-suo-metanoaikurasunofan-mai-wojin-zhi-huraihasiqin-hai-togdprwei-f.md",
+      "ts": 1798164649
+    },
+    "47e25bff1ec77c9129c0f11d44b5f5cd6accd7896b1eae8d8c7650db8974c726": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news011.html",
+      "title": "食品の消費税1％、小売はどう備える？　本当の山場は2029年4月「一斉値上げ」のタイミング",
+      "saved": "2026-12-25-shi-pin-noxiao-fei-shui-1-xiao-mai-hatoubei-eru-ben-dang-noshan-chang-ha2029nian.md",
+      "ts": 1798164649
+    },
+    "fcdc901b30c80584a74ab2c9b189da3156cb466989a11bdc6db9494ccc6a5407": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news010.html",
+      "title": "スーパーの総菜売り場のライバルは牛丼チェーンに？　食品の消費税1％で変わる小売と外食",
+      "saved": "2026-12-25-suhanozong-cai-mai-richang-noraiharuhaniu-jing-tienni-shi-pin-noxiao-fei-shui-1-.md",
+      "ts": 1798164649
+    },
+    "6c3e99bfeb33ce76fc4c43c48e33db00a3636b65eba1701778169a6d715a617a": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
+      "title": "不正取引被害の「お名前.com」FX用VPS終了　ユーザー領域内に不正プログラム、データ返却不能",
+      "saved": "2026-12-25-bu-zheng-qu-yin-bei-hai-no-oming-qian-com-fxyong-vpszhong-liao-yusaling-yu-nei-n.md",
+      "ts": 1798164649
+    },
+    "ba0ffc132b10ba04bdfc4a445e9c0dbccdf068c3d9df461819119538fafc7a91": {
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WNzI2bkxtTmg2YUQ4LTRiRlJoY3pVX2pycUtqUG5jcFZsak9JQno4aXgtNmVmc2FNZU0ybktXRFFsMDN6X3otWlFxVGJpdE1qd0NKbmVSQQ?oc=5",
+      "title": "エヌビディアの元顧客メガスピード、シンガポールで刑事訴追へ - CNN.co.jp",
+      "saved": "2026-12-25-enuhiteianoyuan-gu-ke-mekasuhito-sinkahorutexing-shi-su-zhui-he-cnn-co-jp.md",
+      "ts": 1798164649
+    },
+    "bd20c70ba2112a426ec8f8e4aa52bd8bc8f3cc3d41fd3e048d307c7cc4ad6324": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004395/",
+      "title": "“ギガ売買”できる「メルカリモバイル」終了　わずか2年4カ月と短命に終わる",
+      "saved": "2026-12-25-kikamai-mai-tekiru-merukarimohairu-zhong-liao-wasuka2nian-4kayue-toduan-ming-niz.md",
+      "ts": 1798164649
+    },
+    "36794c05e0f6c531c3aad16c612892776861d23ff01631aad079066a3a659df1": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhclRZSVBHVG1QN0VVYjU2MTJTLVNkN0d0OTM5YWxsdTR1d3Y5LTVXdFJhazhPQ1REMnlFNnlTdVhQdTlxODFwT2k4QjRENjdy?oc=5",
+      "title": "トランプ氏、先端半導体の輸出規制法案に署名へ 拒否権行使の示唆から一転 - CNN.co.jp",
+      "saved": "2026-12-25-toranhushi-xian-duan-ban-dao-ti-noshu-chu-gui-zhi-fa-an-nishu-ming-he-ju-fou-qua.md",
+      "ts": 1798164649
+    },
+    "05092327637cbab5f372578914bc23f2a0005659ce389d247e231d50a53ce6b6": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004312/",
+      "title": "”映え”より気にすべきもの　漫画「1週間後に生成AIで恥をかく新入社員」【残り3日】",
+      "saved": "2026-12-25-ying-e-yoriqi-nisuhekimono-man-hua-1zhou-jian-hou-nisheng-cheng-aitechi-wokakuxi.md",
+      "ts": 1798164649
+    },
+    "06c89dfd99fe73d737eb9d5727e0d5a9ea6bccc57825e56c269a19cbb76da9a3": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news064.html",
+      "title": "味の素、知られざる「半導体材料」事業の戦略は？　「うまみ調味料」の“副産物“が、世界シェア95％超の製品に",
+      "saved": "2026-12-25-wei-nosu-zhi-raresaru-ban-dao-ti-cai-liao-shi-ye-nozhan-lue-ha-umamidiao-wei-lia.md",
+      "ts": 1798164649
+    },
+    "6fa0c40edc3c1fe7bb03aef9fd6d44c7c010b290ecb88d8c2f3efee5df25d39c": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news031.html",
+      "title": "CD大国から転換できるか？　SKY-HIとSpotifyが示す、日本の音楽が「世界で勝つ」道筋",
+      "saved": "2026-12-25-cdda-guo-karazhuan-huan-tekiruka-sky-hitospotifykashi-su-ri-ben-noyin-le-ka-shi-.md",
+      "ts": 1798164649
+    },
+    "ef509500c81ec979b6c16580ce1c23298a95c78449cfe2fc22a785886e936e26": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news055.html",
+      "title": "【DXヒット記事10連発】ラーメン山岡家、ソニー、すかいらーく、長谷工――なぜ、現場を変革できた？",
+      "saved": "2026-12-25-dxhitutoji-shi-10lian-fa-ramenshan-gang-jia-soni-sukairaku-chang-gu-gong-nase-xi.md",
+      "ts": 1798164649
+    },
+    "0b6371bdd375c5705d30a3fca09df00305f2bfa95e7d0f60530df1753108d1e7": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+      "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
+      "saved": "2026-12-25-tetasentate-xu-te-kong-diao-nohui-she-hamoukaru-taikintogao-sha-re-xue-leng-que-.md",
+      "ts": 1798164649
+    },
+    "cd46f245c22e7f4b7c9a35c9d7ef573f8dc4d606df82489bb15533511413c433": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news029.html",
+      "title": "新卒2年目「タワマン」に住む　23歳エースがあえて厳しい「ゾス系企業」で修行するワケ",
+      "saved": "2026-12-25-xin-zu-2nian-mu-tawaman-nizhu-mu-23sui-esukaaeteyan-sii-sosuxi-qi-ye-texiu-xing-.md",
+      "ts": 1798164649
+    },
+    "794c5eed0cbab9e473b5290e614f5743ab3a54d1b6444987ec408e851a8af3cc": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news016.html",
+      "title": "明治安田生命、“たらい回し”地獄から脱却　年間25万件の問い合わせを「30％削減」した3つの打ち手",
+      "saved": "2026-12-25-ming-zhi-an-tian-sheng-ming-taraihui-si-di-yu-karatuo-que-nian-jian-25mo-jian-no.md",
+      "ts": 1798164649
+    },
+    "21d839fa303aebb4ea77c9ba6f8eb5061016dea1efc58fb39c9275a68b179104": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news019.html",
+      "title": "寄付だけでは経営者が代われば続かない　福武總一郎氏がベネッセ株8％を「創業家→財団」に移した理由",
+      "saved": "2026-12-25-ji-fu-taketehajing-ying-zhe-kadai-warehasok-kanai-fu-wu-zong-yi-lang-shi-kahenet.md",
+      "ts": 1798164649
+    },
+    "d4156f92d75840b4a9c5f5582582f8c07e81a9dcebdf0faee6cc6842564e3b03": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news024.html",
+      "title": "アドバンテストで「労災」、スギ薬局で「過労死」……　それでも規制緩和と“静かな昇進”が進む日本企業の危うさ",
+      "saved": "2026-12-25-atohantesutote-lao-zai-sukiyao-ju-te-guo-lao-si-soretemogui-zhi-huan-he-to-jing-.md",
+      "ts": 1798164649
+    },
+    "a6f93f25e5bcaec9ba37fd695780e4b9b284e842c9fe05022140856dcd857987": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news040.html",
+      "title": "ファミマ「無限クリーム」が2000万食突破、なぜ売れた？　“仕掛け人”、元丸亀製麺・南雲克明氏に聞く",
+      "saved": "2026-12-25-huamima-wu-xian-kurimu-ka2000mo-shi-tu-po-nasemai-reta-shi-gua-keren-yuan-wan-gu.md",
+      "ts": 1798164649
+    },
+    "2d7e53ea33871aa041df32a2e1a2ad2059352f852ffaec0b417c731be41e2f79": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004390/",
+      "title": "「XServer VPS」全プランの申し込みを一時停止へ　在庫逼迫で　再開は27年3月",
+      "saved": "2026-12-24-xserver-vps-quan-hurannoshen-siip-miwoyi-shi-ting-zhi-he-zai-ku-bi-po-te-zai-kai.md",
+      "ts": 1798164649
+    },
+    "62e91c36d46b1a7245538e97e2002f128bf9372a4759d6ba0b5926aea5b5902b": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
+      "saved": "2026-12-24-que-ding-shen-gao-nozhun-bei-yalu-xing-mo-muse-niomakase-xin-tani7she-tolian-xi-.md",
+      "ts": 1798164649
+    },
+    "2042f7e18ccba69cd3126dab0cd92cb3bc16e1d0a7921747c4f8d5f9ae0b292a": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoekJrZDlhX2x2ZTgxNS1nbUZqYzlSWWhsRGVaRXhmdUROa0hMNFYtTS05VWJtYlZhRnlrN3c0TTg3MlRGb3pidnhUWTR6U0lUMzY0bw?oc=5",
+      "title": "1977年に打ち上げられたNASAの探査機ボイジャー1号と2号は現在、恒星間空間を航行している - CNN.co.jp",
+      "saved": "2026-12-24-1977nian-nida-tishang-keraretanasanotan-cha-ji-hoisiya1hao-to2hao-haxian-zai-hen.md",
+      "ts": 1798164649
+    },
+    "9d8eb45696eaf355d304181db8719f652ae2423d615ba388a621db9a78c8a545": {
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10MWlOY1pqOHI4dDV3NG1vaDdnc1VoVGt3ZUJKLU1pWXdDb2hJVElPaFBZYzFnSENWdzk3VGhjd0JxQVc3WEZqZTQ5OXRkX3dzQXQ5T1Bpcw?oc=5",
+      "title": "NASAボイジャー1号の復旧に成功、解決の鍵は45年前の記録(2/2) - CNN.co.jp",
+      "saved": "2026-12-24-nasahoisiya1hao-nofu-jiu-nicheng-gong-jie-jue-nojian-ha45nian-qian-noji-lu-2-2-c.md",
+      "ts": 1798164649
+    },
+    "6d3f1339a99873927fe190053a19bd8f5a071938e467256824d776ef99c9829e": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xWERIbncxQ2tfdDAyZUw2eG1xSF9Yejl1SE9hTHppMXVQbzBNQnlYZ20zZ2xIUHJ4NXE2dVNOMUtEaHFJdjV5YzRLOGV3QnowTVZQLQ?oc=5",
+      "title": "木星に浮かぶ巨大な「黒い円」、NASAが19年に発見 直径3540キロ - CNN.co.jp",
+      "saved": "2026-06-28-mu-xing-nifu-kahuju-da-na-hei-iyuan-nasaka19nian-nifa-jian-zhi-jing-3540kiro-cnn-4.md",
+      "ts": 1798164649
+    },
+    "8b4c49907b6a0b3f3ebb416795f06f1b7abe01a7522b9ddb8733b410e6ecc11e": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aQm9GYUxOVE4xNllzTGtmVzRWelI5QkllMFB3YnVpZzM5MDUwMnpVNUpyemhTSUtWTUsyNWpWR3FyRXVhOUt1c2l4NWV1azZLVERCaQ?oc=5",
+      "title": "アルテミス2の飛行士が初めて撮影した地球の驚くべき画像、NASAが公開 - CNN.co.jp",
+      "saved": "2026-04-04-arutemisu2nofei-xing-shi-kachu-metecuo-ying-sitadi-qiu-nojing-kuhekihua-xiang-na-3.md",
+      "ts": 1798164649
+    },
+    "32bf4f269a9dfebbfb6be8a3d524059cf78159ddd9dc076d974522da6e34ea97": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UZ3Uta3lHcWpBZDAwMXd6dDRSSHg1VHZYQ0lLZDhSNFpTNVBCa1dtQTNpcDFGdUdLamdlZ25jbk5mSTE4aEVlcHRrUl9TUzU1QjZBeA?oc=5",
+      "title": "９４光年のかなたに高度な文明？ 「非常に強い信号」を観測(1/2) - CNN.co.jp",
+      "saved": "2016-08-30-94guang-nian-nokanatanigao-du-nawen-ming-fei-chang-niqiang-ixin-hao-woguan-ce-1--3.md",
+      "ts": 1798164649
     }
   }
 }
