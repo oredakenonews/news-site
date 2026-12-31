@@ -1,89 +1,5 @@
 {
   "done": {
-    "a93e492888b79aee06d0f0f2faba9fd475e5b7a420f5bb971716e8a42ce7402c": {
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HTmpWQVZOUWFOQnBRRWhYWFNadUFhWEFTSEcyV0pDYS1RcnhoS1RfamRzVmttb3E1UGdoYkczOHZTNEJXckc1c0JOSC0yNC1uS2dIbA?oc=5",
-      "title": "巨大な「宇宙物体」の断片が村に落下、発見時はまだ高温 25年ケニア - CNN.co.jp",
-      "saved": "2026-11-30-ju-da-na-yu-zhou-wu-ti-noduan-pian-kacun-niluo-xia-fa-jian-shi-hamatagao-wen-25n.md",
-      "ts": 1796071900
-    },
-    "28e62ee018c2db25f5b2c57711c371ea28632b1d085e47d44c930cbb0596c633": {
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBYlNxNDhUWDE3RERjNlhWT3NGVzQtN3lBczU3cFNsVkYtd25zVlRoSnRrT1A5TEZULXB3b2ZFSVdwVkUzYVhVdXZDT2M0Vk5UaVh3dXF4UQ?oc=5",
-      "title": "米ブラックフライデーの売り上げ、5.8%増 ハイテク製品中心に - CNN.co.jp",
-      "saved": "2026-11-30-mi-huratukuhuraitenomai-rishang-ke-5-8-zeng-haitekuzhi-pin-zhong-xin-ni-cnn-co-j.md",
-      "ts": 1796071900
-    },
-    "25c6a4be6d707689385a6c44acebb8c4a997d1a00280f9b2a957b20fd7727b5b": {
-      "link": "https://www.bbc.com/japanese/articles/cm3vgn50x1wxo?at_medium=RSS&at_campaign=rss",
-      "title": "米グーグル、ベルギーでのデータセンター建設を一時停止、当局は「違法建設」と",
-      "saved": "2026-11-30-mi-kukuru-herukitenotetasentajian-she-woyi-shi-ting-zhi-dang-ju-ha-wei-fa-jian-s.md",
-      "ts": 1796071900
-    },
-    "313347cac9184f357208f43d031af79c5344c3009d1a9a8545c693d9e0f7fc47": {
-      "link": "https://www.bbc.com/japanese/articles/c6p9d705xx93o?at_medium=RSS&at_campaign=rss",
-      "title": "チリ、遺跡を侵害した疑いで仏アスリート14人を逮捕　地上絵の保護区域に立ち入りか",
-      "saved": "2026-11-30-tiri-yi-ji-woqin-hai-sitayi-itefo-asurito14ren-wodai-bu-di-shang-hui-nobao-hu-qu.md",
-      "ts": 1796071900
-    },
-    "f5d26300e66dfe32ae5134d83bd05f90081928cc82dbba7b1e23585edb31d0e1": {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XTjZlQTJpYm1DczRncTIwUC1RZU9jeTFRLVgteWVsMEstemVrZUhHMzA0dkRrWTd1Rm1KTHZLSWplNHpCbWRkTW42bXA2NGc?oc=5",
-      "title": "イラン安全保障トップ、米国による戦闘再開に警告 - CNN.co.jp",
-      "saved": "2026-11-30-iranan-quan-bao-zhang-totuhu-mi-guo-niyoruzhan-dou-zai-kai-nijing-gao-cnn-co-jp.md",
-      "ts": 1796071900
-    },
-    "9dc84ea9897e7da7fb1a653e87833a512e1c459ac08e4954d74116532fa3f820": {
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHUmkxMWJkeDNHYV9LTTFDeTgxS3l6N2VneE95ajNsbllCODVMOTdlYTVqZnM2MW0xcUJKNm1Gb2NYWTJMNXdFbl9zeGFCaTV4?oc=5",
-      "title": "アラスカ付近でM7.4の強い地震、一時津波警報発令 - CNN.co.jp",
-      "saved": "2026-11-30-arasukafu-jin-tem7-4noqiang-idi-zhen-yi-shi-jin-bo-jing-bao-fa-ling-cnn-co-jp.md",
-      "ts": 1796071900
-    },
-    "4bb80e460da43be0cb682098c986f0433a2cdf4ea0ecd83d977c754f54389f02": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jRkFlcTVTY1dfNmNzczNBSDJUcEFlV0w0X01ac0VEQ09wSmNqU0ZaRDlPaTdBYkU2aEVBSEpSTUhwNFU2aFZHOG14R1liM2toSExz?oc=5",
-      "title": "米国が戦闘再開すれば「経済危機」起こす、イラン安全保障トップが警告 CNN EXCLUSIVE - CNN.co.jp",
-      "saved": "2026-11-30-mi-guo-kazhan-dou-zai-kai-sureha-jing-ji-wei-ji-qi-kosu-iranan-quan-bao-zhang-to.md",
-      "ts": 1796071900
-    },
-    "3026db312382d47dbd43fd1b8a3aad03382cf2fe3d8e6d04978545bfe00bdcc8": {
-      "link": "https://www.bbc.com/japanese/watch/ck9876g43102o?at_medium=RSS&at_campaign=rss",
-      "title": "極右政党が政権参加の可能性も、スペイン総選挙",
-      "saved": "2026-11-30-ji-you-zheng-dang-kazheng-quan-can-jia-noke-neng-xing-mo-suheinzong-xuan-ju.md",
-      "ts": 1796071900
-    },
-    "6dca069a1c6f48cf80ee67e675251ac191d9f3e8ccdfac76462a614b5088d3d0": {
-      "link": "https://www.bbc.com/japanese/articles/cmvg2v77jg50o?at_medium=RSS&at_campaign=rss",
-      "title": "豪ビーチ銃撃事件で犯人から銃を奪った男性、政府が重要勲章を授与へ",
-      "saved": "2026-11-30-hao-hitichong-ji-shi-jian-tefan-ren-karachong-woduo-tutanan-xing-zheng-fu-kazhon.md",
-      "ts": 1796071900
-    },
-    "76165687774ec90ac27c68f0666b517b694e9e1f7274cb1f1194efaf3b8073e2": {
-      "link": "https://www.bbc.com/japanese/articles/cqy7re55p12yo?at_medium=RSS&at_campaign=rss",
-      "title": "イエメンのフーシ派、サウジアラビアのガス施設とジッダ港を攻撃",
-      "saved": "2026-11-30-iemennohusipai-sausiarahianokasushi-she-tositutagang-wogong-ji.md",
-      "ts": 1796071900
-    },
-    "61c65fb23211df79b81cbb506f8a37beddac93d08c8068da8e9da8d4dd297a2e": {
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003561/",
-      "title": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し　メンテ明けないまま20年の歴史に幕",
-      "saved": "2026-11-30-lao-pu-kemu-tiyokotutoranto-bu-zheng-akusesutezhong-liao-qian-dao-si-menteming-k.md",
-      "ts": 1796071900
-    },
-    "e300b2e92f31fadc678f801a5160d22b0b5e0b6338113157f6cd07cabfe4c868": {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85dU5ZbktYS3o5VnIxTTlFNjhrTEkzV0FZdllpamhRNS1SV1puTmFvSHdyaU9HWFg2UHRwTzZ1TXpWaURSWUtMUXpPOFp5U0lIYm80?oc=5",
-      "title": "国境なき医師団が「強い憤り」表明、イスラエル軍がガザの職員2人を殺害 - CNN.co.jp",
-      "saved": "2026-11-30-guo-jing-nakiyi-shi-tuan-ka-qiang-ifen-ri-biao-ming-isuraerujun-kakasanozhi-yuan-2.md",
-      "ts": 1796071900
-    },
-    "5658621cb14498f46264df633a28fc667ac79ed9c2f956de82f6f9c8b8f44efb": {
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MV2Q0THVtU1dfb3hmTS1ZaTNMNVNHNG83c1hkaEQ3bGdETDJnRGsweGl0SUVmQUFMSllqZk91azAxM2JlUGVITFQ2S25mWVdmc2hodU5pOA?oc=5",
-      "title": "1人目妊娠中に2人目を妊娠、「過剰受胎」の女性が驚き語る 20年英(2/3) - CNN.co.jp",
-      "saved": "2026-11-27-1ren-mu-ren-shen-zhong-ni2ren-mu-woren-shen-guo-sheng-shou-tai-nonu-xing-kajing--2.md",
-      "ts": 1796071900
-    },
-    "a00c38894b831dd8f593abd85d2b49851449695e4acb9ffd883657059c4795d2": {
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1yT2NzQzY0d2JsTGg5WGQ0YnNxRVdPV3ZuX0c5Q2RLSHROOFJueksteDhfRnNLbi1ETHlzUnRSdTEzU28?oc=5",
-      "title": "Travel - CNN.co.jp",
-      "saved": "2015-11-05-travel-cnn-co-jp-3.md",
-      "ts": 1796071900
-    },
     "a047c38251806e81a370b2935800b439abe9365c3b9f6c733dd5aa98b2ebb703": {
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2aWNLMEJGZ2VMQWI4bk93aFJpYTJaU2pRZXdEZ0l3OG5jZl9qN3hha2tRd21jYU9VMWx3TGVnOFV6QmFGNVV5ZVhDRHNZOXNPYXRjbURn?oc=5",
       "title": "25歳ランナーがマラソン中に倒れ死亡、筋肉の成分が流出する「横紋筋融解症」 1カ月で2人目 - CNN.co.jp",
@@ -8327,6 +8243,102 @@
       "title": "創業以来「寄付額の前年割れゼロ」　さとふる流「物価高でも売れる」返礼品開発の極意",
       "saved": "2026-12-30-chuang-ye-yi-lai-ji-fu-e-noqian-nian-ge-resero-satohuruliu-wu-jia-gao-temomai-re.md",
       "ts": 1798630510
+    },
+    "40a2fe86b1ecbcf1815218fec321c58200bae472293718ab8089fb6f3d8ce482": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIVFBRWXpYdFItS2JmQjFfaTZJZmRrcHZhR3BHQUVKaXV5UG1ERHBYSnVqdWNZRDI0ZXdKX28zNHlLcTNDYzNQZXU4SXRLU0Jj?oc=5",
+      "title": "F16戦闘機2機が衝突、地上走行中に 米アリゾナ州 - CNN.co.jp",
+      "saved": "2026-12-31-f16zhan-dou-ji-2ji-kachong-tu-di-shang-zou-xing-zhong-ni-mi-arisonazhou-cnn-co-j.md",
+      "ts": 1798683082
+    },
+    "7bf6e95a0f6ce6634195b2e6ad648d51961f5e7b0e1ea4c1539aea3277592ed4": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EVjlhTnF5cl9neDNZN2YxX0FpN05zMnlBSkxCREQ0NGQySzlaN2gzc19waDZQR2VGaDU1N3hEdURReEtIcWZNc2s0YmpPNklWNFRB?oc=5",
+      "title": "キューバ大統領が言明、米国に「降伏せず」 「国に屈辱与える」 - CNN.co.jp",
+      "saved": "2026-12-31-kiyuhada-tong-ling-kayan-ming-mi-guo-ni-jiang-fu-sesu-guo-niqu-ru-yu-eru-cnn-co-.md",
+      "ts": 1798683082
+    },
+    "e3f8a6bca00511a5b2ff9ed845e976f38ea4722859ab2e70005563121a5d79b5": {
+      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
+      "saved": "2026-12-31-pczuo-ye-teaiwokai-iteda-tiip-mushou-jian-hotantosheng-tejian-raseruka-gensparkn.md",
+      "ts": 1798683082
+    },
+    "47cf21c556f72f86a434b082e2ef48ae2c08f107d6622a4e3c7c1cef60de65cf": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RE45RzFaeHowWU9vaDhmcVlVTmZrRk1CQnN4WXMzX3RLYWViZGlIYkw2QVYwekFyZ09vdkNPZFlNQkk2OVpZSlJwcFYtQnZKT2Vv?oc=5",
+      "title": "キューバ現体制に崩壊の兆候なし、米国の圧力強まるも 米情報機関分析 - CNN.co.jp",
+      "saved": "2026-12-31-kiyuhaxian-ti-zhi-nibeng-huai-nozhao-hou-nasi-mi-guo-noya-li-qiang-marumo-mi-qin.md",
+      "ts": 1798683082
+    },
+    "61993bb6fc2dff647cdd26ff0c0476e3f12ea51b2959710dfbea59221ec7059c": {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rYmstal9ZMUpobHBGdC1FZXAwOHc1TnFRUV95Q2g2bDc4eDBHaEZFUnNJWnFVWk93d056MFU0WnI0TmZIcS0zNHU0aVV3akpTbkhN?oc=5",
+      "title": "キューバと米国、現時点で交渉は行わず キューバ外務次官 - CNN.co.jp",
+      "saved": "2026-12-31-kiyuhatomi-guo-xian-shi-dian-tejiao-she-haxing-wasu-kiyuhawai-wu-ci-guan-cnn-co-.md",
+      "ts": 1798683082
+    },
+    "e640a404cfca10ff48b72b15016ac851197da6a024a346cf1daf4bb79ffbc9d9": {
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xc3VwQy1qWmZINjJVVEZ5VEVhTi1RSm5GOGtGMHQ3eVo3ZXFVNTl1X1RxeHVfNUJ4VmJLUTlYa0JoN0Z1dFJTNW8tempIcV9w?oc=5",
+      "title": "CIA、キューバのドローンは米本土に到達できず 攻撃正当化するトランプ氏の主張に疑義 CNN EXCLUSIVE - CNN.co.jp",
+      "saved": "2026-12-31-cia-kiyuhanotoronhami-ben-tu-nidao-da-tekisu-gong-ji-zheng-dang-hua-surutoranhus.md",
+      "ts": 1798683082
+    },
+    "b4044c9f4b6341257b9215e88af57b325823535ff1797f6bb741230f5d199fdf": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+      "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み",
+      "saved": "2026-12-31-sheng-cheng-aino-moteru-hanesu-ahuri-touwei-u-zhi-rehana-de-aisisutemunoshi-zu-m.md",
+      "ts": 1798683082
+    },
+    "b0392c6a0b58fa2846788b8b2468fa7bb048954a4e94f27a976f65aba0857a92": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？　AI時代の“超基礎“を教えます",
+      "saved": "2026-12-31-sheng-cheng-aihanase-ren-jian-mitai-niwen-zhang-woshu-keruno-aishi-dai-no-chao-j.md",
+      "ts": 1798683082
+    },
+    "a557e0fe104fda80b1771418e466a4f8469c93b6dc7c7b38ffd4ffba4d8af851": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news001.html",
+      "title": "「自己都合退職」だと数千万円を損する!?　シリコンバレーのエンジニアが体験した“レイオフ天国“のリアル",
+      "saved": "2026-12-31-zi-ji-du-he-tui-zhi-tatoshu-qian-mo-yuan-wosun-suru-sirikonharenoensiniakati-yan.md",
+      "ts": 1798683082
+    },
+    "b28278a10726e959c49da447869fed0e55292033ba5d9e713e83347dcdcb026b": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news002.html",
+      "title": "スキのボタンを「星→ハート」に、「サポートする」→「チップで応援」　noteが実践する「デザインの工夫」の効果",
+      "saved": "2026-12-31-sukinohotanwo-xing-hato-ni-sahotosuru-tituhuteying-yuan-notekashi-jian-suru-tesa.md",
+      "ts": 1798683082
+    },
+    "4d18a819c61baf5c16ae556dc9ffbe15c515c3ff53241fcc422c977fb8aa7cac": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news005.html",
+      "title": "【若者を知る】なぜ「setlog」はこんなにヒットした？　「インスタ」「BeReal」との違い、変わるSNSの立ち位置",
+      "saved": "2026-12-31-ruo-zhe-wozhi-ru-nase-setlog-hakonnanihitutosita-insuta-bereal-tonowei-i-bian-wa.md",
+      "ts": 1798683082
+    },
+    "aa2d3a3f42b74545a5f194f3f3112a55e45efe16715a249b1e67b1647a4a1715": {
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news007.html",
+      "title": "AI革命、日本企業の勝ち筋は？　経産省、レゾナック、ダイキン、マクニカ、フジクラに聞く【ヒット記事まとめ読み】",
+      "saved": "2026-12-31-aige-ming-ri-ben-qi-ye-nosheng-tijin-ha-jing-chan-sheng-resonatuku-taikin-makuni.md",
+      "ts": 1798683082
+    },
+    "2697af054ecf00fa0c340dde7bf6b2714d1e6b48827a7eee1352acaa4db9606f": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2UXhMNUw3Z3VfNGtRUFJFZnBaak9JVm9TWF91WnFqdVIwaTh6cE1jVlBGM1FXTFNuTW1LLUtLLThITHM3U2REQURyUDBucDFiM3BfVg?oc=5",
+      "title": "「光のエコー」で生まれたブラックホールを囲む複数のリング - CNN.co.jp",
+      "saved": "2026-12-30-guang-noeko-tesheng-maretahuratukuhoruwowei-mufu-shu-norinku-cnn-co-jp.md",
+      "ts": 1798683082
+    },
+    "1294e10907d26b1b33455b951e96a129c07312bb18117a522d02f0c3e440f2c2": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3NHJ1UndJTmNNMERBLTlwYnR4NENWVUxCOEhfVjc2M0psdkxCcEwwWnd3d0wyc1BvX1ExRGpfR1B6UmE4Z0Y5STlDY2VYNlRMQzQzSA?oc=5",
+      "title": "自国製の弾道ミサイルでロシア領内の目標を攻撃したとウクライナのゼレンスキー大統領が発表 - CNN.co.jp",
+      "saved": "2026-12-28-zi-guo-zhi-nodan-dao-misairuterosialing-nei-nomu-biao-wogong-ji-sitatoukurainano.md",
+      "ts": 1798683082
+    },
+    "07c178e007d70de7d7a53eb2c695389ef9426487a3f85175a8256aa8167f0490": {
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kbGdxMFp0ZE96TlBCSDJGYUxka0hCbWtQWGtVZERZMkx3NW9EWmh5UWV1WkxmUnpvOFF0U3hwdDVNdkxMZFNaZ2U5bVUwbF9CdTlXRWY2WDBIeWJPZVBvYS1GdWxscjE3V0E?oc=5",
+      "title": "「ゼルダの伝説」を結婚式に取り入れる世界中のカップルたち その理由とは - CNN.co.jp",
+      "saved": "2026-12-26-serutanochuan-shuo-wojie-hun-shi-niqu-riru-rerushi-jie-zhong-nokatuhurutati-sono-6.md",
+      "ts": 1798683082
+    },
+    "0b9b4a424f506e8823d17e7d689d198965e5b47ab8a4e600e06e32289a5e498b": {
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93Q1AxNGhjTkZhRWpIa2ljZFRnb21oLVlYSVc2Y21kbk5SblhpamhvZmtfemx3UVVtTl9pWnV2X190VUxKS0M1eFREY21QTXlpRnR5bg?oc=5",
+      "title": "日本人４人、ベネチアの料理店でぼったくり被害 市長激怒で一時閉店も - CNN.co.jp",
+      "saved": "2018-02-01-ri-ben-ren-4ren-henetianoliao-li-dian-tehotutakuribei-hai-shi-chang-ji-nu-teyi-s-7.md",
+      "ts": 1798683082
     }
   }
 }
